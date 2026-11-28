@@ -1,0 +1,50 @@
+{
+  "edition": "daily",
+  "headline": "Claude Codeの挙動を調べた一次研究と、LinuxカーネルそのものをWasm化する挑戦的なOSSなど、『仕組み』を掘る記事が目立った一日。",
+  "reading_list": [
+    {
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "category": "AI",
+      "minutes": 8,
+      "why": "タスクの説明の仕方（フレーミング）でClaude Codeの挙動が変わるかを調べた一次研究で、プロンプト設計の参考になる。",
+      "takeaway": "タスクの枠付け方がClaude Codeの振る舞いにどう影響するかの初期知見が得られる。"
+    },
+    {
+      "url": "https://unkernel.dev",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "category": "インフラ",
+      "minutes": 5,
+      "why": "Linuxカーネルそのものをそのままコンパイルし1秒未満でシェルまで起動する野心的な試みで、カーネル内部とWasmランタイムの両方に関心がある読者向け。",
+      "takeaway": "実カーネルをWasm上で動かすというアプローチの全体像がわかる。"
+    },
+    {
+      "url": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
+      "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "GitHub Actionsに入ったworkflow dependency lockfileの実際の挙動を検証した一次情報で、CIを運用する人に役立つ。",
+      "takeaway": "lockfileとworkflow定義が食い違った場合に具体的に何が起きるかがわかる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "pithings/unkernel",
+      "url": "https://github.com/pithings/unkernel",
+      "language": "TypeScript",
+      "stars": 3397,
+      "stars_per_day": 200,
+      "what": "実在のLinuxカーネルをコンパイルし、WebAssembly上で1秒未満にシェルまで起動するプロジェクト。",
+      "why": "新着として急速にスターを集めている（伸びている具体的な理由はREADMEに記載なし）。",
+      "try": "GitHubのpithings/unkernelをクローンし、README記載のビルド手順でWasm上に起動する。"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "cloudflare/workers-sdk",
+      "version": "wrangler@4.169.0",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.169.0",
+      "summary": "wrangler containers が linux/arm64 イメージに対応し、Workerの自己アイデンティティ用に短命なOIDCトークンを発行する oidc_tokens バインディングが追加された。"
+    }
+  ]
+}
