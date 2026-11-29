@@ -1,0 +1,50 @@
+{
+  "edition": "daily",
+  "headline": "H2O開発者によるHTTP輻輳制御の解説と、ブラウザタブで作るコンテナランタイムという低レイヤの発想が目立つ一日。",
+  "reading_list": [
+    {
+      "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
+      "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "HTTP/1,2,3やQUICを実装するH2O主開発者（Fastly）本人による一次情報の技術解説",
+      "takeaway": "HTTPの速度を左右する輻輳制御の仕組みと最新の改善アプローチがわかる"
+    },
+    {
+      "url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
+      "title": "Browser tabs as a container runtime",
+      "category": "インフラ",
+      "minutes": 7,
+      "why": "runcのようなコンテナランタイムをChromeタブという意外な抽象で実装した、著者本人の技術記事",
+      "takeaway": "コンテナランタイムが内部で担っている役割を、ブラウザタブへの写し替えを通じて理解できる"
+    },
+    {
+      "url": "https://tech.every.tv/entry/2026/11/28/090000",
+      "title": "ソフトウェアファクトリーと信頼 - every Tech Blog",
+      "category": "AI",
+      "minutes": 6,
+      "why": "AIエージェントに開発を任せる「ソフトウェアファクトリー」の信頼設計について、CTO本人が書いた一次情報",
+      "takeaway": "AIエージェント主体の継続的な開発フローで、どこまで任せてどこを検証すべきかの考え方が整理できる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "language": "Python",
+      "stars": 3655,
+      "stars_per_day": 731,
+      "what": "Qwen3-0.6Bの推論、ベアメタル起動OS、Mini-GPTトレーナーを100%純粋なx86-64 NASMアセンブリでゼロ依存実装したプロジェクト",
+      "why": "新着人気でスター増加が速く、llama.cppのCPU推論より18〜36%速いという結果も示されている",
+      "try": "READMEの01-qwen3-inference/ 以下の手順に従ってビルド・実行する（具体的なコマンドはプロジェクトのREADME参照）"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "cloudflare/workers-sdk",
+      "version": "wrangler@4.169.1",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.169.1",
+      "summary": "autoconfigでcloudflare.config.ts生成時に不足するプロジェクトファイルやツール設定を自動作成するようになった（非対話実行では確認なしで追加）"
+    }
+  ]
+}
