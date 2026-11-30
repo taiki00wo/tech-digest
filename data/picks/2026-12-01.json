@@ -1,0 +1,45 @@
+{
+  "edition": "daily",
+  "headline": "LinuxカーネルのTCPスロットリング解明とRust製NVIDIAドライバが話題、LLM検索コストを98%削減した事例も。",
+  "reading_list": [
+    {
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "nginxのデバッグからLinuxカーネルの隠れたTCPスロットリングを突き止めた一次情報で、仕組みに踏み込む調査過程が読める。",
+      "takeaway": "カーネルレベルのネットワーク性能問題をどう切り分けて原因特定するかの進め方がわかる。"
+    },
+    {
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "title": "Nvdriver: クリーンルーム実装のオープンソースRust版NVIDIA Linuxカーネルドライバ",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "Linuxカーネルドライバをクリーンルームでゼロから書き直した取り組みで、HNでも大きな反応を集めている。",
+      "takeaway": "GPUドライバをRustで実装する際の設計方針や既存ドライバとの違いの概要がつかめる。"
+    },
+    {
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "category": "AI",
+      "minutes": 6,
+      "why": "LLMを使った検索のコストを精度を落とさず98%削減したDoorDashの一次情報で、実運用でのコスト最適化手法が読める。",
+      "takeaway": "プロダクションのLLM検索でコストと精度をどうトレードオフ・最適化するかの具体的な考え方がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "version": "sdk-v1.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
+      "summary": "新しいエラーコードを追加しつつ、退役したClaude Sonnet 4.5モデルの参照などを整理。"
+    },
+    {
+      "repo": "cloudflare/workers-sdk",
+      "version": "wrangler@4.169.1",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.169.1",
+      "summary": "autoconfigでcloudflare.config.ts生成時に、不足するプロジェクトファイルとツール設定を自動作成するように改善。"
+    }
+  ]
+}
