@@ -1,0 +1,37 @@
+{
+  "edition": "daily",
+  "headline": "分散システムの「正しさ」への向き合い方、Claude Codeの実践的な高速化、Python向けty 1.0リリースが目立つ一日。",
+  "reading_list": [
+    {
+      "url": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+      "title": "A Correctness Approach for Modern Systems Software",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "AWSのエンジニアであるMarc Brookerが、現代のシステムソフトウェアにおける「正しさ」への向き合い方を論じている一次情報。",
+      "takeaway": "分散システムの正しさを保証するためのアプローチの考え方が整理できる。"
+    },
+    {
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "category": "AI",
+      "minutes": 5,
+      "why": "Claude Codeを日常的に使う開発者による、具体的な計測値付きの実践的なチューニング報告。",
+      "takeaway": "キーワード→ファイルパスマップという簡単な工夫でエージェントのファイル特定を高速化する方法がわかる。"
+    },
+    {
+      "url": "https://astral.sh/blog/ty-1.0",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "Astral公式ブログによる、高速なPython型チェッカー/言語サーバーのメジャーリリース告知。",
+      "takeaway": "Python開発の型チェック・LSP環境を見直す選択肢として ty 1.0 の立ち位置がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "anthropics/claude-code", "version": "v2.1.333", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333", "summary": "/code-review がREVIEW.md対応、ワークフロー内エージェントの個別停止、PowerShellパーサー重複の防止などを追加"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.16.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0", "summary": "Bedrock上のManaged Agentsに対応、ツールランナーに並列実行数を指定するmaxConcurrentCallsを追加"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.170.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.170.0", "summary": "Miniflareがローカル環境で /cdn-cgi/image/ の画像変換をシミュレートできるように"},
+    {"repo": "astral-sh/uv", "version": "0.13.11", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.11", "summary": "uv.lock記載のプレビュー機能の有効化必須化や、認証情報選択のURLパス照合を厳密化するなどの修正"}
+  ]
+}
