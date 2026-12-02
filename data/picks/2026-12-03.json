@@ -1,0 +1,48 @@
+{
+  "edition": "daily",
+  "headline": "NSAのPQC移行勧告を巡る実務論点と、AIによる低レイヤ最適化の実験が目立つ一日。",
+  "reading_list": [
+    {
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "title": "What to Make of the NSA Advisory",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "NSAが耐量子暗号(PQC)への即時移行を勧告したことについて、Go言語の暗号ライブラリメンテナが技術的な意味を論じている記事。",
+      "takeaway": "PQC移行の勧告が実務上どこまで切迫した話なのか、暗号移行を考える上での論点が整理できる。"
+    },
+    {
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "category": "AI",
+      "minutes": 8,
+      "why": "AIにバイナリを直接最適化させ、その正しさをLean 4で形式的に証明したという著者本人による具体的な実験記事。",
+      "takeaway": "AIによるコード最適化の『速いが正しいかわからない』という問題に、形式検証で向き合う具体的なやり方がわかる。"
+    },
+    {
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "title": "Subminute CI",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "CIパイプラインを1分未満まで高速化した事例を書いたエンジニアリングブログの一次情報。",
+      "takeaway": "CI高速化のために何を削り何を並列化したか、性能チューニングの具体的な工夫のヒントが得られる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "language": "Rust",
+      "stars": 5560,
+      "stars_per_day": 1681,
+      "what": "NVIDIAのプロプライエタリなGPUカーネルドライバを置き換える、クリーンルーム実装のRust製no_std Linuxカーネルドライバ。",
+      "why": "既存のCUDA/PyTorch/nvidia-smi等のユーザー空間をそのまま動かしつつ、ベンダーが課すP2PやvGPU許可リストなどの制限を外せる点が注目され急速にスターを集めている。",
+      "try": "READMEの手順でnvidia_rs.koをビルドし、既存のnvidia-uvm.ko等のコンパニオンモジュールと組み合わせて読み込む。"
+    }
+  ],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.0", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0", "summary": "TurbopackでWebP対応が標準有効化され、ビルドツリービューのアロケーションも削減された"},
+    {"repo": "vitejs/vite", "version": "v8.4.1", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1", "summary": "Rolldownへのスタイルモジュールサイズ連携やResolvedEnvironmentOptions型の公開など、Rolldown移行が進んだ"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.334", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334", "summary": "/modelへの検索ボックス追加や/configでのAuto-compactウィンドウ表示など、UI周りの改善が中心"},
+    {"repo": "astral-sh/uv", "version": "0.13.12", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12", "summary": "管理対象CPython 3.11〜3.16のビルドにOpenSSL 3.5.10を同梱するよう更新"}
+  ]
+}
