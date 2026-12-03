@@ -1,0 +1,50 @@
+{
+  "edition": "daily",
+  "headline": "NSAと米テック8社が耐量子暗号への移行を呼びかけ、Cloudflareは2027年までの完全移行を表明。オープンウェイトモデルの実力差を測る分析も話題に。",
+  "reading_list": [
+    {
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "category": "インフラ",
+      "minutes": 7,
+      "why": "NSA主導の耐量子暗号(PQC)移行勧告にAnthropic・OpenAIなど米大手8社が賛同した当日に、Cloudflare自身が2027年までの全面移行計画を公式ブログで発表した一次情報。",
+      "takeaway": "CDN/ネットワーク事業者が実際にPQCへ移行する際の具体的なロードマップと、何がボトルネックになるかが分かる。"
+    },
+    {
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "VPN製品に耐量子鍵交換を実装したTailscale自身による技術解説で、今日話題のPQC移行を実装レベルで深掘りできる一次情報。",
+      "takeaway": "実プロダクトにPQC鍵交換を組み込む際の設計判断と、既存プロトコルとの互換性の取り方が具体的に分かる。"
+    },
+    {
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "category": "AI",
+      "minutes": 10,
+      "why": "著者本人による、オープンウェイトモデルとクローズドモデルの実力差を定量的に比較した分析記事。",
+      "takeaway": "LLM API選定やセルフホストを検討する際に、オープンウェイトモデルが今どの水準まで追いついているかの目安が得られる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "language": "Rust",
+      "stars": 4745,
+      "stars_per_day": 2372,
+      "what": "AIエージェント向けに作られた、pure Rust製の軽量な3D B-repモデリングエンジン。CLI・WASM・MCPサーバーとして使える。",
+      "why": "953MBのBlenderデスクトップスタックとbpyスクリプティングの代わりに、宣言的なForma-Pipe言語と厳格なマニフォールドCSGブーリアンを採用し、ヘッドレスBlender比でコールドスタートが77〜89倍速く、トークン使用量も最大15.5倍少ないという性能データが示され急速にスターを集めている。",
+      "try": "README記載のCLIバイナリを導入し、MCPサーバーとしてAIエージェントに接続して3Dモデリング操作を試す。"
+    }
+  ],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.0", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0", "summary": "Turbopackの安定化（webpフラグ撤廃、ビルドツリー割り当て削減）と実験的カスタムWebpack対応の再導入が中心。"},
+    {"repo": "vitejs/vite", "version": "v8.4.1", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1", "summary": "Rolldown移行に伴う細かな不具合修正（CSSモジュールサイズ宣言、WASM SIMD未対応時のフォールバックなど）が中心。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.336", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336", "summary": "Enterprise Admin Console管理組織向けに、hooks/ステータスラインの一括適用やBedrock・GCP・Foundry接続のベースURL対応などエンタープライズ機能を追加。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.17.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0", "summary": "接続が途中で切れた際にレスポンスを自動で再送するリトライ処理の強化など、接続の信頼性向上が中心。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.171.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.171.0", "summary": "Containersの非推奨スケジューリングポリシーに警告を追加し、observability有効時のみソースマップを同梱するよう変更。"},
+    {"repo": "astral-sh/uv", "version": "0.13.12", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.12", "summary": "管理対象CPython 3.11〜3.16にOpenSSL 3.5.10を同梱し、バージョン指定子をシェルでクオートするようドキュメントを改善。"}
+  ]
+}
