@@ -1,0 +1,139 @@
+{
+  "edition": "weekly",
+  "headline": "量子耐性暗号を巡る国家レベルの議論とAIエージェント運用ツールの急増、そしてRustでLinuxカーネル空間を書き直す動きが目立った週。",
+  "trends": [
+    "量子耐性暗号(PQC)が国家レベルの話題に発展し、NSAの移行勧告とAnthropicの格子暗号研究を巡る憶測、それに対するCloudflareやTrail of Bitsの技術的な反論が相次いだ。",
+    "Claude Codeの並列運用ダッシュボードやCopilotのマルチエージェントレビュー、AIエージェント攻撃を欺くデコイ基盤など、「AIエージェントをどう束ねて安全に運用するか」が焦点になっている。",
+    "NVIDIA向けクリーンルームLinuxカーネルドライバなど、低レイヤーのシステムソフトウェアをRustで書き直す動きがスター急増という形で大きな注目を集めた。"
+  ],
+  "reading_list": [
+    {
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "category": "インフラ",
+      "minutes": 10,
+      "why": "Anthropicが発表した格子暗号(module lattice)向けの量子アルゴリズムが現実の暗号を破るものかどうか、セキュリティ専門企業が技術的に検証して答えている回のため、今週最大の暗号ニュースの実態を把握できる。",
+      "takeaway": "今回のAnthropicの結果が実用的なPQC(耐量子暗号)を直ちに破るものではない理由と、どこまでが本当の進展なのかの技術的な線引きがわかる。"
+    },
+    {
+      "url": "https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7",
+      "title": "著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "普段使っているRust製OSSに対して形式検証ツールLean 4を実際にかけてバグを発見した一次情報であり、Rustの「安全」が保証する範囲と保証しない範囲を具体例で学べる。",
+      "takeaway": "型システムだけでは防げないロジックバグの種類と、形式検証をどこまで現実のOSSに適用できるかの手触りがわかる。"
+    },
+    {
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "category": "AI",
+      "minutes": 6,
+      "why": "単一モデルではなく複数の独立したAIレビュアーを組み合わせる設計をGitHub自身が解説する一次情報で、コードレビューにAIエージェントを組み込む際の設計判断の参考になる。",
+      "takeaway": "複数AIレビュアーを並行実行して見落としを減らす仕組みの要点と、その設計上のトレードオフがわかる。"
+    },
+    {
+      "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
+      "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
+      "category": "AI",
+      "minutes": 5,
+      "why": "Claude Codeを複数並行で動かす運用は読者自身も直面しやすい課題で、実際に作者が自分用ツールを作った一次情報のため再現しやすい。",
+      "takeaway": "複数のClaude Codeセッションを並行運用する際にどこで迷子になりやすいか、それを可視化するダッシュボードの発想がわかる。"
+    },
+    {
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "レビュー指摘の再発防止をルール追加で対応するのではなく自動検証に置き換えるという、チーム開発の運用改善に直結する主張のため。",
+      "takeaway": "「ルールを増やす」対応が形骸化しやすい理由と、検証の自動化に置き換える際の考え方の筋道がわかる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "language": "Rust",
+      "stars": 6644,
+      "stars_week": 5810,
+      "what": "NVIDIAの非公開カーネルドライバに依存せず、Linux上でNVIDIA GPUを動かすことを目指すクリーンルーム実装のRust製カーネルドライバ(`nvidia_rs.ko`、`#![no_std]`)。",
+      "why": "既存のNVIDIA公式userspace（libcuda.so、nvidia-smi、PyTorch、cuDNN、NCCL、llama.cppなど）と互換性を保ったままカーネル空間だけを置き換える設計が評価され、スターが急増している。",
+      "try": "READMEのビルド手順に従い対象カーネル向けに`nvidia_rs.ko`等をビルドし、既存のNVIDIA userspaceライブラリと組み合わせて動作確認する（詳細はリポジトリのREADME参照）。"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "language": "Rust",
+      "stars": 45186,
+      "stars_week": 3808,
+      "what": "対象のWebサイトやアプリ、ゲームの動作を実インスペクションツールで解析し、AIコーディングエージェントに模倣版を実装させ、元と比較しながら反復改善するオープンソースのクリーンルームエンジン（Rust製）。",
+      "why": "単なるAIコード生成ではなく「調査→実装→比較→改善」のループを自動化している点が新しく、多言語対応や大規模なスター増加からも注目度の高さがうかがえる。",
+      "try": "公式サイトからダウンロードし、対象（Webサイトやアプリ）を指定して再現したい内容を自然文で伝えると、解析・実装・検証のループが走る（詳細はREADME参照）。"
+    },
+    {
+      "repo": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "language": "JavaScript",
+      "stars": 3238,
+      "stars_week": 1858,
+      "what": "AIコーディングIDE「Antigravity 2.0」向けの拡張機能で、UI翻訳、コンパクトな進捗表示、コンテキスト・キャッシュ使用量の監視、セッション分岐、ローカル使用量パネルなどを追加する。",
+      "why": "複数のAIコーディングエージェントを並行運用する際にコンテキストやキャッシュ消費、セッション管理を可視化したいという実務ニーズに応えており、同じ週にClaude Code並行運用のダッシュボード記事が注目されたのと同じ流れにある。",
+      "try": "Antigravity 2.0にプラグインとしてインストールし、追加されたパネルからコンテキスト/キャッシュ使用量やセッション分岐を確認する（詳細はREADME参照）。"
+    }
+  ],
+  "deep_dive": {
+    "repo": "nvdriver/nvdriver",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "overview": "nvdriverは、NVIDIAの非公開カーネルドライバに依存せずLinux上でNVIDIA GPUを動かすことを目指す、クリーンルーム実装のRust製カーネルドライバ(`nvidia_rs.ko`)。CUDAやVulkan/OpenGLなど既存のNVIDIA userspaceライブラリとの互換性を保ったまま、カーネル空間の実装だけをオープンソースで置き換えることを狙っている。目的は、プロプライエタリドライバが課す制限なしに、コア機能・CUDA計算・3Dグラフィックス・Wayland/X11での映像出力までフルサポートすることとされている。",
+    "how_it_works": "`#![no_std]`のRustで書かれたLinuxカーネルモジュールとして実装されており、メモリ安全性をカーネル空間に持ち込む設計になっている。`nvidia_rs_modeset.ko`や`nvidia_rs_drm.ko`といった機能別の補助モジュールに分割されており、モード設定やDRM統合を個別に扱える構成になっている。既存のNVIDIA公式userspace（libcuda.so、libnvidia-ml.so、nvidia-smi、NVENC/NVDECなど）とバイナリ互換を保つことを設計目標にしており、PyTorch・cuDNN・NCCL・llama.cppといった上位スタックを変更せず動かせるとされている。対象はLinux版のみで、Windows版は別リポジトリ（nvdriver/nvdriver-windows）に分かれている。",
+    "use_cases": [
+      "プロプライエタリなNVIDIAドライバのライセンス条件や制限を避けたいLinux環境でのGPU利用",
+      "カーネル空間のドライバをRustで安全に書く設計を学ぶ実例として",
+      "CUDA/PyTorchなどのGPUワークロードをオープンソーススタックだけで動かしたい場合"
+    ],
+    "try": [
+      "READMEのビルド手順に従い、対象のLinuxカーネル向けに`nvidia_rs.ko`等をビルドする（詳細手順はリポジトリ参照）",
+      "既存のNVIDIA userspaceライブラリ（libcuda.so等）やPyTorch等をそのまま使い、ドライバ部分だけ置き換えて動作確認する"
+    ],
+    "compare": "READMEにはWindows版が別リポジトリ(nvdriver/nvdriver-windows)である旨の記載はあるが、他の既存オープンソースドライバとの技術的な比較は本文中に見当たらないため記載なし。"
+  },
+  "talks": [
+    {
+      "url": "https://speakerdeck.com/nakamasato/ibento-kudou-no-claude-code-ningen-proxy-o-yameru-daiippo",
+      "title": "イベント駆動のClaude Code - 人間Proxyをやめる第一歩",
+      "event": "AI社会実装勉強会第65回",
+      "why": "イベントとAIの間で人間が転記・中継だけを担う「人間Proxy」をやめるため、Claude Codeをリモートでイベント駆動に動かす3つの方法を紹介する発表で、Claude Codeの実運用設計の参考になる。"
+    },
+    {
+      "url": "https://speakerdeck.com/bbrbbq/20261128-ml15minutes-adapt-bench-jiko-kaizen-dekoi",
+      "title": "AIエージェント型攻撃を欺く自己改善デコイと、その能力を測るベンチマーク基盤「ADAPT-Bench」",
+      "event": "ML15Minutes",
+      "why": "AIエージェントが攻撃者になる時代を見据え、攻撃してくるAIを自己改善型のデコイで欺く仕組みと、その能力を測るベンチマークを提案しており、AIエージェント時代のセキュリティ対策として先端的な内容。"
+    },
+    {
+      "url": "https://speakerdeck.com/aoi1/minna-de-tsuku-te-kowashi-te-naoshi-te-manabou-kubernetes-haifuyou-1",
+      "title": "みんなでつくって壊して 直して学ぼう！Kubernetes！",
+      "event": "YAPC::Tokyo 2026",
+      "why": "Kubernetesを実際に構築・壊して・直す体験を通して仕組みを学ぶハンズオン資料で、コンテナ・インフラの内部理解を深めたい読者に向いている。"
+    }
+  ],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.0", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0", "summary": "ビルドツリーのアロケーション削減やTurbopackでのwebp常時有効化など、ビルド・パフォーマンス改善が中心。"},
+    {"repo": "vitejs/vite", "version": "v8.4.1", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1", "summary": "Rolldown関連のスタイルモジュールサイズ対応や依存関係更新を含む軽微な機能追加・バグ修正リリース。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.337", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337", "summary": "ターミナルからgit/owner repo指定で直接プラグインをインストールできる`/plugin install`など、mod関連機能の強化。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.17.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0", "summary": "認証情報が無い場合に`CredentialsError`を投げる、接続エラー時にホスト名や原因を明示するなど、接続エラー周りの挙動改善が中心。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.171.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.171.0", "summary": "Containersのデフォルトスケジューリングポリシーが非推奨になったことを知らせる警告を追加。"},
+    {"repo": "astral-sh/uv", "version": "0.13.13", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13", "summary": "wasm32-pyemscripten向けターゲットトリプルの追加など、Pyodide/wasmターゲット対応を強化。"}
+  ],
+  "headlines": [
+    {"url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/", "title": "NSA advises immediate transition to post-quantum cryptography", "category": "インフラ", "note": "NSAが量子耐性暗号への移行を勧告"},
+    {"url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/", "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」", "category": "インフラ", "note": "米政府勧告に大手8社が賛同"},
+    {"url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1", "title": "パスキーは最強で美しいよ、正しく実装すればね", "category": "その他", "note": "正しい実装前提のパスキー解説"},
+    {"url": "https://forest.watch.impress.co.jp/docs/news/2160294.html", "title": "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に", "category": "AI", "note": "ObsidianがClaude/ChatGPTに接続"},
+    {"url": "https://an.dywa.ng/ecc.html", "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?", "category": "AI", "note": "AIが既知の暗号攻撃を再発見?"},
+    {"url": "https://vercel.com/blog/ai-sdk-7-1", "title": "AI SDK 7.1", "category": "AI", "note": "Vercel AI SDK 7.1が公開"},
+    {"url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/", "title": "How do you build securely when AI is writing more of the code?", "category": "AI", "note": "AI生成コード時代のセキュリティ"},
+    {"url": "https://blog.cloudflare.com/varlock-joins-cloudflare/", "title": "Varlock is joining Cloudflare", "category": "インフラ", "note": "schema検証ツールVarlockを買収"},
+    {"url": "https://lwn.net/Articles/1110585/", "title": "code.opensuse.org shutting down", "category": "インフラ", "note": "openSUSEのコードフォージ終了"},
+    {"url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli", "title": "Agents can now investigate and manage Vercel Firewall from the CLI", "category": "インフラ", "note": "CLIからAIがFirewallを管理可能に"}
+  ]
+}
