@@ -1,0 +1,56 @@
+{
+  "edition": "daily",
+  "headline": "AnthropicとOpenAIが暗号技術の弱点について共同声明を出し、OpenSSHの鍵更新やESLintのRust化議論など足元のセキュリティ・ツール整備にも関心が向いた一日。",
+  "reading_list": [
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "category": "AI",
+      "minutes": 5,
+      "why": "競合するAnthropicとOpenAIが揃って暗号技術の弱点について声明を出した、今日最大の一次情報だから。",
+      "takeaway": "現在のオンライン暗号のどこに弱点が指摘されているか、両社の公式見解を把握できる。"
+    },
+    {
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "category": "インフラ",
+      "minutes": 3,
+      "why": "SSH鍵生成の既定アルゴリズムが変わる実コミットで、サーバーを運用する人に直接関係するため。",
+      "takeaway": "今後 ssh-keygen のデフォルトで生成される鍵の種類と、その変更理由がわかる。"
+    },
+    {
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "title": "Why not rewrite ESLint in Rust?",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "JS/TSツールチェーンのRust移行をめぐる判断を、ESLint開発陣本人の議論から読めるため。",
+      "takeaway": "ESLintをRustで書き直さない（あるいは書き直す）際に効いてくるトレードオフの論点が整理できる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "language": "Rust",
+      "stars": 1448,
+      "stars_per_day": 290,
+      "what": "OpenAIが公開した、MCP経由でファイルシステム操作をエージェントに提供するツール。",
+      "why": "OpenAI自身によるMCP実装としてHNで取り上げられ、注目度が上がっている。",
+      "try": "READMEの手順に沿ってMCPクライアントに登録して試す（具体的なコマンドはREADMEに記載なし）。"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "anthropics/claude-code",
+      "version": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "summary": "ターミナルから `/plugin install <repo>` で即プラグイン導入できるようになり、フックが受け取るMCPサーバー情報に `built_in` フラグが追加された。"
+    },
+    {
+      "repo": "astral-sh/uv",
+      "version": "0.13.13",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+      "summary": "Pyodide向けwasm32ターゲットを追加し、PEP 723インラインメタデータの未宣言index検出時のヒントを修正、プレビューでプロキシインデックス対応が進んだ。"
+    }
+  ]
+}
