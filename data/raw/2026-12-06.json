@@ -1,0 +1,1811 @@
+{
+ "date": "2026-12-06",
+ "weekday": "日",
+ "edition": "daily",
+ "collected_at": "2026-12-06T07:04:00+09:00",
+ "errors": {},
+ "items": [
+  {
+   "source": "Hacker News",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "summary": "",
+   "score": 665,
+   "meta": {
+    "comments": 527,
+    "discussion": "https://news.ycombinator.com/item?id=50775641",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "summary": "",
+   "score": 114,
+   "meta": {
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=50776787",
+    "score_label": "points"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "summary": "",
+   "score": 248,
+   "meta": {
+    "comments": 94,
+    "discussion": "https://news.ycombinator.com/item?id=50774578",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "summary": "",
+   "score": 480,
+   "meta": {
+    "comments": 248,
+    "discussion": "https://news.ycombinator.com/item?id=50772977",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "summary": "",
+   "score": 129,
+   "meta": {
+    "comments": 68,
+    "discussion": "https://news.ycombinator.com/item?id=50775795",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "summary": "",
+   "score": 754,
+   "meta": {
+    "comments": 378,
+    "discussion": "https://news.ycombinator.com/item?id=50770970",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "summary": "",
+   "score": 136,
+   "meta": {
+    "comments": 77,
+    "discussion": "https://news.ycombinator.com/item?id=50777628",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "summary": "",
+   "score": 195,
+   "meta": {
+    "comments": 194,
+    "discussion": "https://news.ycombinator.com/item?id=50773224",
+    "score_label": "points"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenEMR Electronic Health Record Platform Under Siege",
+   "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "summary": "",
+   "score": 115,
+   "meta": {
+    "comments": 39,
+    "discussion": "https://news.ycombinator.com/item?id=50772881",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "summary": "",
+   "score": 102,
+   "meta": {
+    "comments": 51,
+    "discussion": "https://news.ycombinator.com/item?id=50773105",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "FreeHand",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "summary": "",
+   "score": 349,
+   "meta": {
+    "comments": 162,
+    "discussion": "https://news.ycombinator.com/item?id=50770612",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "summary": "",
+   "score": 160,
+   "meta": {
+    "comments": 33,
+    "discussion": "https://news.ycombinator.com/item?id=50775540",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+   "url": "https://scene.p10node.org/en",
+   "summary": "",
+   "score": 127,
+   "meta": {
+    "comments": 11,
+    "discussion": "https://news.ycombinator.com/item?id=50734761",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "summary": "",
+   "score": 947,
+   "meta": {
+    "comments": 419,
+    "discussion": "https://news.ycombinator.com/item?id=50772169",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "summary": "",
+   "score": 617,
+   "meta": {
+    "comments": 362,
+    "discussion": "https://news.ycombinator.com/item?id=50771319",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+   "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+   "summary": "",
+   "score": 155,
+   "meta": {
+    "author": "yummydum",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+   "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
+   "summary": "",
+   "score": 169,
+   "meta": {
+    "author": "tsuemura",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
+   "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
+   "summary": "",
+   "score": 37,
+   "meta": {
+    "author": "ntk221",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+   "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+   "summary": "",
+   "score": 29,
+   "meta": {
+    "author": "isosea",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI",
+    "フロントエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "Claude Code のサブスクリプションで e2e を動かす",
+   "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+   "summary": "",
+   "score": 25,
+   "meta": {
+    "author": "tsuemura",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+   "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+   "summary": "",
+   "score": 51,
+   "meta": {
+    "author": "kazunori279",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "Skill / MCP と計測でたわむれる",
+   "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+   "summary": "",
+   "score": 12,
+   "meta": {
+    "author": "ryusa",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+   "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+   "summary": "",
+   "score": 14,
+   "meta": {
+    "author": "imaimai17468",
+    "score_label": "likes"
+   },
+   "categories": [
+    "フロントエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "47年前のPCでLLM",
+   "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+   "summary": "",
+   "score": 29,
+   "meta": {
+    "author": "chura_mu",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "無料のCloudflareでMinecraftサーバーを動かす",
+   "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+   "summary": "",
+   "score": 39,
+   "meta": {
+    "author": "yadokani389",
+    "score_label": "likes"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
+   "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+   "summary": "",
+   "score": 17,
+   "meta": {
+    "author": "bbq_all_stars",
+    "score_label": "likes"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+   "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+   "summary": "",
+   "score": 19,
+   "meta": {
+    "author": "motowo",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "Orca Botsが便利すぎたので色々作ってみた",
+   "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+   "summary": "",
+   "score": 67,
+   "meta": {
+    "author": "teru2teru",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
+   "url": "https://zenn.dev/fusic/articles/36d293c5202806",
+   "summary": "",
+   "score": 7,
+   "meta": {
+    "author": "takanaya4th",
+    "score_label": "likes"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "そろそろ Active Directory は終わりにしようか",
+   "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+   "summary": "※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。 TL;DR Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T17:35:58+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "空気が重かったチームを、愚者のふりをして立て直した話",
+   "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
+   "summary": "はじめに 株式会社カオナビのアドベントカレンダー 3日目を担当する、高井です。 今年の1月から、僕は初めてチームリーダーになりました。そして、誰も話さない、空気の重いチームを作ってしまいました。そこから約1年。あの沈黙のチームが、「あったかいチーム」と言われるまでになりま...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-03T11:44:32+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
+   "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
+   "summary": "はじめに 「個人情報流出のお知らせとお詫び」というメールが届いたり、どこかの会社から情報が漏洩したというニュースが流れてきたり。 毎日のように、どこかで情報漏洩が起きている気がします。 一方で最近は、Google や Apple、Microsoft のアカウントでログイン...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-03T07:09:28+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+   "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+   "summary": "🐛この記事の概要 生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？ 「脆弱性に...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-03T17:31:57+09:00"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
+   "url": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d",
+   "summary": "はじめに こんにちは！一人アドカレ5日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の5日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T21:25:43+09:00"
+   },
+   "categories": [
+    "AI",
+    "フロントエンド",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "生成AIパスポートの取り方",
+   "url": "https://qiita.com/tou_kenichiro/items/5557ac77886d4e2e15fc",
+   "summary": "この記事は SEIYU&TRIAL Advent Calendar 2026 の 5 日目の記事です。 前日は@Plathさんの『心理学でプロジェクトチームを考える』という記事でした。 「テストは全部通ったのに、障害が起きた箇所はそもそもテスト対象に入っていなかった」という...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:09:26+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜",
+   "url": "https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a",
+   "summary": "免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。 自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜 はじめに：自由参加の...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:09:04+09:00"
+   },
+   "categories": [
+    "AI",
+    "フロントエンド",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "初めての開発業務で意識しておいた方が良いこと10選",
+   "url": "https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6",
+   "summary": "はじめに 今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T07:03:52+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める",
+   "url": "https://qiita.com/arrra/items/7427185a60e23b3e7ea6",
+   "summary": "はじめに 私は普段 UI/UX デザイナーとして働いています。最近は仕様駆動開発で、企画から実装までを AI と進めることが増えました。ただ、回していて気づいたのは、デザインの工程だけがどこにもないことでした。この記事は、その穴を「デザインハーネス」という考え方とスキルで...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:08:43+09:00"
+   },
+   "categories": [
+    "AI",
+    "フロントエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "ClaudeCodeで3Dアニメを作ってみたら地球がたこ焼きになった。",
+   "url": "https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019",
+   "summary": "この記事は、Dotlog Advent Calendar 2026 シリーズ1の1日目の記事です。 はじめに AIの3Dモデリングがすごい！みたいな話をよくみた1年だった気がします。 例に漏れず、作業の片手間で私もClaudeCodeにPython で Blender を...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T13:12:58+09:00"
+   },
+   "categories": [
+    "AI",
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "未経験から就活1ヶ月で内定をもらうまで：学習期間と就活の振り返り",
+   "url": "https://qiita.com/Elu_72b/items/b59d84d40a8bea72fb14",
+   "summary": "はじめに この記事は RUNTEQ Advent Calendar 2026 の 4日目の記事です。 こんにちは、エリュです。 酒類販売の仕事を約2年、事務職を約1年経験したあと、2025年8月からRUNTEQでWeb開発の学習を始めました。 就活は約1ヶ月で、自...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T23:11:35+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる",
+   "url": "https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480",
+   "summary": "はじめに Microsoft 365 Copilot Chat（以下、Copilot Chat）でスキルが使えるようになりました。SKILL.md か ZIP をアップロードするか、チャットの中で作ることができます。 チャットの中で頼むと、以下のようにスキルが作られます。...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-03T12:33:27+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "使われるほど粗利が減るAIサービス。安いモデルに替えても45%しか下がらず、効いたのは高いモデルを呼ぶ回数だった",
+   "url": "https://qiita.com/jksoft/items/38c15c16fd838799e42d",
+   "summary": "この記事は 株式会社ウフル Advent Calendar 2026 の5日目です。 「日常的に使ってもらうことが売りなら、使われるほど原価が増えて、成功するほど粗利が減る構造では？」 ハッカソンで作ったサービスについて、チームのメンバーからもらった指摘です。 AIを...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:03:45+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "AIに作らせたモックが「2回目のデプロイ」で落ちた～モック段階で決めておくべきDB更新方法～",
+   "url": "https://qiita.com/warabi714/items/a62e87af568d1a53455b",
+   "summary": "はじめに 先日副業で受けた Web システムのモックが、2回目のデプロイで落ちるという事象がありました。 今回はその原因と対応を備忘録として残しておこうと思い、執筆しました。 デプロイが落ちた際の概要は以下の通り。 ローカルでは問題なく動き、1回目のデプロイも成功していま...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:09:38+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "数学でサンタさんの足音をクリスマスっぽくしてみた",
+   "url": "https://qiita.com/yui949/items/4e54859318daf7e26a37",
+   "summary": "目次 1.はじめに 2.数学むずい 3.授業で習ったこと 4.やってみるよ 5.さいごに 1. はじめに こんにちは！開いてくれて謝謝です。watnowのゆいです。 https://qiita.com/yui949/items/d5920433d580b3f12426 ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T01:29:25+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "OpenWiki ─ コードベースの Wiki を AI エージェントに書かせて保守させる",
+   "url": "https://qiita.com/futomaru/items/1f193f3b2654e81da4ae",
+   "summary": "はじめに こんにちは！ 今回は、LangChain が公開している OpenWiki を触ってみます！ 「AIエージェントにリポジトリを触らせているけど、毎回コードを読み直させている時間がもったいない」、AIを活用した開発ではあるあるかなと思います。そのようなシーンで活躍...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T10:14:53+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "非線形データで線形回帰すると何が起きる？",
+   "url": "https://qiita.com/Islay_tr/items/16f163b1ea168062f3da",
+   "summary": "結論から言うと、ある仮定のもとで、線形回帰は非線形データの（informativeな射影の）「向き」を当てることができます。そしてこれは結構嬉しいことです。 また大前提として、データがどんな構造（非線形性・相互作用）を持っていたとしても、線形回帰をしてはいけないということは...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T01:00:08+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "DuoとSecure Access、そしてAI Guardrailsを試してみる",
+   "url": "https://qiita.com/udagaaaa/items/92b6878d36c987335787",
+   "summary": "はじめに この記事はCisco Systems Japan Advent Calendar 2026 12/5の記事です。 https://qiita.com/advent-calendar/2026/cisco 「Duo SSO を真ん中に置いて、Entra ID のユ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:12:20+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "ポケモン151匹で一番長くなるしりとりを見つけたい①【深さ優先探索編】",
+   "url": "https://qiita.com/ishi720/items/8e108332ffed2b833587",
+   "summary": "はじめに ポケモンしりとりで、一番長く続けられる最強の並びを知っていたら、ポケモンしりとりマスターになれると思いませんか？ ということで、初代ポケモン151匹で一番長く続くしりとりの並びを見つけて、ポケモンしりとりマスターを目指すことにしました。 151匹の並べ方は膨大で...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:07:56+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "AI時代にヒトにしか書けない記事を書く",
+   "url": "https://qiita.com/tqnserver/items/487e06dc6d827ebae0ce",
+   "summary": "はじめに 「人が書きましたカレンダー」を見て、ヒトにしか書けないことを書いてみたいと思い、この記事を書きました。 AIに書けないもの 昨今の目まぐるしいAIの進化の中で、ここ数年はヒトにしか書けない記事とはどんなものか考えることが多いです。 そんな中でよく考えるのが次の...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:06:57+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
+   "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+   "summary": "3 政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 （「グッド！モーニング」2026年12月5日放送分より） 行政相...",
+   "score": 256,
+   "meta": {
+    "published": "2026-12-05T07:05:21Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/collaborative-requirements-definition",
+   "summary": "※この記事は、2026 Speee Advent Calendar5日目の記事です。 昨日の記事はこちら こんにちは、デジタルトランスフォーメーション事業本部のエンジニアの中嶋 学です。 開発の要件定義で、「要件が決まらない」「システムとしてのあるべき姿を議論しているのに、なかなか前に進まない」と足踏みした経験はないでしょうか...",
+   "score": 99,
+   "meta": {
+    "published": "2026-12-05T02:46:35Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+   "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+   "summary": "この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 はじめに 皆様、DuckDB使ってますか？ 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon R...",
+   "score": 17,
+   "meta": {
+    "published": "2026-12-05T13:14:41Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
+   "url": "https://note.com/110416/n/n4bd75dd7586b",
+   "summary": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ...",
+   "score": 89,
+   "meta": {
+    "published": "2026-12-05T05:38:50Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AIで失敗しがちなHTMLコーディング",
+   "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+   "summary": "AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによ…",
+   "score": 32,
+   "meta": {
+    "published": "2026-12-05T13:17:34Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "フロントエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "PRレビューのダブルミートプロキシ問題",
+   "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+   "summary": "ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubへ貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaud...",
+   "score": 36,
+   "meta": {
+    "published": "2026-12-05T09:21:32Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "秋田の実家は売れなかった。最後は250万円払って引き取ってもらった - どかれふのExcel画廊",
+   "url": "https://www.dokarefu.com/entry/jikkajimai_shobun",
+   "summary": "※本記事はアフィリエイト広告を利用しています。 2025年12月、母が亡くなった。 91歳だった。 父が亡くなってからの15年、母は秋田の実家で一人暮らしをしていた。 それから1年かけて、実家じまいを進めてきた。 電気、片付け、墓と仏壇。 この記事は、その最後。 実家そのものを手放した話だ。 結論から書くと、実家は...",
+   "score": 232,
+   "meta": {
+    "published": "2026-12-03T07:45:02Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？",
+   "url": "https://miyakawataku.hatenablog.com/entry/20261205/1796479829",
+   "summary": "サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に時間外労働を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞2026年12月5日...",
+   "score": 29,
+   "meta": {
+    "published": "2026-12-05T14:11:36Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "M365界隈出身のエンジニアが「一人情シス」を任されたらどう勝つか 〜25拠点・500人規模のレガシー企業を安くモダンに変革する設計図〜 - Qiita",
+   "url": "https://qiita.com/naunari/items/654b8456e41fae0727c7",
+   "summary": "はじめに 私は色々とタラレバを考えるのが好きな人間です。 最近見た動画で、一人情シスの天国と地獄を知ったのですが、地獄はともかく天国の世界は色々と考えるのが面白いです。 一人情シスの天国、それはつまりNWからアプリケーションまで、すべてのレイヤーを自分の思い通りのまま決定できる世界、エンジニアとしては...",
+   "score": 98,
+   "meta": {
+    "published": "2026-12-04T23:39:35Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics ...",
+   "score": 7,
+   "meta": {
+    "published": "2026-12-05T18:00:26Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
+   "url": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
+   "summary": "Museの基本情報 提供元 Meta 種類 パーソナルAIエージェント 日本での提供開始 2026年10月23日 使える場所 iOS・Android・Web 料金 基本機能の多くは無料 有料プランあり 一言でいうと あなたのことを理解して、 日々の用事を 進めてくれるAI このLTの使い方：いつもの生活 → 記録が溜まる → AIが分析 連携するアプリや...",
+   "score": 38,
+   "meta": {
+    "published": "2026-12-05T03:15:11Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "#28 Rex",
+   "url": "https://blog.lai.so/2026-12-05/",
+   "summary": "前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから...",
+   "score": 12,
+   "meta": {
+    "published": "2026-12-05T12:26:15Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "『Yahoo!メールで名前や件名等を無断で7年以上外部送信していた』とLINEヤフーが発表「ガバガバすぎて」ただ流出事件は過去に何回もあって法律に抵触する可能性",
+   "url": "https://togetter.com/li/2778955",
+   "summary": "日経 データ・調査報道 @nkinvestigation 日経「データ・調査報道センター」公式アカウント。NIKKEI Investigation/消えゆく沃野/売られる位置情報/マンション不都合な真実/テック社会の罠/フェンタニル密輸問題/知の未来図/エビデンス不全/ニッポン華僑100万人時代/記事の写真・映像・テキストの転載、改変、AIを用いた...",
+   "score": 13,
+   "meta": {
+    "published": "2026-12-05T08:28:02Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions - AWS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+   "summary": "88% of agent pilots stall. Learn what the rest do differently",
+   "score": 5,
+   "meta": {
+    "published": "2026-12-03T04:21:43Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -",
+   "url": "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
+   "summary": "ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DBは、どんな構成か？ AI-NATIVE SAAS DATABASE / re:Invent 2026 01 / 12 01 / EXPERIENCE...",
+   "score": 29,
+   "meta": {
+    "published": "2026-12-05T08:10:43Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい | NHKニュース",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
+   "summary": "家事代行サービスを手がける「ベアーズ」は、不正アクセスを受け、サービスの利用者9万7000人分余りの氏名、住所、電話番号、メールアドレス、口座情報、それに鍵を管理する情報などが漏えいしたと発表しました…",
+   "score": 10,
+   "meta": {
+    "published": "2026-12-04T19:53:17Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "形式手法特論：Lean における帰納法と Knaster-Tarski の不動点定理 #kernelvm / Kernel VM Study Hokuriku Part 9",
+   "url": "https://speakerdeck.com/ytaka23/kernelvm-hokuriku-09-001",
+   "summary": "Kernel/VM 探検隊@北陸 Part 9 で使用したスライドです。 近頃、Riemann 予想のニュースにも登場した Lean が注目を集めています。Lean に代表される 定理証明支援系では、無限通りの入力に対して網羅的な検査を行うため、帰納法の原理が利用されます。この帰納法の原理の本質的…",
+   "score": 59,
+   "meta": {
+    "published": "2026-12-05T03:23:54Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
+   "url": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
+   "summary": "ハードウェアレビュー系ニュースサイトのPhoronixにより2026年11月4日、SynapticsがオープンソースのDisplayLinkドライバー「Vino」の開発を法的に阻止した可能性が高いと報じられました。 Synaptics Appears To Use Legal Threats To Block Open-Source DisplayLink Driver - Phoronix https://www.phoronix.com/news/S...",
+   "score": 12,
+   "meta": {
+    "published": "2026-12-05T09:02:07Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "OpenAI News",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "score": null,
+   "meta": {
+    "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "OpenAI News",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "score": null,
+   "meta": {
+    "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "OpenAI News",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "score": null,
+   "meta": {
+    "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "OpenAI News",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "score": null,
+   "meta": {
+    "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "OpenAI News",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "score": null,
+   "meta": {
+    "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Hugging Face Blog",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Hugging Face Blog",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Hugging Face Blog",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "Thu, 03 Dec 2026 15:55:32 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Hugging Face Blog",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "Thu, 03 Dec 2026 05:01:31 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Amazon Ergo 1.0 is now available in Token Pass",
+   "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T21:22:00.000Z"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Vercel Drives now supports named snapshots",
+   "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T20:00:00.000Z"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Elastic build machines can now select a 14 vCPU machine",
+   "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T18:00:00.000Z"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Vercel CLI supports OIDC token exchange",
+   "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T14:50:00.000Z"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+   "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T00:00:00.000Z"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Cloudflare Blog",
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+   "score": null,
+   "meta": {
+    "published": "Thu, 03 Dec 2026 12:13:29 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "LWN.net",
+   "title": "Security updates for Friday",
+   "url": "https://lwn.net/Articles/1111598/",
+   "summary": "Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromiu",
+   "score": null,
+   "meta": {
+    "published": "Fri, 04 Dec 2026 14:15:12 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "LWN.net",
+   "title": "NixOS 26.11 released",
+   "url": "https://lwn.net/Articles/1111447/",
+   "summary": "Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME 51 and GCC 16.",
+   "score": null,
+   "meta": {
+    "published": "Thu, 03 Dec 2026 23:50:04 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "近況報告LT (三浦半島.rb #11)",
+   "url": "https://speakerdeck.com/muno92/miurahantorb-11",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T10:31:08-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "PHP8.6で実装された関数の部分適用の説明",
+   "url": "https://speakerdeck.com/uegaki_masahiro/php8-6-de-jissou-sareta-kansuu-no-bubun-tekiyou-no-setsumei",
+   "summary": "https://sapporo-php-study-meeting.connpass.com/event/379082/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:21:45-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "20年越しに修正されたバグ",
+   "url": "https://speakerdeck.com/uegaki_masahiro/20-toshikoshi-ni-shuusei-sareta-bagu",
+   "summary": "2026年11月28日に北海道札幌市北区で開催されたPHP Sapporo #2で発表したセッションの資料です。 https://sapporo-php-study-meeting.connpass.com/event/379082/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T07:16:14-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "サイレンレーダー札幌 - 札幌すごいAIハッカソン2026",
+   "url": "https://speakerdeck.com/makies/sairen-reda-sapporo",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T05:13:23-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Storage On Ceph",
+   "url": "https://speakerdeck.com/sat/storage-on-ceph",
+   "summary": "Kernel/VM探検隊@北陸 Part 9の発表スライドです イベントページ https://kernelvm.connpass.com/event/404589/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T03:14:40-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "ThermoForge 熱抵抗シミュレータ 操作マニュアル",
+   "url": "https://speakerdeck.com/beetech/thermoforge-netsu-teikou-shimyureta-sousa-manyuaru",
+   "summary": "本マニュアルは、ブラウザ上で発熱部品の配置や基板サイズを変更した際の熱抵抗（$\\theta_{JA}$・$\\Psi_{JB}$・$\\Psi_{JT}$）やジャンクション温度（$T_j$）の差分を短時間で比較できる基板熱解析ツール「ThermoForge」の操作方法をまとめたガイドである。基板設計の初期検討向けに簡略化された熱解析の使い方を、画面構成やクイックスタート手順から、基板・冷却・部品（プリセットや熱抵抗・ビア設定）のモデル設定、5種類のビュー（温度・熱伝導経路・熱流動・放熱密度・3D）やドラッグ操作による解析ビューの見方・扱い方まで体系的に解説する。さらに、熱抵抗ネットワークや放熱経路",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T03:13:35-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "基板熱設計のための数値熱解析：ThermoForge の実装に学ぶ 2.5 次元共役熱伝達モデル",
+   "url": "https://speakerdeck.com/beetech/thermoforge-gijutsu-kaisetsu-daigakuin-kougi",
+   "summary": "本資料は、電子基板の熱設計における数値熱解析の理論と実装を解説する大学院向け講義資料である。データシートに記載された熱抵抗（$\\theta_{JA}$）が実装基板上でそのまま適用できない物理的理由から出発し、基板を2枚の熱伝導シート、部品を2節点、気流を深さ平均ポテンシャル流としてモデル化する「2.5次元共役熱伝達モデル」の定式化と数値解法（有限体積法、ピカール反復、前処理付き共役勾配法、陰的時間積分）を詳述する。さらに、エネルギー収支やメッシュ収束性による計算結果の検証手法、部品配置や基板サイズによる感度解析・可視化の実装例、モデルの限界と拡張の方向性、および実践的な演習課題を網羅している。",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T03:09:54-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Railsから盗んだもの盗まなかったもの",
+   "url": "https://speakerdeck.com/moznion/shounanka7",
+   "summary": "湘.なんか #7の発表資料です #湘なんか https://shonanka.connpass.com/event/408918/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T02:41:35-05:00"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Claude Codeと作る自分のための音声認識／Building My Own Speech Recognition with Claude Code",
+   "url": "https://speakerdeck.com/fujiemon/claude-to-tsukuru-jibun-senyou-no-onsei-ninshiki-building-my-own-speech-recognition-with-claude-code",
+   "summary": "Aomori | Claude Code Meetupで話したLT資料です",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T02:18:08-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "あなたはいくつ知ってる？ コードの品質を上げる自動テスト手法n選",
+   "url": "https://speakerdeck.com/tsukuboshi/funabashi-anata-ha-ikutsu-shi-teru-kodo-no-hinshitsu-o-ageru-jidou-tesuto-shuhou-n-sen",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-05T01:01:55-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Building Harnesses for AI Agents",
+   "url": "https://speakerdeck.com/kazamori/building-harnesses-for-ai-agents",
+   "summary": "三宮.dev あっという間に年末！今年を振り返るLT会 https://kobe-sannomiya-dev.connpass.com/event/413245/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T22:58:32-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Building SPI Cameras and Edge AI on Zephyr RTOS Under 1MB SRAM",
+   "url": "https://speakerdeck.com/iotengineer22/202612-ossj-spicamera-up",
+   "summary": "misoji 2026/12/8 Open Source Summit Japan 2026 #OSSummit #OSSJ https://sched.co/2YNTl",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T13:27:39-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "The Zephyr Podcast Featured My PCB!",
+   "url": "https://speakerdeck.com/iotengineer22/202612-zephyr-meetup-up",
+   "summary": "misoji 2026/12/9 Zephyr Project Meetup: Shinbashi, Tokyo, Japan #ZephyrRTOS",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T13:35:17-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "4D 21 R5",
+   "url": "https://speakerdeck.com/miyako/4d-21-r5",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T09:49:54-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "「戻る」を押しても戻れないWebは、なぜ生まれる？Back Button Hijackingから考える履歴の設計",
+   "url": "https://speakerdeck.com/4o1sobblue/modoru-o-oshi-temo-modorenai-web-ha-naze-umareru",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T06:00:50-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "15分かけてReact用自作コンポーネントライブラリを宣伝したいんだよォーーーーーーーッ",
+   "url": "https://speakerdeck.com/uhyo/frontend-tokyo-2026-reject",
+   "summary": "2026-12-04 }> フロカン東京で聞けないセッション集",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T05:36:57-05:00"
+   },
+   "categories": [
+    "フロントエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "後発の Claude Duet を検証してわかった、 できること・まだできないこと",
+   "url": "https://speakerdeck.com/rfdnxbro/kouhatsu-no-claude-duet-o-kenshou-shi-te-wakata-dekiru-koto-mada-dekinai-koto-pptx",
+   "summary": "自分の代わりに動くAI！秘書・パーソナルエージェント活用事例LT会 https://aid.connpass.com/event/413796/ に登壇した際の資料です",
+   "score": null,
+   "meta": {
+    "published": "2026-12-04T04:54:55-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  }
+ ],
+ "oss": [
+  {
+   "repo": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "stars": 9585,
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "created_at": "2026-12-02",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 2022,
+   "readme": "# Forma\n\n**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**\n\n  \n\nForma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Forma-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n| Metric | Stock Headless Blender 5.3 (`bpy`) | **Forma** | Improvement |\n|---|---:|---:|---:|\n| **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |\n| **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) |\n| **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** |\n| **Binary / Install Footprint** | 953 MB | **~1.7–1.8 MB** native (**~0.8–0.99 MB** WASM) | **~530× smaller** |\n| **Peak Memory RSS** | 223 MB | **~6–14 MB** (`6.1 MB` macOS / `13.5 MB` Linux) | **~16×–36× less RAM** |\n| **MCP Tool Schema Budget** | — | **900 `o200k` tokens** (4 tools, Native = WASM) | Fused 1-turn `eval+out[]` |\n\n---\n\n## Features\n\n- **Declarative `Forma-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`)—zero fragile integer vertex indices.\n- **Fast, Watertight Pure-Rust Kernel:** Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans with automatic batch chunking & fallback for multi-hole patterns, Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, `pipe`, `loft` (`segs` 8..128), helical `thread`, `sweep`, `text3d`, and `pattern_linear`/`pattern_radial`.\n- **Spatial Constraints, Feature Queries & Deterministic Craftsmanship Lint:** Relational placement (`| on(base)`, `| align(axis, min|center|max, val)`), BVH-accelerated 3D `clearance(a, b)`, 2D `section(part, z)` loop/area queries, deterministic `features(part)` geometric fact extraction (planes, bores/bosses, symmetry, `min`/`p01`/`med` wall thickness — cached lazily per part and available via `forma inspect ` or MCP `inspect(part=...)`), Euler genus (`g`) diagnostics, and `forma lint` / `--critique` / MCP `inspect({ lint: true })` (zero-ML-weight craftsmanship checks + pairwise assembly contact graph: `INTERSECTING`, `CONTACT`, `NEAR_GAP`, `DISJOINT`; emits 0 extra tokens on clean builds).\n- **Zero-GPU Rendering & Blueprints:** Built-in 4-view (`quad`) or single-view (`front|back|right|left|top|iso`) studio PNG renderer with branchless SSAO-lite + depth silhouettes + L1-streaming pure-Rust Deflate compression (`~20–75 KB` PNG in ~2.8 ms), plus dimensioned 1200×900 vector SVG technical blueprints (`forma draw`).\n- **Universal Import, Decimation & Export:** Pure-Rust `.glb` (glTF 2.0 Y-up), `.obj`, and `.stl` importers (`load(\"item.glb\")`), topology-preserving QEM mesh decimation (`| decimate(0.5)`), native `.glb` (PBR + LSCM/triplanar UVs), faceted ISO 10303-21 `.step` (watertight planar-face solid; no analytic cylinders/NURBS), `.3mf`, `.stl`, `.obj`, `.svg`, `.png`, and `.blend` (via optional Blender bridge). Declare your model unit with `units(\"mm\")` (or `forma eval --unit mm`; default metres) and `.3mf`/`.step` carry it, `.glb` is scaled to metres.\n- **Optional Headless Server (`forma-server`):** Separate opt-in HTTP/1.1 worker crate (`cargo build --release -p forma-server`, compact static binary, `\n  \n\n---\n\n## For AI Agents\n\nForma is designed for drop-in agent use via **MCP**, **CLI**, **Agent Skills**, or **GBNF constrained decoding**:\n\n- **Let your coding agent set Forma up:** paste into Claude Code, Codex, Cursor, or Antigravity:\n  ```text\n  Run `curl -fsSL https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/agent-setup.md`, read all of it, and set up Forma for me.\n  ```\n- **Agent setup runbook:** [`docs/agent-setup.md`](docs/agent-setup.md)\n- **LLM Agent Skill:** [`SKILL.md`](SKILL.md)\n- **Machine-readable index:** [`llms.txt`](llms.txt)\n- **Full agent integration guide:** [`AGENTS.md`](AGENTS.md)\n- **Constrained-decoding grammar:** [`grammar/forma_pipe.gbnf`](grammar/forma_pipe.gbnf) (`forma spec --gbnf`)\n\n### Cross-engine goal planner\n\nUse a single Forma producer for a CAD export, or pass its mesh directly to a renderer. Conditioning and animation are available when a goal calls for them. The goal planner works backward from the requested outputs, selects producers and reuses shared prerequisites. Rigid assembly is one available recipe. [Goal planner guide](https://github.com/wrong-nebula/forma/blob/main/examples/goal-planner/README.md)\n\nAvailable engines include Forma for geometry and CAD export, [Hullyeah](https://github.com/wrong-nebula/hullyeah) for mesh conditioning and collision hulls, [BoneDry](https://github.com/wrong-nebula/bonedry) for rigging and animation, [Jolteon](https://github.com/wrong-nebula/jolteon) for lighting and rendering, and [RootCause](https://github.com/wrong-nebula/forma/blob/main/examples/goal-planner/README.md#rootcause-environments) for optional world generation.\n\n### MCP Server Setup (`forma-mcp` / `npx -p forma-3d forma-3d-mcp`)\n\nAdd Forma's MCP server (4 tools: `eval`, `inspect`, `tx`, `export` — **900 `o200k` tokens** total, with fused `eval(out=[])`, batched `export(paths=[])`, named `view`, `inspect(part/lint)`, delta-first `observe()`, staleness `sync:`, and opt-in `--log` JSONL session journaling across native & WASM) to any MCP client:\n\n```json\n{\n  \"mcpServers\": {\n    \"forma\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"-p\", \"forma-3d\", \"forma-3d-mcp\"]\n    }\n  }\n}\n```\n\nOr invoke directly from any shell-capable agent:\n```bash\nforma spec                                           ",
+   "featured_before": true
+  },
+  {
+   "repo": "ZiChuanLan/freebie-radar",
+   "url": "https://github.com/ZiChuanLan/freebie-radar",
+   "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+   "language": "TypeScript",
+   "stars": 4177,
+   "topics": [],
+   "created_at": "2026-11-12",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 605,
+   "readme": "\n  \n  资源雷达 · Resource Radar\n  全网福利、黑五好价、拼车交易、开源项目与新闻资讯的多兴趣自托管聚合雷达站\n  六大内容形态分流 · 28 类分频道目录 · 统一屏蔽词省额度 · AI 语义定级 · 多路由精准推送\n\n  ---\n  \n  \n\n  \n    简体中文 · English · 日本語\n  \n\n  \n    \n    \n    \n    \n    \n  \n\n---\n\n**资源雷达** 是一款开箱即用的多兴趣信息聚合与精准推送工作台。它从开发者社区、游戏平台、软件限免站、GitHub、Reddit、Bluesky、Telegram 与自定义 RSS 采集内容，按 **「规则初筛与统一屏蔽 → AI 语义定级 → 分频道目录 → 多路由精准推送」** 送到该去的位置：\n\n- 只想蹲羊毛？首页 **「真福利精选」** 严格锁定 AI 验真的 `freebie`，不被付费好价、拼车或新闻污染。\n- 想看 **黑五 VPS / 合规拼车 / 开源项目 / 重大新闻**？切顶部兴趣频道，各有独立下级分类与推送路由。\n- 想找库外的东西？**「外部检索」** 一页搜遍 SearchGal / PanSou / SearXNG，结果只带去源头、不入库。\n\n> 在线演示： · 文档站：\n\n---\n\n## 界面预览\n\n| 工作台列表视图 | 三列图文卡片视图 |\n| :---: | :---: |\n| ![列表](docs/ui-public.png) | ![卡片](docs/ui-grid.png) |\n\n| 多路由精准推送 | AI 语义引擎 |\n| :---: | :---: |\n| ![推送](docs/ui-push-panel.png) | ![AI](docs/ui-ai-panel.png) |\n\n---\n\n## 能力一览\n\n| | 说明 |\n|---|---|\n| **正交分类** | 6 大形态（`freebie` / `deal` / `opensource` / `news` / `info` / `noise`）× 28 个垂直领域 × 6 级获取方式，8 个兴趣频道各有独立下级分类 |\n| **三层治理** | 统一屏蔽词（连 AI 调用都省）→ AI 语义定级与跨源去重 → `enforceFreebieEvidence` 证据校验，管理员可单条覆盖 |\n| **多路由推送** | 每条路由独立设定形态/分类/价格/关键词/即时或攒批，支持推前过 AI、先推后审、夜间静默与命中诊断 |\n| **116 个内置源** | LINUX DO、NodeSeek、V2EX、NGA、B站、微博、Epic、Steam、GamerPower、Reddit、Bluesky、Telegram 频道等，默认精选启用 67 个 |\n| **外部检索** | 独立 `#search` 页面，内置 3 个第三方源 + 13 个可一键安装的商店条目，结果永不入库 |\n| **零外部依赖** | `node:24-alpine` + 内置 `node:sqlite`，自动迁移，常驻内存  E[\"规则初筛与特征抽取（14 路封面图 / 兑换码 / 价格 / 双语去重指纹）\"]\n  E --> F{\"统一屏蔽与噪音初筛（block_rules + NOISE_TITLE）\"}\n  F -->|命中屏蔽/硬噪音| D[\"跳过 AI 省额度并隔离\"]\n  F -->|通过| M{\"AI 审核分流\"}\n  M -->|白嫖专源免审| A1[\"直标 freebie · 进精选\"]\n  M -->|AI 语义定级| Q[\"输出 keep · kind · category · obtain · quality\"]\n  Q -->|freebie / deal / opensource / info| P[\"Web 多频道工作台（列表 / 2列 / 3列）\"]\n  Q -->|命中多路由规则| R[\"Telegram 多专题路由（即时直推 / 定时攒批 / 每日精选）\"]\n```\n\n---\n\n## 快速开始\n\n官方镜像已发布到 Docker Hub，一条 `docker run` 就能跑，不必 clone：\n\n```bash\ndocker run -d --name radar --restart unless-stopped \\\n  -p 127.0.0.1:8788:8788 \\\n  -v \"$PWD/data:/data\" \\\n  -e TZ=Asia/Shanghai \\\n  -e ADMIN_TOKEN=换成你自己的24位随机串 \\\n  zichuanlan/freebie-radar:latest\n```\n\n用 compose 更省事（可固定版本、可带 FlareSolverr）：\n\n```bash\ngit clone https://github.com/ZiChuanLan/freebie-radar.git && cd freebie-radar\ncp .env.example .env      # 填 ADMIN_TOKEN / 代理 / Telegram\ndocker compose pull && docker compose up -d\n```\n\n验证与排障：\n\n```bash\ncurl http://127.0.0.1:8788/health      # {\"ok\":true,\"version\":\"1.3.0\",...}\ndocker compose logs -f --tail 50\n```\n\n> 源码运行、从源码构建、FlareSolverr、反向代理、升级与备份 → [部署与运维](docs/deploy.md)\n> 不想自己动手？把 [交给 AI 一键部署](docs/ai-deploy.md) 里的 Prompt 丢给 Claude Code / Codex 即可。\n\n## 环境变量\n\n`.env` 只管进程级变量；AI 模型、提示词、推送路由、屏蔽词等策略都在网页管理区热改，重启不丢。\n\n| 变量 | 说明 |\n|---|---|\n| `ADMIN_TOKEN` | 管理区密码，公网部署必须设强密码 |\n| `DATABASE_PATH` | SQLite 路径，默认 `./data/radar.db`（容器内 `/data/radar.db`） |\n| `PUSH_CHANNEL` + `TELEGRAM_*` | 设 `telegram` 并填 Bot Token / Chat ID 才会推送 |\n| `AI_BASE_URL` / `AI_API_KEY` / `AI_MODEL` | 首次启动的 AI 默认值，之后在「AI 引擎」里改 |\n| `SITE_MODE` | `auto` / `selfhost` / `public`，决定站点形态 |\n| `FLARESOLVERR_URL` | 采集 Cloudflare 站点（如 LINUX DO）时需要的过盾地址 |\n| `ENABLE_SCHEDULER` | 关掉后只提供网页与 API，不跑采集/推送调度 |\n\n完整变量表、`SITE_MODE` 对照与镜像标签 → [部署与运维 · 环境变量速查](docs/deploy.md#环境变量速查)\n\n## 文档\n\n| | |\n|---|---|\n| [能力清单](docs/features.md) | 分类口径、三层治理、外部检索、代码结构 |\n| [部署与运维](docs/deploy.md) | 三种部署方式、环境变量、反向代理、升级备份 |\n| [数据源与可达性](docs/data-sources.md) | 116 个源的清单与实测状态 |\n| [多路由推送系统](docs/push.md) | 路由编排、时机策略、去重与静默时段 |\n| [AI 语义审核](docs/ai.md) | 审核口径、误判治理、云端提示词 |\n| [命令行工具](docs/cli.md) | 采集、重分类、补审、诊断 |\n| [登录态站点采集](docs/login-sites.md) | 知乎 / 小红书 / 小黑盒 |\n| [公网部署与安全边界](docs/security.md) | 反代、限流、管理域隔离 |\n| [公开站：登录与个人隔离](docs/accounts.md) | OAuth、邀请码、个人 Bot 与 RSS |\n\n完整导航见 [文档站](https://zichuanlan.github.io/freebie-radar/)。\n\n---\n\n## 免责与许可\n\n- 本项目仅对公开网页与接口信息进行聚合、筛选与去重，不存储或传播受版权保护的内容，不提供账号共享；请遵守各目标站点的服务条款并控制合理抓取频率。\n- 基于 [MIT License](LICENSE) 开源。如果这个项目帮到了你，欢迎点个 ⭐ Star 支持！\n- 致谢 [LinuxDo](https://linux.do) 以及所有反馈问题、补充源适配与参与改进的开发者。\n\n### 致谢\n\n外部检索通过 HTTP 直接调用以下项目的 API，不包含、不修改它们的代码：\n\n| 项目 | 协议 | 用途 |\n|---|---|---|\n| [SearchGal](https://github.com/Moe-Sakura/SearchGal) | AGPL-3.0 | galgame 资源聚合搜索 |\n| [PanSou](https://github.com/fish2018/pansou) | MIT | 网盘 / 磁力 / ed2k 资源搜索 |\n| [SearXNG](https://github.com/searxng/searxng) | AGPL-3.0 | 元搜索（网页兜底） |\n\n同为开源项目，如果你要二次分发或改造它们，请遵守各自的许可协议（AGPL 项目修改后需同样开源）。\n",
+   "featured_before": false
+  },
+  {
+   "repo": "mxhm11cr/WSM",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "language": "C++",
+   "stars": 3683,
+   "topics": [],
+   "created_at": "2026-12-02",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 554,
+   "readme": "\nWSM\nWindows Subsystem for macOSLike WSL — but for macOS apps.\n  \n\nWSM brings macOS applications to your Windows desktop. Inspired by the convenience of WSL, it manages a virtualized macOS runtime in the background and presents supported apps in their own windows alongside your Windows applications.\n\nAfter setup, add an app through the WSM library or open a supported Mac installer from File Explorer. WSM integrates app windows with the Windows taskbar, offers Start menu and desktop shortcuts, and provides shared clipboard and Windows drive access. The runtime can pause when idle and resume when needed.\n\n> **Still in development — for users and media:** WSM is not yet fully stable or a finished product. Version 0.2.5 substantially improves setup, Xcode workflows, app windows and input, but bugs and compatibility limitations remain. Some apps or systems can still experience delays. Please keep these limitations in mind when trying or covering the project.\n\nPlease search existing [issues](https://github.com/mxhm11cr/WSM/issues) before opening a new one. Add useful details and diagnostics to an existing report when it matches your problem, rather than posting duplicates or repeated requests for updates. This project is still at the beginning: we need time to investigate, test and improve it. Thank you for giving us room to work and helping with clear, respectful reports.\n\n[Download 0.2.5](https://github.com/mxhm11cr/WSM/releases/download/v0.2.5/WSM-Setup-0.2.5.exe) · [Getting started](#getting-started) · [Features](#features) · [Screenshots](#screenshots) · [Performance](#performance) · [How it works](#how-it-works) · [FAQ](#faq)\n\n## See it running\n\n### Xcode on Windows\n\nhttps://github.com/user-attachments/assets/7b23a0ef-dd69-4a2f-863e-96a033fb521e\n\n[Watch the full Xcode video](docs/media/xcode.mp4)\n\n### GarageBand on Windows\n\nhttps://github.com/user-attachments/assets/bd40b507-60a3-48b9-a1b2-0593067ff6a4\n\n[Watch the full GarageBand video](docs/media/garage.mp4)\n\n### Logic Pro — community screenshot\n\n![Logic Pro running in WSM — screenshot contributed by a user](docs/media/logicpro.webp)\n\nLogic Pro screenshot contributed by a WSM user. Individual app results and workflows may vary.\n\n### Safari on Windows\n\nhttps://github.com/user-attachments/assets/e5e10dcc-f928-4ec8-910c-68377bc18349\n\n[Watch the full Safari video](assets/videos/safari.mp4)\n\n### WSM App Library\n\nhttps://github.com/user-attachments/assets/dc418428-faef-4d71-acfd-998a7267f0c0\n\n[Watch the full library video](assets/videos/library.mp4)\n\n## Features\n\n- **Individual app windows** — macOS applications appear alongside Windows applications, with their own taskbar icons.\n- **Native-style sizing and menus** — resize app windows from their edges; app scaling follows Windows display scaling, and the app's real File, Edit and View menus appear on hover.\n- **Fullscreen apps** — use the green window button, F11 or Alt+Enter; press Esc to return to the previous window size.\n- **App library and installation** — manage apps from WSM or open supported `.dmg`, `.pkg`, and `.app` files.\n- **System Apps folder** — 38 built-in macOS apps, including Finder, System Settings, Terminal, Activity Monitor, Console, Disk Utility, Calculator, Notes and Preview.\n- **Xcode workflows** — automated first-launch component setup and license handling, including after Xcode updates.\n- **GPU acceleration** — a virtual GPU exposes Metal support to the macOS runtime.\n- **Desktop integration** — shortcuts, clipboard sharing, AltGr input, file drag and drop, and Windows folders in Finder.\n- **Runtime settings and updates** — choose CPU and memory allocations, reclaim memory when idle, change the runtime password and check for WSM updates.\n\n## Getting started\n\n### Requirements\n\n- Windows 10 (21H2 or newer) or Windows 11 on x64.\n- Hardware virtualization enabled and Windows Hypervisor Platform available.\n- 6 GB RAM minimum; more memory is recommended for multitasking.\n- A Vulkan-capable GPU; an SSD and sufficient free disk space for macOS are recommended.\n- An internet connection for initial setup.\n\n### Installation\n\n1. Download [WSM-Setup-0.2.5.exe](https://github.com/mxhm11cr/WSM/releases/download/v0.2.5/WSM-Setup-0.2.5.exe).\n2. Run the installer and choose where to install WSM.\n3. Open WSM and follow the setup wizard to prepare the macOS runtime.\n4. Add a supported app or choose a built-in app from the library, then launch it from WSM or its shortcut.\n\nThe WSM package does not include a macOS disk image; setup downloads macOS from Apple. The first launch after a full shutdown takes longer than launching an app when the runtime is already running.\n\nAllow approximately **40–60 minutes for the complete initial setup on an SSD**, including the macOS download and installation. This is an estimate: internet speed, storage, hardware and background load affect the total, and slower drives can take substantially longer. Setup identifies the drive type and warns before using a slow drive. An initial clean runtime uses around 20 GB after setup in development testing; downloads and installation need additional temporary space, and installed apps increase usage.\n\nTo update an existing installation, save your Mac documents, quit WSM from the system tray and run the new installer over the same WSM installation. Keep the existing runtime disk; an ordinary WSM update does not require downloading or installing macOS again.\n\n## Screenshots\n\n**Xcode on the Windows desktop**\n\n![Xcode on the full Windows desktop](docs/media/s4.png)\n\n**GarageBand on the Windows desktop**\n\n![GarageBand on the full Windows desktop](docs/media/s3.png)\n\n**Mac App Store on the Windows desktop**\n\n![Mac App Store on the full Windows desktop](assets/screenshots/s2.png)\n\n**Safari on the Windows desktop**\n\n![Safari on the full Windows desktop](assets/screenshots/s1.png)\n\n## Performance\n\nInitial setup on an SSD is estimated at **40–60 minutes in total**. The following development measurements compare versions on the ",
+   "featured_before": false
+  },
+  {
+   "repo": "ersinkoc/phonebox",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+   "language": "JavaScript",
+   "stars": 12420,
+   "topics": [
+    "android",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "desk-panel",
+    "dotnet"
+   ],
+   "created_at": "2026-11-07",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 452,
+   "readme": "\n\nPhoneBox\n\n  English ·\n  Türkçe ·\n  Deutsch ·\n  Français ·\n  Español ·\n  Italiano ·\n  Português ·\n  Português (Brasil) ·\n  Română ·\n  Nederlands ·\n  Polski ·\n  Русский ·\n  Ελληνικά ·\n  Tiếng Việt ·\n  中文 (简体) ·\n  日本語 ·\n  한국어 ·\n  Bahasa Indonesia ·\n  ไทย ·\n  Українська ·\n  हिन्दी ·\n  Čeština ·\n  العربية ·\n  中文（繁體）\n\nTurn an old Android phone into a desk panel for your computer.\nPC stats, AI coding sessions, music and touch controls over USB or Wi-Fi.\nWindows, Linux and macOS. No root, PhoneBox account or cloud service required.\n\n  Try the live demo ·\n  Download ·\n  Quick start\n\n  \n  \n  \n  \n  \n\nExample layouts with demo data.\n\nPhoneBox pairs a full-screen **Android app** with a small **desktop agent**. Build your panel in a browser-based\nvisual editor: **152 widgets**, **31 templates**, multiple pages and a live preview. Connect several phones with\ntheir own layouts, or switch one phone between paired computers.\n\n## What you can do\n\n| Use it for | What appears on the phone |\n|---|---|\n| **PC monitoring** | CPU, GPU, RAM, disks, network and ping; charts, GPU details and process controls |\n| **AI coding** | Claude, Codex, Grok and Antigravity quotas, reset times and burn-rate forecasts; local Claude Code, Codex, OpenCode and Cursor sessions (native and inside WSL), plus Grok, Antigravity, Pi, Gentle Shell, WorkBuddy and Vibe sessions; GitHub reviews and CI status; a local LLM router (llama-swap) |\n| **Touch controls** | App and URL shortcuts, key combinations and macros; application audio, microphone, media, OBS and system controls through [Control Deck](docs/CONTROL-DECK.md) |\n| **Everyday use** | Now Playing, internet radio, clocks, weather, calendars, Slack mentions, prayer times, notes, checklists, pomodoro and timers |\n| **Automation** | Webhook values and notifications, MQTT, Home Assistant controls and dashboards, and rules that react to activity on the computer |\n\nTap an AI session for its model, timing and token details. Opt in to Codex, Claude Code, OpenCode, Cursor, Pi, Gentle\nShell or WorkBuddy permission prompts to answer **Allow**, **Deny** (and **Always allow** for OpenCode) from the phone,\nanswer Claude Code's and OpenCode's questions, or reply to Claude Code when a turn ends. Optional\n[CodexBar integration](docs/GUIDE.md#widgets) adds quota providers and a cost overview.\n\nA tour with demo data: notifications, permission prompts and automatic page switching. Watch the MP4\n\n## Quick start\n\nYou need an **Android 5+ phone** (Android 6 or later recommended) and a supported computer. USB uses a data cable and USB debugging; Wi-Fi pairing\nworks without either. Release agents include .NET, so you do not need to install the runtime.\n\n### 1. Install the desktop agent\n\n**Windows 10/11 x64 or Windows 11 ARM64** — paste into a normal PowerShell window:\n\n```powershell\nirm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex\n```\n\n**Linux or macOS** — run as your own user:\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash\n```\n\nSetup downloads the latest release, checks its SHA-256 checksum, offers missing dependencies and start-at-login,\nand opens the settings at . It can also install the Android app over USB.\nRun setup again to update or repair the installation while keeping settings and pairings.\n\n> **Windows signing:** release agents are still unsigned: SignPath Foundation accepted PhoneBox and test signing works, and releases are signed once its release certificate is issued.\n> SmartScreen or antivirus software may warn or block them. See the [code signing policy](#code-signing-policy)\n> and [installation warnings](docs/SETUP.md#quick-start). USB debugging should be authorized only on computers you trust.\n\nRead the scripts before running them: [Windows](setup.ps1) · [Linux/macOS](setup.sh).\nThe [installation guide](docs/SETUP.md) covers options, dependencies, install paths, troubleshooting and uninstalling.\n\n### 2. Connect the phone\n\n| USB | Wi-Fi only |\n|---|---|\n| Enable **Developer options → USB debugging**, connect a data cable and accept the phone's authorization prompt. Let setup install the app, or use **Install the phone app** under **Settings → General → Phone connection** (shown when the phone doesn't have it). | Install the APK from the [latest release](https://github.com/ersinkoc/phonebox/releases/latest). Wi-Fi is off by default: open the settings page (tray icon, or `http://127.0.0.1:8765`), turn on **General → Wi-Fi & Tailscale → Let the phone connect without the USB cable**, click **Save**, then **Restart to apply** at the top. Choose **Pair a phone over Wi-Fi**, scan the pairing QR code and confirm the matching check code. |\n| Wakes and opens the panel on connection; supports app updates over adb. | No adb or developer options needed; tap the update notice on the panel to update the app over Wi-Fi. |\n\nThe phone app is not in any app store; it comes only from this repository's releases. It runs on Android 5.0 and\nnewer. An experimental iOS companion (SwiftUI, built from source with Xcode) is documented in\n[ios/PhoneBox](ios/PhoneBox/README.md); it has no releases and does not implement the Android-only panel features.\n\nFor automatic USB/Wi-Fi fallback, enable Wi-Fi and connect the phone over USB once.\n[Connection details and Tailscale setup →](docs/SETUP.md#wi-fi--tailscale)\n\n### 3. Make it yours\n\nOpen  (or double-click the Windows tray icon). Under **Pages**, choose a template, drag and\nresize widgets, then **Save**. Use **Live preview** to see unsaved edits with live data.\nSwipe, tap the page dots or use the phone's volume keys to move between pages.\n\nOther installation methods\n\n- **Manual download:** unzip the agent for your system from the [release page](https://github.com/ersinkoc/phonebox/releases/latest)\n  and run it. Install the APK on the phone. Checksums and build provenance accompany the release assets.\n- **Scoop (Windows):**\n\n  ```powershell\n  scoop bucket add phonebox https://github.com/ersinkoc/pho",
+   "featured_before": true
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+   "language": "Rust",
+   "stars": 14376,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "cli",
+    "code-migration",
+    "codex",
+    "ffi"
+   ],
+   "created_at": "2026-11-16",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 400,
+   "readme": "\n  \n    \n  \n\nRust Anything\n\nPort your app to Rust with your coding agent, and prove the port still behaves the same. Free and open source, runs on your machine, no account.\n\n**13.8K GitHub stars · 1.1K forks · 86 contributors** (read 2026-12-04) · #1 Rust repository of the day and the week on Trendshift · live on [Product Hunt](https://www.producthunt.com/products/rust-anything?launch=rust-anything) today\n\n> Rust Anything has no translator inside. Your coding agent writes the Rust. Rust Anything records what the original code does, replays every recorded case against the port, and only calls the port done when every case matches. [Docs](https://rustanything.ai/)\n\n  \n    \n    \n  \n\n**Contents:** [Why](#why) · [Install](#install) · [Try it](#try-it) · [Results](#results) · [How it works](#how-it-works) · [Languages](#languages) · [Commands](#commands) · [Security and privacy](#security-and-privacy) · [Consulting](#consulting) · [Sponsors](#sponsors) · [License](#license) · [Community](#community)\n\n## Why\n\nCoding agents made rewriting cheap. The hard part is the question after: is the Rust version the same? Same output, same errors, same edge cases.\n\n- **Done means same behavior, not \"it compiles\".** `gate` passes only when every recorded case matches, and `cargo fmt`, `clippy`, `cargo test`, an `unsafe` check and a stub check pass.\n- **One function at a time.** Callers keep the same API, the rest of the app stays where it is, and `disable` switches back.\n- **Whole apps too.** A Rust front door sits in front of a CLI or server and sends each request to Rust or to the original, so the app works at every step.\n- **Runs on your machine.** No telemetry and no account. The plan (`analyze`) needs no model and costs no tokens.\n- **Checked on real code.** Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See [Results](#results).\n\n## Install\n\nPaste this into your coding agent:\n\n```text\nInstall Rust Anything with npm i -g rust-anything, then run rust-anything setup. Run rust-anything go --  and finish the port until rust-anything gate passes.\n```\n\nOr install it yourself:\n\n```sh\ncargo install rust-anything   # or: npm install -g rust-anything\nrust-anything setup           # adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode\nrust-anything doctor          # checks the runtimes your original needs, with the fix for each\n```\n\nOr with a package manager (the `.deb` is attached to each [release](https://github.com/erkamyaman/rust-anything/releases/latest); more in [install](docs/install.md#package-managers)):\n\n```sh\nbrew install erkamyaman/tap/rust-anything                              # macOS, Linux\nscoop bucket add erkamyaman https://github.com/erkamyaman/scoop-bucket  # Windows\nscoop install erkamyaman/rust-anything\nsudo apt install ./rust-anything_*_amd64.deb                           # Debian, Ubuntu\nnix run github:erkamyaman/rust-anything                                # Nix\n```\n\n**Agents:** read [rustanything.ai/llms.txt](https://rustanything.ai/llms.txt) for the install steps, every command and the porting workflow.\n\n## Try it\n\nPaste this into your agent after the install, with the command that is slow in your app:\n\n```text\nRun rust-anything go --  and finish the port until rust-anything gate passes.\n```\n\n`go` profiles the workload, picks the hottest function that can be ported, bridges it, records it, hands the port to your agent and gates it. Want the plan first? `rust-anything analyze .` gives a ranked list of what to port and what is risky, with no model and no tokens.\n\n## Results\n\nReal code someone else wrote, run through Rust Anything. Every row links to the full run, with dates, commands and the cases that failed on the way ([all runs](docs/real-world.md)).\n\n| Project | What was ported | Behavior | Speed |\n|---|---|---|---|\n| [Prettier](docs/real-world.md#prettier) | JS, TS, JSON, GraphQL, YAML, Markdown, CSS, SCSS, Less | 17,224/17,224 byte-identical, 15,861 fully in Rust | CLI on 59 real files: 3.63 s to 0.20 s, **18x** (mostly Node start-up; about 7x per file in process) |\n| [ESLint](docs/real-world.md#eslint) | the linter core and 90 rules, behind a Rust front door | 10,585/10,585 byte-identical stdout, stderr and exit code, 10,204 fully in Rust | |\n| [ffmpeg libavutil](docs/real-world.md#ffmpeg) | 10 crates of portable C | 226,447/226,447 recorded calls | |\n| [json-server](docs/real-world.md#json-server) | the whole server, lifted to a 5.3 MB Rust binary | 514/514 recorded requests | `GET /posts`, 50 connections: 19.7k to 115.0k requests/s |\n| [Fuse.js](docs/real-world.md#fusejs) | fuzzy search | 3,414/3,414 | 50,000 strings: **32x** on all cores, 5.3x on one |\n| [vercel/ms](docs/real-world.md#vercelms) | `parse`, `format` | 975/975, including 340 calls from its own Jest tests | `parse` x100,000 in a batch: **18x** |\n\nRust is not automatically faster. A small function called across a bridge one call at a time is often slower than the JIT, and `bench` shows it. Port what is hot, or batch it.\n\n## How it works\n\n**What counts as done.** Behavior, not your tests. `record` runs the original on generated and given inputs and saves what each call returns, throws and prints. A port is done when `gate` passes: every recorded case matches (an error must have the original's type; its message text is not compared), and fmt, clippy, `cargo test`, the `unsafe` check, the stub check and the check for recorded answers pasted into the port all pass. Your own tests run too.\n\n**Your tests become cases.** `record --from-tests -- npx jest` (or `pytest`) runs the original's own suite and records the calls it makes to the unit. `--pin-clock` fixes the clock and random numbers on both sides (TS/JS with the napi bridge, and Python), so date-dependent code can match. Calls whose arguments include a function, a symbol, a cycle, a RegExp or an Error are left out of what `--from-tests` records.\n\n  \n    \n    \n  \n\n**Whole ",
+   "featured_before": true
+  },
+  {
+   "repo": "Koimsurai/Arke",
+   "url": "https://github.com/Koimsurai/Arke",
+   "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "language": "Rust",
+   "stars": 4077,
+   "topics": [
+    "file-explorer",
+    "file-manager",
+    "gpui",
+    "rust",
+    "windows",
+    "windows-11"
+   ],
+   "created_at": "2026-11-08",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 352,
+   "readme": "\n\nArke\n\nA file explorer for Windows that never freezes.\nGPU-rendered, written in Rust, one small exe.\n\n  \n  \n  \n  \n\nEnglish · 简体中文 · 繁體中文 · 日本語 · Deutsch · Español · Português (Brasil)\n\n## Why Arke\n\n**It stays responsive.** Listing, sorting, thumbnails, folder sizes, search and file operations\nall run off the UI thread. An unreachable network share or a folder with 100,000 files doesn't\nstop you from scrolling, typing or switching tabs.\n\n**It finds anything, instantly.** Arke keeps a file name index of your local drives. With the\noptional background service it reads the NTFS master file table directly, indexing millions of\nfiles in seconds, and follows the change journal so the index is current the moment you open it.\n\n**File operations don't keep you waiting.** A folder of 20,000 files goes to the Recycle Bin in\n0.2 s instead of 47 s in File Explorer, and restores as usual. Copies and moves show their progress,\nqueue up on the same drive, can be paused, and can be undone.\n\n**It's built for working in many folders at once.** Tabs live in a vertical sidebar, can be\npinned and saved as named workspaces. Any tab splits into two panes that browse in sync or compare\ntheir contents, and dragging a file onto a tab, a favorite or a path segment drops it right\nthere.\n\n**It's safe with your system.** Arke has no telemetry. Apart from the optional search service, which\nWindows registers when you install it, Arke writes to the registry only if you turn on\n\"Open folders in Arke\": then it registers itself as the folder handler for your Windows account\n(under `HKEY_CURRENT_USER\\Software\\Classes` only), and turning the setting off puts everything back.\nShell extensions from other programs run in a separate process, so a buggy one can't take Arke down.\n\nIf Arke is useful to you, a ⭐ on GitHub helps other people find it.\n\nArke was featured in [Ruan Yifeng's tech weekly #420](https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html) and is listed in [awesome-rust](https://github.com/rust-unofficial/awesome-rust), [awesome-gpui](https://github.com/zed-industries/awesome-gpui) and on AlternativeTo.\n\n## Features\n\n  \n    \n    \n  \n  \n    Split any tab into two panes that browse in sync or compare their contents.\n    A fast context menu of its own, with the full Windows menu one click away.\n  \n  \n    \n    \n  \n  \n    Quick Look (Space) shows Markdown the way GitHub does, and images, PDF, Office files and code.\n    A Properties window of its own (Alt+Enter) that shows where a folder's space goes.\n  \n  \n    \n    \n  \n  \n    Details, icons and columns views, with a preview pane for most kinds of files.\n    Light, dark and dark gray themes, accent colors, and a background tint or image.\n  \n\n**Browse**\n- Details, icons (any size up to 256 px, Ctrl+mouse wheel) and columns views. In Details, folders\n  can expand in place, and you can sort by several columns, reorder columns and show link targets.\n  Items can be grouped, and a click on a group's header collapses it.\n- Each folder remembers its view and sort.\n- Tabs you can pin or save as workspaces. Split a tab into two panes with one shared preview,\n  synchronized browsing and folder compare. Middle-click or Ctrl+click a folder in the sidebar, on\n  Home or in the address bar to open it in a new tab (Ctrl+double-click in the file list);\n  Ctrl+middle-click opens it and switches to it.\n- The search box sits in the middle of the title bar and searches the active pane. Each pane has\n  its own row with Up, its path and its view buttons, so in split view each side keeps its own\n  filter.\n- Drag a tab out to give it a window of its own, or drop files on a tab to copy or move them into\n  its folder.\n- Favorites at the top of the sidebar and on Home, as tiles and a list: add a folder or a tab from\n  its menu, or drag it there. Drag them to reorder (the others make room, like app icons on a\n  phone) or out to remove them, and rename them without renaming the folder. Folders pinned to\n  Quick Access in File Explorer show up too.\n- One window by default (since 0.7): folders from other apps, Win+E and starting Arke again add a\n  tab to the window you used last. Turn off \"Single window\" in settings for a window each.\n- With \"New windows open to: Last tabs\", the windows open when you quit Arke (or Windows shuts\n  down) come back with their tabs. A window you close while others stay open isn't kept.\n- Spring-loaded folders, a shelf for collecting files from different folders, and a Home page\n  with your favorites, recent files, drives and network locations, each with its own right-click\n  menu (drives get eject, Format, Disk Cleanup and Properties).\n- Swipe with two fingers on a touchpad to go back and forward, like in a browser.\n- The sidebar can be made wider by dragging its edge and collapses to a column of icons (Ctrl+B),\n  which can be set to open over the content when you rest the pointer on it (off by default).\n  Favorites, This PC and Network each collapse with a click on their heading, Home, Favorites and\n  This PC can be hidden, and the folder tree follows the folder you're in. The › before the drive\n  in the path bar jumps to Home, Documents, any drive or a network share you opened. Columns in the columns view can be resized.\n- Interface scale from 80% to 150%, on top of Windows' own scale.\n- Command palette (Ctrl+Shift+P) for every command, and shortcuts you can change.\n\n**Preview**\n- A resizable preview pane and Quick Look (Space) for images (SVG too), PDF, Word, Excel and\n  PowerPoint, text and code with syntax highlighting, Markdown, archives, `.gz` files and folders.\n- Videos show a frame and PDFs their first page as their thumbnail. Quick Look zooms text, documents and PDF pages\n  (Ctrl+wheel), and Space can go to another preview program, such as QuickLook, instead.\n\n**Search**\n- As you type, in this folder, its subfolders or the whole computer, with fuzzy matching and\n  filters for type, size and date ([search syntax](#search-syntax)).\n- Search inside files, incl",
+   "featured_before": false
+  },
+  {
+   "repo": "nvdriver/nvdriver",
+   "url": "https://github.com/nvdriver/nvdriver",
+   "description": "",
+   "language": "Rust",
+   "stars": 6993,
+   "topics": [],
+   "created_at": "2026-11-27",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 349,
+   "featured_before": true
+  },
+  {
+   "repo": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "description": "MCP Filesystem Tools",
+   "language": "Rust",
+   "stars": 1448,
+   "topics": [],
+   "created_at": "2026-12-01",
+   "pushed_at": "2026-12-01",
+   "found_in": "記事で紹介",
+   "stars_per_day": 290,
+   "estimated": true,
+   "featured_before": false
+  },
+  {
+   "repo": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "language": "Assembly",
+   "stars": 6075,
+   "topics": [
+    "assembly",
+    "avx2",
+    "bare-metal",
+    "gpu",
+    "llm",
+    "machine-learning"
+   ],
+   "created_at": "2026-11-25",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 254,
+   "featured_before": true
+  },
+  {
+   "repo": "Nwflower/Reims-Go",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "language": "Go",
+   "stars": 2532,
+   "topics": [
+    "golang",
+    "gpu-acceleration",
+    "macos",
+    "qemu",
+    "reims-vgpu",
+    "virtual-machine"
+   ],
+   "created_at": "2026-11-28",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 248,
+   "featured_before": false
+  },
+  {
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "language": "JavaScript",
+   "stars": 4474,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+   ],
+   "created_at": "2026-11-23",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 221,
+   "featured_before": false
+  },
+  {
+   "repo": "EL4CTEO/fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+   "language": "Rust",
+   "stars": 6645,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "developer-tools"
+   ],
+   "created_at": "2026-11-21",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 211,
+   "featured_before": true
+  },
+  {
+   "repo": "INK-Q/agy-fast",
+   "url": "https://github.com/INK-Q/agy-fast",
+   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "language": "TypeScript",
+   "stars": 4179,
+   "topics": [
+    "ai-agent",
+    "ai-coding",
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-ide",
+    "antigravity-plugins"
+   ],
+   "created_at": "2026-11-19",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 192,
+   "featured_before": false
+  },
+  {
+   "repo": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "language": "TypeScript",
+   "stars": 5632,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-game-generator",
+    "claude-code",
+    "codex",
+    "deepseek"
+   ],
+   "created_at": "2026-11-25",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 183,
+   "featured_before": false
+  },
+  {
+   "repo": "erkamyaman/unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+   "language": "JavaScript",
+   "stars": 3051,
+   "topics": [
+    "accessibility",
+    "agent-skills",
+    "agent-skills-tools",
+    "agents",
+    "agentskills",
+    "ai-slop"
+   ],
+   "created_at": "2026-11-09",
+   "pushed_at": "2026-12-05",
+   "found_in": "新着人気",
+   "stars_per_day": 178,
+   "featured_before": false
+  }
+ ],
+ "releases": [
+  {
+   "repo": "anthropics/claude-code",
+   "version": "v2.1.337",
+   "name": "v2.1.337",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "published_at": "2026-12-04T19:25:32Z",
+   "prerelease": false,
+   "body": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter keeps it in the conversation\n- Fixed more cases of Claude and artifact publish prompts calling an artifact private when other people can open it\n- Fixed Claude losing the git branch and status after a compaction in folders where `git status` is slow\n- Fixed multi-line commands copied from Claude's replies with their left margin not running correctly when pasted in shell mode\n- Fixed a long pasted `!` command running twice after pasting it again to expand it\n- Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off\n- Fixed background sessions being restarted with \"Session not responding\" when they were only slow to start\n- Fixed worktree sessions and subagents refusing commands that name a path or branch such as `tests/eval` or `x/source`\n- Fixed `/loop` and other session-only scheduled tasks running twice after forking a session that is still open\n- Self-hosted runner: Fixed a resumed session getting no branch when git refuses its pushed branch under `--push-outcome-on-release`, unless the local branch has unpushed commits\n- Fixed empty Remote Control sessions staying in the session list after Claude Code was killed before the first prompt\n- Fixed session names splitting Persian, Urdu or Hindi words and joined emoji at a zero-width joiner or non-joiner\n- Fixed cloud and self-hosted sessions telling Claude a workflow was lost after a restart, when it could be resumed without rerunning its finished agents\n- Fixed an in-process teammate's spinner showing the lead's effort, and its compaction between turns running at the lead's effort, when the teammate has its own level\n- Fixed `/diff` showing \"No diff content\" instead of file changes when git's `color.ui` or `color.diff` is `always`\n- Fixed voice dictation staying on while the external editor (Ctrl+G) was open or Claude Code was suspended (Ctrl+Z)\n- Fixed launches stopping when `--allowedTools` or `--tools` held an old tool name or a bare `*`, and the resume command printed at exit being refused for some lists (regression in 2.1.333)\n- Fixed cloud sessions at a usage limit sending a refused request for every new notification\n- Fixed background sessions attached from Terminal.app triggering a"
+  },
+  {
+   "repo": "astral-sh/uv",
+   "version": "0.13.13",
+   "name": "0.13.13",
+   "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+   "published_at": "2026-12-04T15:28:05Z",
+   "prerelease": false,
+   "body": "## Release Notes\n\nReleased on 2026-12-04.\n\n### Enhancements\n\n- Add the `wasm32-pyemscripten_2026_0` target triple ([astral-sh/uv#23504](https://github.com/astral-sh/uv/pull/23504))\n- Accept `wasm32-pyemscripten_2025_0` as an alias for the Pyodide 2025 target triple ([astral-sh/uv#23505](https://github.com/astral-sh/uv/pull/23505))\n- Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ([astral-sh/uv#23484](https://github.com/astral-sh/uv/pull/23484))\n\n### Preview features\n\n- Allow `proxy-for` to select an upstream index by URL instead of requiring a named index ([astral-sh/uv#23449](https://github.com/astral-sh/uv/pull/23449))\n- Allow the default index to be a proxy while retaining upstream URLs in `uv.lock` ([astral-sh/uv#23490](https://github.com/astral-sh/uv/pull/23490))\n- Configure proxy indexes with environment variables, including `UV_PROXY_INDEX` ([astral-sh/uv#23463](https://github.com/astral-sh/uv/pull/23463))\n- Allow `uv tool upgrade` to merge equivalent `proxy-for` values expressed as index names or URLs ([astral-sh/uv#23450](https://github.com/astral-sh/uv/pull/23450))\n- Preserve required proxy authentication when `uv tool upgrade` merges saved and configured proxy settings ([astral-sh/uv#23486](https://github.com/astral-sh/uv/pull/23486))\n- Resolve relative paths in symlinked PEP 832 redirect files from the redirect file's physical directory ([astral-sh/uv#23538](https://github.com/astral-sh/uv/pull/23538))\n- Record the `lock-without-metadata` preview requirement when package metadata is omitted from `uv.lock` ([astral-sh/uv#23385](https://github.com/astral-sh/uv/pull/23385))\n- Require the `wheel-variants` preview only when a lockfile contains variant wheels ([astral-sh/uv#23383](https://github.com/astral-sh/uv/pull/23383))\n\n### Bug fixes\n\n- Prevent registries from requesting Sigstore signing credentials during trusted publishing ([astral-sh/uv#23419](https://github.com/astral-sh/uv/pull/23419))\n- Redact CloudFront and Google Cloud Storage signing credentials in logs and error messages ([astral-sh/uv#23518](https://github.com/astral-sh/uv/pull/23518))\n- Use the most specific matching index path to choose the HTTP authentication policy ([astral-sh/uv#23457](https://github.com/astral-sh/uv/pull/23457))\n- Re-resolve platform-specific dependencies when requested environments and an `exclude-newer` cutoff change together ([astral-sh/uv#23510](https://github.com/astral-sh/uv/pull/23510))\n- Preserve environment markers when repairing malformed requirement version specifiers ([astral-sh/uv#23454](https://github.com/astral-sh/uv/pull/23454))\n- Report invalid HTTP status codes directly instead of processing their response bodies as package files ([astral-sh/uv#23517](https://github.com/astral-sh/uv/pull/23517))\n- Detect tighter package cutoffs when validating locks with unchanged relative `exclude-newer-package` overrides ([astral-sh/uv#23512](https://github.com/astral-sh/uv/pull/23512))\n- Reuse lockfiles "
+  }
+ ]
+}
