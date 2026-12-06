@@ -1,0 +1,43 @@
+{
+  "edition": "daily",
+  "headline": "AIエージェントの『調べ方』実装、LLM UIの作法、OpenSSHの耐量子署名対応と、エージェント開発と足元のセキュリティ強化が同時に進んだ一日。",
+  "reading_list": [
+    {
+      "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
+      "title": "あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話",
+      "category": "AI",
+      "minutes": 8,
+      "why": "与えられた手段をそのまま使わせず『調べ方』自体を作り直すという、エージェントスキル設計の考え方が本記事の軸になっている",
+      "takeaway": "AIエージェントに調査タスクをやらせる際、ツールの使い方をどう設計し直せば精度が上がるかの具体的な発想が得られそう"
+    },
+    {
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "category": "フロントエンド",
+      "minutes": 6,
+      "why": "LLMを使ったアプリのUIで陥りがちなアンチパターンを『smell』として整理した内容と見られ、HNでも高スコア",
+      "takeaway": "TypeScript/ReactでAI機能を組み込む際に避けるべきUIパターンのチェックリストとして使えそう"
+    },
+    {
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "category": "インフラ",
+      "minutes": 4,
+      "why": "OpenSSH本体のコミットという一次情報で、耐量子署名アルゴリズム（ML-DSA）の実装が入った具体的な変更",
+      "takeaway": "SSHの鍵交換・署名に耐量子暗号が実際どう組み込まれていくか、設定上どんな選択肢が増えるのかのイメージがつかめそう"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "language": "Python",
+      "stars": 3378,
+      "stars_per_day": 928,
+      "what": "判断をモデル自身に委ねるエージェントハーネス。約200語のプロンプトとbashツール1つ、モデルが自分で編集するコンテキストだけで動く",
+      "why": "Claude Code・Codex・Gemini CLIなど既存ハーネスとのベンチマーク比較で最高スコア・最低コストを記録し、公開直後から急上昇している",
+      "try": "READMEのQuick startに従い、フロンティアモデルと組み合わせて試す（弱いモデルでは従来型ハーネスの方が良いとの注記あり）"
+    }
+  ],
+  "releases": []
+}
