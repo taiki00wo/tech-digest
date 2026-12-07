@@ -1,0 +1,62 @@
+{
+  "edition": "daily",
+  "headline": "Linuxカーネルの特権昇格脆弱性とHashiCorpの鍵漏えいでインフラに緊張が走る一方、GitHubのコーディングエージェントにも新手が加わった一日。",
+  "reading_list": [
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "category": "インフラ",
+      "minutes": 7,
+      "why": "oss-securityメーリングリストへの一次報告で、カーネル4.11以降という広い範囲に影響する権限昇格系の不具合のため最優先で把握したい。",
+      "takeaway": "非特権ユーザーが特定条件下でTCPポートを乗っ取れる仕組みと、影響を受けるカーネルバージョンの範囲がわかる。"
+    },
+    {
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "HashiCorpの自動化用botアカウントが侵害されたサプライチェーン事案で、TerraformやVaultをIaCで使っていれば他人事ではない。",
+      "takeaway": "盗まれたリリース鍵が何に悪用され得るか、Terraform/Vaultユーザーがまず確認すべき点がわかる。"
+    },
+    {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "category": "AI",
+      "minutes": 5,
+      "why": "GitHub公式による発表で、コーディングエージェント同士のモデル・ワークフロー選択の競争がどこに向かっているか一次情報で確認できる。",
+      "takeaway": "Copilot Fusionがターンごとにモデルや推論強度を自動選択してコストを抑える仕組みの概要がわかる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "language": "TypeScript",
+      "stars": 4606,
+      "stars_per_day": 260,
+      "what": "Google Antigravity（CLI/Desktop/IDE）向けの非侵襲型MCPアクセラレータプラグインで、ネイティブUIやdiffに影響を与えずLLMのターン数・トークン消費・アップロード量を削減する。",
+      "why": "MCPを使うエージェント開発でターン数やトークンコストが課題になりやすく、既存UIに手を加えずに効率化できる設計が注目されている。",
+      "try": "READMEに記載の手順でGoogle Antigravityのプラグインとして導入する。"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "anthropics/claude-code",
+      "version": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "summary": "Bedrock/Vertex/FoundryでHaiku 5.5を/modelに追加し、Code ModeにRemote Control・/background・/forkを追加。"
+    },
+    {
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "version": "sdk-v1.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "summary": "ベータユーザープロファイルAPIにpolicy_attestationsやeligibility list等を追加し、trust_grants等の旧フィールドを削除。"
+    },
+    {
+      "repo": "cloudflare/workers-sdk",
+      "version": "wrangler@4.171.1",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.171.1",
+      "summary": "autoconfigがPython/Rust Workersプロジェクトを正しく検出するようになり、既存のフレームワーク設定をマージ時に保持するよう修正。"
+    }
+  ]
+}
