@@ -1,0 +1,49 @@
+{
+  "edition": "daily",
+  "headline": "HashiCorpのCI侵害への対応が急務な一方、GeminiのNano Banana 3やHono v5など「エージェント」を軸にしたAI・インフラの動きが目立つ一日。",
+  "reading_list": [
+    {
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "category": "インフラ",
+      "minutes": 3,
+      "why": "HashiCorpのCIシステムに侵害の可能性があるという公式発表で、Terraformなどを使う現場は影響範囲の確認が急ぎ必要になる。",
+      "takeaway": "どのHashiCorp製CIコンポーネントが対象で、何を確認・対応すべきかの一次情報がわかる。"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Nano Banana 3",
+      "category": "AI",
+      "minutes": 5,
+      "why": "GeminiのNano Banana系モデルの新バージョンがGoogle公式から発表され、HNでも大きな反応を集めている。",
+      "takeaway": "新バージョンで何が変わり、どのAPI・プロダクトから使えるようになるのかがわかる。"
+    },
+    {
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "title": "Unhobbling agent harnesses",
+      "category": "AI",
+      "minutes": 7,
+      "why": "エージェントハーネスに「構造を与えること」と「Claudeの邪魔をしないこと」のバランスが必要だという、設計思想に踏み込んだClaude公式の考察。",
+      "takeaway": "自分でエージェント/MCPツールを組むときに、どこまで構造化し、どこから自由度を残すべきかの判断軸が得られる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "language": "Rust",
+      "stars": 13872,
+      "stars_per_day": 1259,
+      "what": "AIエージェント向けの純Rust製ヘッドレス3DモデリングエンジンでCLI・WASM・MCPサーバーとして使え、ヘッドレスBlenderの代替を目指す。",
+      "why": "953MBのBlender+bpyスタックを1.7MBのシングルバイナリに置き換え、起動が最大89倍速く消費トークンも減るという実測値を示しており、エージェント運用コストの観点で伸びている。",
+      "try": "MCPサーバーモードで起動し、エージェントからSculta-Pipeコマンドで3Dモデルを生成してみる。"
+    }
+  ],
+  "releases": [
+    {"repo": "vitejs/vite", "version": "v8.4.2", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2", "summary": "sourcemap無効時のビルドを高速化し、Svelteコンポーネントの#snippetスキャンを修正。"},
+    {"repo": "honojs/hono", "version": "v5.0.0", "url": "https://github.com/honojs/hono/releases/tag/v5.0.0", "summary": "ESM専用化とランタイムアダプタ分離でパッケージを約半分に縮小し、Hono CLI 1.0など「エージェントファースト」機能を追加するメジャー更新（破壊的変更あり）。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.339", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339", "summary": "Bedrock/Vertex/FoundryでHaiku 5.5が選択可能になり、Code ModeにRemote Control・/background・/forkが追加。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.18.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0", "summary": "ベータユーザープロファイルにpolicy_attestations等を追加し、trust_grantsなど一部フィールドを削除。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.172.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.172.0", "summary": "`wrangler containers ssh`でSSH鍵不要にContainerへシェル接続できるようになった。"}
+  ]
+}
