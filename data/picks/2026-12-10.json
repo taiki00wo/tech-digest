@@ -1,0 +1,38 @@
+{
+  "edition": "daily",
+  "headline": "分散システムの「止まらない」設計からHashiCorpの不正アクセス、Rustの形式検証まで、仕組みに踏み込む一次情報が並んだ一日。",
+  "reading_list": [
+    {
+      "url": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
+      "title": "Correct Software II: What Went Wrong",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "分散システムの正しさを安全性だけでなく活性(liveness)の観点から掘り下げる、著者本人による一次情報だから。",
+      "takeaway": "システムが「止まらない」ことをどう設計で保証するか、その考え方の筋道がわかる。"
+    },
+    {
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "category": "インフラ",
+      "minutes": 5,
+      "why": "HCP Terraformに対する不正アクセスをHashiCorp自身が公表した、更新中の公式セキュリティアドバイザリだから。",
+      "takeaway": "影響範囲と現時点でわかっている対応状況を把握できる。"
+    },
+    {
+      "url": "https://github.com/google/anneal",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "RustプログラムをLean 4で形式検証する、Google発のOSSという一次情報だから。",
+      "takeaway": "Rustコードの正しさをLean 4でどう証明していくか、アプローチの入り口がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "vitejs/vite", "version": "v8.4.2", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2", "summary": "devtoolsピア依存の許可やSvelteの`#snippet`インポートのスキャン対応など機能追加とバグ修正。"},
+    {"repo": "honojs/hono", "version": "v5.0.0", "url": "https://github.com/honojs/hono/releases/tag/v5.0.0", "summary": "ESM専用化とランタイムアダプタの分離でパッケージを約半分に軽量化、agent-firstを掲げるメジャーリリース（破壊的変更あり）。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.341", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341", "summary": "customHeadersHelper設定の追加や、auto mode起動・画像欠落などの不具合修正。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.19.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0", "summary": "非同期ツールやManaged Agentsのカスタムツールポリシーなど、エージェント向け機能を追加。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.172.1", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.172.1", "summary": "Remote previewへのクロスオリジンリクエストを拒否し、開発者の認証情報漏洩を防ぐセキュリティ修正。"}
+  ]
+}
