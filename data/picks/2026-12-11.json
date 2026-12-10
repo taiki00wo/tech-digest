@@ -1,0 +1,56 @@
+{
+  "edition": "daily",
+  "headline": "Cloudflareの1.1.1.1ベルギー撤退、orjsonの未修正脆弱性、GitLabのプロンプトインジェクション事故と、インフラ・セキュリティの実例が並んだ一日。",
+  "reading_list": [
+    {
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "category": "インフラ",
+      "minutes": 5,
+      "why": "ベルギー当局の要請でCloudflareが主要パブリックDNSサービスを撤退させた経緯を当事者自身が説明する一次情報だから",
+      "takeaway": "大規模なDNS/ネットワークサービスが法的介入を受けた際にどう技術的・運用的に対応するかの実例が分かる"
+    },
+    {
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "Pythonで広く使われるJSONライブラリorjsonの未修正の重大な脆弱性をセキュリティ研究者が報告する一次情報だから",
+      "takeaway": "orjsonにどのような脆弱性があり、自分のサービスが影響を受けるかをどう判断すべきかが分かる"
+    },
+    {
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "category": "AI",
+      "minutes": 5,
+      "why": "GitLabの全インスタンスに意図せずプロンプトインジェクションが配信された経緯を追跡した調査記事だから",
+      "takeaway": "AI機能を組み込んだSaaSでプロンプトインジェクションがどのような経路で混入・拡散するのかの具体例が分かる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "language": "Python",
+      "stars": 2991,
+      "stars_per_day": 1496,
+      "what": "クオンツトレーディングで使う50の数式をユニットテスト付きの152個のPython関数として実装したライブラリ",
+      "why": "全関数がテストで検証済みな上、Claude・Cursor・CodexからMCPサーバーとして呼び出せる構成にしたことで伸びている",
+      "try": "pipでインストールし、READMEの手順に沿ってClaude CodeなどにMCPサーバーとして追加する"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.1",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.1",
+      "summary": "LinearRouter/RegExpRouter/PatternRouterで無効だった正規表現パラメータの書き方を登録時にUnsupportedPathErrorとして例外にする破壊的変更"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "version": "v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "summary": "ゲートウェイ向けcustomHeadersHelperの追加に加え、auto modeが意図せず既定になる不具合やリモートMCPサーバーの再認証問題などを修正"
+    }
+  ]
+}
