@@ -1,0 +1,138 @@
+{
+  "edition": "weekly",
+  "headline": "推論エンジンの自作、Linuxカーネルの進行、ポスト量子暗号への移行と、インフラ・バックエンドの地力を問う話題が並んだ一週間。",
+  "trends": [
+    "RustやRDMAを使った推論基盤の自作・最適化が主要クラウド事業者から出てきている",
+    "コーディングエージェント向けの「ハーネス」設計（自作ハーネス、E2Eテスト、スウォーム構成）が各社で議論され始めている",
+    "量子コンピュータを見据えたポスト量子暗号への移行が、2027年という具体的な期限とともに本格化している"
+  ],
+  "reading_list": [
+    {
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "CloudflareがRustで自作した推論エンジンの設計判断を一次情報として公開しているから",
+      "takeaway": "RDMA越しのdisaggregated prefillなど、GPU効率を上げるための推論基盤の実装上の工夫がわかる"
+    },
+    {
+      "url": "https://lwn.net/Articles/1111669/",
+      "title": "Kernel prepatch 7.4-rc6",
+      "category": "インフラ",
+      "minutes": 4,
+      "why": "Linuxカーネル7.4のマージウィンドウの進行状況をLWNが一次情報に近い形で追っているから",
+      "takeaway": "次期カーネルに入る変更の方向性と、マージが落ち着いてきているかどうかの感触がわかる"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+      "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+      "category": "バックエンド",
+      "minutes": 6,
+      "why": "300ノード超の実運用ElasticsearchクラスタでのGraviton4移行という、規模のある性能チューニング事例だから",
+      "takeaway": "ウォームティアのインスタンス世代を切り替えることでどの程度の性能改善が見込めるかの目安がわかる"
+    },
+    {
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "title": "Update on the May 2026 GitHub security incident",
+      "category": "インフラ",
+      "minutes": 7,
+      "why": "GitHub自身が過去のセキュリティインシデントの調査結果を一次情報として公開しているから",
+      "takeaway": "大規模サービスでのインシデント調査の進め方と再発防止策の実例が学べる"
+    },
+    {
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "category": "AI",
+      "minutes": 7,
+      "why": "コーディングエージェント用のハーネスを自作する意義と方法を論じた、今週最も読まれたZenn記事だから",
+      "takeaway": "既存のエージェントフレームワークに頼らず自作ハーネスにする際に検討すべき論点が整理できる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "language": "C++",
+      "stars": 7909,
+      "stars_week": 3304,
+      "what": "root化や書き換えなしで、通常のAndroidアプリの中からiOSをネイティブに起動するツール",
+      "why": "CPUエミュレーションやハイパーバイザーを使わず、ikernelという小さなプログラムでXNUカーネルの代替をしている設計が注目されている",
+      "try": "READMEのDownload APKリンクからAPKを取得し、案内に従ってセットアップする"
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "stars": 6489,
+      "stars_week": 3406,
+      "what": "WSLのようにWindows上でmacOSアプリを動かすための仮想化ランタイム",
+      "why": "バックグラウンドでmacOSランタイムを管理し、Windowsのタスクバーやスタートメニューにアプリを統合する設計が他OS統合の実例として参考になる",
+      "try": "WSMのライブラリからアプリを追加するか、エクスプローラーからMac用インストーラーを開く"
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "language": "TypeScript",
+      "stars": 2601,
+      "stars_week": 6069,
+      "what": "SDKを使わずWebGL2上でLive2Dキャラクターを動かす、ブラウザネイティブのスタジオ",
+      "why": "1枚のキャラクター画像から47パーツのリグを生成し、ローカルの顔トラッキングで動かす処理をすべてブラウザ内で完結させている点が技術的に面白い",
+      "try": "READMEのLive Demoリンクからブラウザで動作を確認する"
+    }
+  ],
+  "deep_dive": {
+    "repo": "tiann/iDroid",
+    "url": "https://github.com/tiann/iDroid",
+    "overview": "iDroidは、root化やブートローダー解除なしに、通常のAndroidアプリの中からiOS本体をネイティブに起動するプロジェクト。CPUエミュレーションやハイパーバイザーを使わず、ホームスクリーンやアプリの起動まで対応する。Apple純正のソフトウェアは同梱せず、ファームウェアは実行時にAppleのサーバーから取得する。",
+    "how_it_works": "XNUカーネルの代わりに、ikernelという小さなプログラムがカーネル相当の機能を肩代わりすることで、arm64 CPU上でiOSをそのまま動かしている。CPUエミュレーションを行わないため、通常のアプリ内で動作しながらネイティブ相当の速度が期待できる構造になっている。アプリを切り替えてもiOS側はバックグラウンドで動作を継続する。README自体が「Work in progress」と明記しており、粗い部分や未実装の機能がある前提で案内されている。",
+    "use_cases": [
+      "root化やブートローダー解除なしでiOS環境を手元で試したい場合",
+      "エミュレータに頼らずAndroid上でのiOSアプリの動作を確認したい場合"
+    ],
+    "try": [
+      "READMEのDownload APKリンクからAPKを取得する",
+      "アプリを起動し、案内に従って端末向けファームウェアの取得とセットアップを行う"
+    ],
+    "compare": ""
+  },
+  "talks": [
+    {
+      "url": "https://speakerdeck.com/sat/storage-on-ceph",
+      "title": "Storage On Ceph",
+      "event": "Kernel/VM探検隊@北陸 Part 9",
+      "why": "分散ストレージCephの仕組みを、カーネル・VM好きが集まる勉強会で深掘りした発表だから"
+    },
+    {
+      "url": "https://speakerdeck.com/4o1sobblue/modoru-o-oshi-temo-modorenai-web-ha-naze-umareru",
+      "title": "「戻る」を押しても戻れないWebは、なぜ生まれる？Back Button Hijackingから考える履歴の設計",
+      "event": "",
+      "why": "ブラウザの履歴操作がなぜ「戻れないWeb」を生むのかを、設計の観点から掘った発表だから"
+    },
+    {
+      "url": "https://speakerdeck.com/bbrbbq/kougeki-ai-ejento-vs-jiko-kaizen-dekoi",
+      "title": "攻撃 AI エージェント vs 自己改善デコイ ― 大エージェント時代の新たな防御戦略",
+      "event": "",
+      "why": "AIエージェントが攻撃側に回る時代の防御策として「デコイ（おとり）」を提案する発表だから"
+    }
+  ],
+  "releases": [
+    {"repo": "vitejs/vite", "version": "plugin-legacy@8.2.5", "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5", "summary": "依存パッケージの更新を中心にした細かな修正リリース"},
+    {"repo": "honojs/hono", "version": "v5.0.1", "url": "https://github.com/honojs/hono/releases/tag/v5.0.1", "summary": "正規表現パラメータに続くリテラルなど、これまで無視されていた無効なルート定義を登録時にエラーにするよう変更"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.346", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346", "summary": "sandbox.allowNewRepositoriesの追加やOTEL_LOG_SYSTEM_PROMPTSによるシステムプロンプトのトレース出力など複数の設定が追加"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.20.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0", "summary": "Admin APIでのProjectタグ対応やUsage/Costレポートのプロジェクト別フィルタリングなどを追加"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.173.1", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.173.1", "summary": "セッションごとに抑制していたcf推奨表示を廃止し、毎回表示するよう変更（WRANGLER_HIDE_BANNERで非表示化可）"},
+    {"repo": "astral-sh/uv", "version": "0.13.14", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.14", "summary": "pyproject.toml未検出時にuv initを案内するなど、エラーメッセージの改善が中心"}
+  ],
+  "headlines": [
+    {"url": "https://blog.cloudflare.com/project-quantum-leap/", "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027", "category": "インフラ", "note": "2027年までにPQ暗号へ完全移行"},
+    {"url": "https://lwn.net/Articles/1112323/", "title": "Firefox 162.0 released", "category": "フロントエンド", "note": "Firefox 162.0がリリース"},
+    {"url": "https://openai.com/index/joint-statement-recent-advances-cryptography", "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography", "category": "AI", "note": "両社が暗号の脆弱性を共同報告"},
+    {"url": "https://blog.cloudflare.com/new-security-audit-skill/", "title": "Open-sourcing the new security-audit skill", "category": "インフラ", "note": "セキュリティ監査スキルを更新公開"},
+    {"url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/", "title": "Secure your repository in two minutes with gh secure", "category": "インフラ", "note": "gh secureで安全設定を一括化"},
+    {"url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/", "title": "A patching playbook built from 500+ merged fixes", "category": "AI", "note": "500件の修正から学ぶ自動パッチ術"},
+    {"url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a", "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について", "category": "AI", "note": "エージェント時代のE2Eテスト設計"},
+    {"url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a", "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話", "category": "インフラ", "note": "脆弱Webアプリで攻撃35種を解説"},
+    {"url": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/", "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service", "category": "バックエンド", "note": "OpenSearchでログ検索を高速化"},
+    {"url": "https://huggingface.co/blog/hf-s3ream", "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets", "category": "バックエンド", "note": "PB級データをS3から高速転送"}
+  ]
+}
