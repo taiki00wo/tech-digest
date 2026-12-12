@@ -1,0 +1,51 @@
+{
+  "edition": "daily",
+  "headline": "AIエージェントの「調査の誠実さ」とMCP運用の工夫が話題になる一方、MediaTekの無線ドライバに深刻な脆弱性が報告された一日。",
+  "reading_list": [
+    {
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "category": "AI",
+      "minutes": 6,
+      "why": "AIエージェントが調査タスクで自分の結論に都合の良い証拠だけを集めてしまう現象を、著者自身が実例を挙げて指摘した一次情報だから。",
+      "takeaway": "AIに調査や検証を任せるときに、結論の偏りをどう見抜き防ぐかを考えるきっかけになる。"
+    },
+    {
+      "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
+      "title": "Skills over MCP の話をさせてくれ",
+      "category": "AI",
+      "minutes": 5,
+      "why": "MCPサーバー自体がSkillを配布できるようになったという設計上の変化を、著者自身の視点で整理した記事だから。",
+      "takeaway": "MCPとSkillsをどう役割分担してエージェントのコンテキストを設計すればよいかのヒントが得られる。"
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "category": "インフラ",
+      "minutes": 5,
+      "why": "MediaTekの無線LANドライバにWPA2/WPA3の認証バイパスやSAE鍵復元など複数の深刻な脆弱性が、公式のセキュリティMLで報告されたから。",
+      "takeaway": "MediaTek製Wi-Fiチップを使う機器がどのような攻撃面・脆弱性の種類にさらされているかを把握できる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.2",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.2",
+      "summary": "RegExpRouter/PatternRouterで名前付きグループ正規表現や`__proto__`パラメータを使うルートが拒否されるようになり、hono/tinyでは起動時に例外になる。"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "version": "v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "summary": "macOS向けsandbox.allowNewRepositoriesやOTEL_LOG_SYSTEM_PROMPTSなど、サンドボックスと計測系のオプションが追加された。"
+    },
+    {
+      "repo": "astral-sh/uv",
+      "version": "0.13.15",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+      "summary": "CPython 3.14.11/3.15.3の追加や--allow-insecure-hostの適用範囲修正など、Python管理・インストール周りが改善された。"
+    }
+  ]
+}
