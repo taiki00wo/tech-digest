@@ -1,0 +1,35 @@
+{
+  "edition": "daily",
+  "headline": "AIエージェントにWebを触らせるリスクと、認可設計・クラウド分析基盤の変化が今日のポイント。",
+  "reading_list": [
+    {
+      "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
+      "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
+      "category": "AI",
+      "minutes": 6,
+      "why": "Claude CodeのようなAIエージェントにWebコンテンツを取得させる場面で何が危険かを、現場のFDEが整理した記事だから",
+      "takeaway": "AIエージェントにWebFetchをさせる際にどんな攻撃面・リスクがあるかを把握できる"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+      "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用",
+      "category": "バックエンド",
+      "minutes": 4,
+      "why": "Amazon AthenaがDuckDBを全面採用した背景を、AWS公式が発表した一次情報だから",
+      "takeaway": "AWSの分析基盤がエージェント時代に向けてどう進化しようとしているかの方向性がつかめる"
+    },
+    {
+      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+      "category": "インフラ",
+      "minutes": 7,
+      "why": "情報漏洩の多くが「認可」の設定漏れに起因するという指摘を、AWS/Azureの機能でどこまで防げるか実際に調べた記事だから",
+      "takeaway": "クラウドのIAM・認可機能だけでは防ぎきれない設定ミスのパターンがわかる"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "honojs/hono", "version": "v5.0.2", "url": "https://github.com/honojs/hono/releases/tag/v5.0.2", "summary": "名前付き正規表現グループを使うルートや__proto__パラメータが登録時エラーになる破壊的変更（hono/tinyのみ実害あり）"},
+    {"repo": "astral-sh/uv", "version": "0.13.15", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.15", "summary": "CPython 3.14.11/3.15.3を追加、macOSでの長いインストールパス対応などのバグ修正"}
+  ]
+}
