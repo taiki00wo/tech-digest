@@ -1,0 +1,47 @@
+{
+  "edition": "daily",
+  "headline": "AIエージェントにAWS操作やCIを任せる現場からセキュリティとコストの実例が相次いだ一日。Claude CodeとHonoのセキュリティ修正も見逃せない。",
+  "reading_list": [
+    {
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "AIエージェントにAWS操作をさせる際のアクセス制御の落とし穴に気づける、現場発の一次情報だから",
+      "takeaway": "profileの制限だけでは不十分な理由と、追加で検討すべき対策の方向性がわかる"
+    },
+    {
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "category": "AI",
+      "minutes": 5,
+      "why": "LLMをCIに組み込む際に起きがちなコスト暴走の実例を、当事者が振り返った記事だから",
+      "takeaway": "何が原因で料金が膨らんだのか、同じ事故を防ぐための着眼点がわかる"
+    },
+    {
+      "url": "https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro",
+      "title": "RustとJavaScriptで学ぶWASI 0.3のstream入門",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "WASI 0.3で入ったstream機能を、RustとJSの実装を比較しながら基礎から学べる技術記事だから",
+      "takeaway": "WASI 0.3のstreamの仕組みと、RustとJSでの扱い方の違いがわかる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "language": "Rust",
+      "stars": 8180,
+      "stars_per_day": 3755,
+      "what": "VS CodeをRustとGPUIで書き直したネイティブアプリ。拡張機能はBun上の既存VS Code拡張ホストでそのまま動く",
+      "why": "エディタ本体をRustに置き換えつつ拡張機能互換を保った設計と、READMEで公開されているベンチマークが話題になっている",
+      "try": "READMEのDownloadから対象OS（macOS/Linux/Windows）向けビルドを取得して起動してみる"
+    }
+  ],
+  "releases": [
+    {"repo": "anthropics/claude-code", "version": "v2.1.347", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347", "summary": "auto modeでブロックされた操作を許可するプロンプトや、ホーム/ディスク全体へのrmを拒否するチェックなどを追加"},
+    {"repo": "honojs/hono", "version": "v5.0.3", "url": "https://github.com/honojs/hono/releases/tag/v5.0.3", "summary": "TrieRouterで末尾スラッシュ時にミドルウェアが効かない件と、validator()が複数Content-Type時に検証をスキップする件の2つのセキュリティ修正"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.21.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0", "summary": "使用量・コストレポートへのChat/Sessionタグ対応やプラグイン関連APIの正式サポートなど複数のAPIを追加"}
+  ]
+}
