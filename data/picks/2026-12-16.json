@@ -1,0 +1,47 @@
+{
+  "edition": "daily",
+  "headline": "Linuxのローカル権限昇格とNext.jsの複数脆弱性が同時に明らかになり、GoバックエンドではAI SDKのバイナリ肥大化という新たな代償も浮き彫りに。",
+  "reading_list": [
+    {
+      "url": "https://lwn.net/Articles/1114185/",
+      "title": "Local privilege escalation via AccountsService and shadow-utils",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "AccountsServiceとshadow-utilsの組み合わせによるローカル権限昇格を、Linuxの内部構造に踏み込んで報じる速報だから",
+      "takeaway": "どの構成が危険にさらされ、どう悪用されうるのかの概要がわかる"
+    },
+    {
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "category": "バックエンド",
+      "minutes": 7,
+      "why": "GoバックエンドにAnthropic/OpenAIのSDKを組み込んだらバイナリが75MBも肥大化した原因を追った、著者本人による実体験レポートだから",
+      "takeaway": "何がバイナリサイズを膨らませているのかと、対処の方向性がわかる"
+    },
+    {
+      "url": "https://go.dev/blog/llm-era",
+      "title": "Go Contributions in the LLM Era",
+      "category": "AI",
+      "minutes": 5,
+      "why": "LLMによるコード生成がGoのOSSコントリビューションにどう影響しているかをGo公式チームがまとめた一次情報だから",
+      "takeaway": "AI時代にGoコミュニティへの貢献のあり方がどう変わりつつあるかの全体像がわかる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "language": "Python",
+      "stars": 5866,
+      "stars_per_day": 5866,
+      "what": "任意のLLMを使えるmacOS向けの音声・画面操作エージェント。画面と音声をストリーミングし、話している最中から行動を始める",
+      "why": "大きなモデルには計画だけを任せ、速い判断モデルに即時の操作判断を委ねる二段構えの設計で新着急上昇しており、エージェントアーキテクチャの参考になる",
+      "try": "Homebrewでワンラインインストール（SHA-256検証済み、sudo不要）するか、ソースからuvでビルドする"
+    }
+  ],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.2", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2", "summary": "Server Action経由の認証情報漏洩やdistDir露出、Image最適化でのDoSなど複数の重大脆弱性を修正するセキュリティリリース"},
+    {"repo": "vitejs/vite", "version": "v8.4.4", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4", "summary": "bundled dev時のフォールバックページ競合やインポートアセットのwatch漏れなど複数のバグ修正"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.348", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348", "summary": "UserPromptSubmitフックへの添付ファイル情報追加や、壊れた~/.claude.jsonをバックアップから自動復元するオプションなどを追加"}
+  ]
+}
