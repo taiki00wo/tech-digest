@@ -1,0 +1,36 @@
+{
+  "edition": "daily",
+  "headline": "VercelのLinuxカーネル最適化、CloudflareのOIDCバインディング、AWSエージェント識別など、インフラとAIエージェント運用の実装寄りの話題が目立つ一日。",
+  "reading_list": [
+    {
+      "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "title": "Patching the Linux kernel for 99% faster build cache initialization",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "Linuxカーネル内部とパフォーマンスチューニングという今の関心にそのまま合う、Vercel自身によるボトルネック解析の一次情報だから。",
+      "takeaway": "ビルドキャッシュ初期化が遅くなっていた原因をカーネルレベルでどう特定し、パッチでどう解消したかの具体的な道筋がわかる。"
+    },
+    {
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "WorkerからAWS・GCP・Anthropic・OpenAIへ静的シークレットなしで認証する新機能で、サーバーレスの認証設計を見直すきっかけになるから。",
+      "takeaway": "OIDCバインディングの仕組みと、トークンをWorkerのコードから隠すことで漏洩経路そのものを断つ設計思想がわかる。"
+    },
+    {
+      "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+      "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+      "category": "AI",
+      "minutes": 5,
+      "why": "複数のAIエージェントが同じIAMロールを共有する環境で、誰が何をしたかを追跡するという実運用で避けて通れない課題を扱っているから。",
+      "takeaway": "IAMのエージェントID機能を使って、ロールを共有していてもエージェントごとの操作を区別・追跡する方法がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.2", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2", "summary": "App RouterのServer Action関連の認可バイパス・資格情報漏洩やImage Optimizationの DoS など複数の脆弱性を修正したセキュリティリリース。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.22.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0", "summary": "Bedrock向けIAMユーザー/ルートユーザー呼び出し種別の追加と、beta telemetry destinationsのフィールド整理・正式機能化。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.175.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.175.0", "summary": "新規Workerのautoconfigでログ・サンプリングトレース・Issuesを自動有効化（既存設定は維持、サンプリング率はCLI/CIに明示表示）。"}
+  ]
+}
