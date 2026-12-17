@@ -1,0 +1,39 @@
+{
+  "edition": "daily",
+  "headline": "KeycloakのCVEが実際に悪用される中、Claude Codeのベストプラクティス刷新や自作RDBのストレージ設計解説など、セキュリティと基盤技術を学べる記事が揃った一日。",
+  "reading_list": [
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "category": "インフラ",
+      "minutes": 5,
+      "why": "CVSS9.6の重大脆弱性が実際に悪用されており、Keycloakを認証基盤に使っている場合は即対応が必要なため。",
+      "takeaway": "該当CVEの深刻度と影響範囲を把握し、パッチ適用や緩和策の優先度を判断できるようになる。"
+    },
+    {
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "title": "自作RDBで学ぶストレージ管理",
+      "category": "バックエンド",
+      "minutes": 10,
+      "why": "RDBのストレージ管理を自作しながら解説しており、DBやストレージの内部構造に踏み込みたい読者に合うため。",
+      "takeaway": "RDBがディスク上でデータをどう管理しているか、ストレージレイヤー設計の勘どころがわかる。"
+    },
+    {
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "title": "Rethinking Claude Code best practices",
+      "category": "AI",
+      "minutes": 7,
+      "why": "Claude Code公式チームが今年のベストプラクティスの変遷を一次情報として振り返っており、運用の見直しに役立つため。",
+      "takeaway": "この1年でClaude Codeの推奨の使い方がどう変わったか、今の運用に取り入れるべき点がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.3", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3", "summary": "LTS向けバグ修正のバックポート。@next/mcpの再公開とTurbopack移行ガイドの追加。"},
+    {"repo": "microsoft/TypeScript", "version": "v7.1.2", "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2", "summary": "npmで配布された最新パッチリリース。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.352", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352", "summary": "/code-review --stack、MCPツール引数単位のdeny/ask、pluginRedirects設定などを追加。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.22.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0", "summary": "Bedrock向けIAM/rootユーザー対応やtelemetry destinationsのフィールド整理、AWS認証情報のバグ修正。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.176.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0", "summary": "jurisdiction制約付きContainerのイメージをリージョン別レジストリへpushするよう変更。"},
+    {"repo": "astral-sh/uv", "version": "0.13.17", "url": "https://github.com/astral-sh/uv/releases/tag/0.13.17", "summary": "--tls-ca-storeでTLSルート選択に対応、.venvのリダイレクトファイルをpreview無しで追従。"}
+  ]
+}
