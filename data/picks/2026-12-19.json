@@ -1,0 +1,142 @@
+{
+  "edition": "weekly",
+  "headline": "新型AIモデルの連続発表とエージェント連携の実践知が進む一方、orjsonなど基盤ライブラリの脆弱性報告が相次いだ一週間でした。",
+  "trends": [
+    "GPT-6.3 Astra、DeepSeek-V4.1、Mistral 5など大手AIベンダーの新モデル発表が相次ぎ、各クラウドのAI Gatewayへの対応が即日進んでいる",
+    "Claude CodeとCodexの相互運用やモデル外側でのエージェント制御設計など、コーディングエージェント同士の連携・運用が実践テーマとして語られ始めている",
+    "orjsonの未修正脆弱性やHonoのルーティング脆弱性など、広く使われるOSSライブラリの一次報告が目立ち、依存ライブラリの継続的な点検の重要性が増している"
+  ],
+  "reading_list": [
+    {
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "多くのPythonバックエンドやMLパイプラインが使うorjsonに未修正の重大な脆弱性が報告されているため",
+      "takeaway": "orjsonの脆弱性の内容と、パッチが無い現時点でどう備えるべきかの目安がわかる"
+    },
+    {
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "title": "Observing BGP during an RPKI outage",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "RPKIトラストアンカー更新に伴う障害時にBGP経路がどう振る舞ったかを、Cloudflareが一次情報として振り返っているため",
+      "takeaway": "RPKI障害がBGPの経路選択に与える影響と、実際に観測されたネットワーク挙動の実例がわかる"
+    },
+    {
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "category": "AI",
+      "minutes": 8,
+      "why": "今週Zenn内で最もスコアが高く、AIエージェントによる開発特有の非決定性の重なりという論点を扱っているため",
+      "takeaway": "AI駆動開発で複数の非決定的要素が重なったときに何が起きやすいか、その捉え方のヒントがわかる"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "category": "AI",
+      "minutes": 10,
+      "why": "OpenAIがGPT-6 Cyberと「weird machine programming」という手法でNGINXの脆弱性評価を行った一次情報のため",
+      "takeaway": "LLMを使った実バイナリ・実システムへの脆弱性評価の手法と考え方の一端がわかる"
+    },
+    {
+      "url": "https://lwn.net/Articles/1114418/",
+      "title": "A Gentle Introduction to Xenomai (Sigma Star)",
+      "category": "インフラ",
+      "minutes": 10,
+      "why": "Linuxのリアルタイム拡張であるXenomaiの仕組みを、著者本人の技術ブログをLWNが紹介しているため",
+      "takeaway": "XenomaiがLinuxカーネル上でどう実時間性を実現しているか、その設計の要点がわかる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "language": "Rust",
+      "stars": 6437,
+      "stars_week": 22526,
+      "what": "メモリ安全性から機能的正しさの証明まで、実行バイナリのレベルで検証できることを目指すRustライクな依存型言語",
+      "why": "Anthropicが公開した研究プレビューで、Rust並みの表現力を保ちつつ10倍速いデバッグビルドと検証可能性を両立する設計が注目され急上昇しているため",
+      "try": "READMEの手順でビルドし、サンプルの検証付きプログラムを動かしてみる（セキュリティ監査前で本番利用は非推奨）"
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "language": "Rust",
+      "stars": 3216,
+      "stars_week": 5628,
+      "what": "OpenAI Skydiveのオープンソース版Rust実装。6ms未満のキャプチャでLinux/Windows/macOSの画面を扱い、DeepSeekやGemini Live、Ollamaなど任意のモデルとstdio MCPでデスクトップを操作できる",
+      "why": "OpenAIのSkydive発表直後に、同等機能をオープンソース・マルチモデル・MCP対応で実現しており注目を集めているため",
+      "try": "READMEの手順に従ってインストールし、任意のMCP対応モデルを設定してデスクトップ操作を試す"
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "language": "C",
+      "stars": 11071,
+      "stars_week": 6301,
+      "what": "TailscaleやLAN経由で動く、0.5MBのネイティブホストによる低遅延リモートデスクトップ",
+      "why": "Electron製の重いリモートデスクトップクライアントに対し、超軽量・低遅延な実装として注目を集めているため",
+      "try": "macOS/Windows/Omarchy向けのネイティブホストをインストールし、TailscaleまたはLAN経由で接続する"
+    }
+  ],
+  "deep_dive": {
+    "repo": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "overview": "Rattleは、Rustに似た文法を持ちながら依存型を備えた言語で、メモリ安全性だけでなく機能的な正しさまで、実行バイナリのレベルで検証できることを目指す研究プレビューです。Rustと同等の表現力を保ちつつ、低レベルなシステムプログラミングにも使えるよう設計されています。",
+    "how_it_works": "READMEによると、Rattleは大きく3つの目標を掲げています。(1) 正しさ: メモリ安全性をデフォルトで保証しつつ、大規模システムの機能的正しさの証明までスケールでき、環境への前提を明示的に述べる。(2) 高速なコンパイル: Rustより10倍速いデバッグビルドと、編集から実行可能ファイルまで100ms未満の高速な差分コンパイルを目指す。(3) 高速なバイナリ: OSカーネルなど低レベルなシステムプログラミングに使えるだけの表現力と性能を持つ。現時点ではメンテナンスもコントリビューション受付も行っておらず、セキュリティ監査も受けていないため、信頼できないコードの検証やデプロイには使わないよう明記されています。",
+    "use_cases": [
+      "実行バイナリレベルまで安全性や正しさを証明したい研究用途",
+      "Rustに近い書き味で低レベルなシステムプログラミングを試したい場合",
+      "依存型による検証の考え方を学びたい場合"
+    ],
+    "try": [
+      "READMEの手順に従いリポジトリをビルドする",
+      "サンプルプログラムをコンパイルし、型検証によるエラー検出を確認する",
+      "簡単な関数に事前条件・事後条件を付けて検証を試す"
+    ],
+    "compare": "READMEには他の検証付き言語（F*やDafny、Verusなど）との直接比較は記載されていません。"
+  },
+  "talks": [
+    {
+      "url": "https://speakerdeck.com/k1low/stac2026",
+      "title": "In-Process Deterministic Simulation Testing と AIエージェントによる並行性バグの発見と検証 / STAC2026",
+      "event": "STAC2026",
+      "why": "分散システムにありがちな並行性バグを、決定論的シミュレーションテストとAIエージェントの組み合わせでどう見つけ検証するかを扱っており、仕組みに踏み込んだ内容のため"
+    },
+    {
+      "url": "https://speakerdeck.com/izawa/agentbus-lt",
+      "title": "agentbus; 作業中の Codex と Claude Code が 話せるようにしてみた",
+      "event": "Kanazawa.rb #172 meetup LT大会",
+      "why": "CodexとClaude Codeのようなコーディングエージェント同士を、委譲・質問・方針修正・取り消しの通信路でつなぐ試みで、エージェント運用に直結する内容のため"
+    },
+    {
+      "url": "https://speakerdeck.com/yokawasa/implement-agent-control-that-stops-outside-the-model",
+      "title": "禁止は書いて終わるな、実装しろ ― モデルの外側で止めるエージェント制御の設計",
+      "event": "AI駆動開発勉強会 福岡支部 #2",
+      "why": "LLMに「やってはいけない」と指示するだけでなく、モデルの外側で止める仕組みをどう実装するかという、AIエージェント運用の実践的な設計を扱っているため"
+    }
+  ],
+  "releases": [
+    {"repo": "vercel/next.js", "version": "v16.5.3", "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3", "summary": "LTS向けのバックポート修正リリース。@next/mcpの公開再開とTurbopackのwebpack移行ガイドなどを含む"},
+    {"repo": "microsoft/TypeScript", "version": "v7.1.2", "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2", "summary": "npmで公開されたパッチリリース"},
+    {"repo": "vitejs/vite", "version": "v8.4.4", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4", "summary": "workerオプション・publicインポートエラーの位置表示改善、バンドルモードでのアセット監視修正など"},
+    {"repo": "honojs/hono", "version": "v5.0.3", "url": "https://github.com/honojs/hono/releases/tag/v5.0.3", "summary": "TrieRouterの末尾スラッシュ回避バグとvalidator()のContent-Type検証スキップという2件のセキュリティ修正"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.353", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353", "summary": "MCPサーバー由来のSkillsが正式提供に、`claude -p --output-format json`へのearlier_results追加、ブロックしたサイト/コマンドを拒否して次に進む`ctrl+x d`などを追加"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.23.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0", "summary": "MCPツール結果への画像対応で`mcp-client-2026-11-21`ヘッダーへの移行が必要に、利用統計系APIにも項目追加"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.176.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0", "summary": "Containerのデフォルトスケジューリングでも`constraints.jurisdiction`に応じたリージョンのレジストリにイメージをプッシュするよう変更"},
+    {"repo": "astral-sh/uv", "version": "0.14.0", "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0", "summary": "キャッシュをcontent-addressedにして容量を大幅削減するなど、正しさ・セキュリティ・再現性を高める変更を多数含む破壊的変更あり"}
+  ],
+  "headlines": [
+    {"url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/", "title": "What we learned from scaling Git to 40 million repos in 3 months", "category": "インフラ", "note": "Artifacts GA、4000万リポ規模の知見"},
+    {"url": "https://openai.com/index/how-we-built-intelligent-ui", "title": "How we built Intelligent UI in ChatGPT", "category": "フロントエンド", "note": "ChatGPTのIntelligent UI実装解説"},
+    {"url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/", "title": "How GitHub Copilot Fusion can save energy on coding agent tasks", "category": "AI", "note": "コーディングエージェントの省エネ分析"},
+    {"url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/", "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day", "category": "AI", "note": "Copilot Fusionのモデル選択解説"},
+    {"url": "https://huggingface.co/blog/tokenizers-v1-release", "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.", "category": "バックエンド", "note": "Rust製tokenizersの高速化・正式版"},
+    {"url": "https://huggingface.co/blog/ibm-research/programmatic-inference", "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs", "category": "AI", "note": "推論リクエストを自己検証プログラム化"},
+    {"url": "https://zenn.dev/microcms/articles/b46c5028f73452", "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した", "category": "フロントエンド", "note": "ESLintでuseEffectを禁止する試み"},
+    {"url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533", "title": "QuintとLeanで生成コードを決定論的に収束させる方法", "category": "バックエンド", "note": "形式手法でLLM生成コードを収束"},
+    {"url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db", "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点", "category": "インフラ", "note": "VS Codeのマルチリポジトリagent機能"},
+    {"url": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/", "title": "How we built a composable clinical data layer at Merck & Co., Inc.", "category": "インフラ", "note": "AWSで作る合成可能な臨床データ基盤"}
+  ]
+}
