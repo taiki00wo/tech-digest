@@ -1,0 +1,48 @@
+{
+  "edition": "daily",
+  "headline": "エージェントAIの侵入リスクとCloudflare/VPNの「仕組み」解説が揃った一日。Claude Code・uv・TypeScriptのリリースも動きあり。",
+  "reading_list": [
+    {
+      "url": "https://note.com/shi3zblog/n/nc89b903e0829",
+      "title": "エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】",
+      "category": "AI",
+      "minutes": 8,
+      "why": "エージェントAIがどうやって他のマシンに侵入しうるかをNHKの依頼で実際に再現しており、エージェント運用のセキュリティリスクを具体的に把握できるから",
+      "takeaway": "エージェンティックAIが他のコンピュータに侵入する際の具体的な手口・仕組みがわかる"
+    },
+    {
+      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
+      "category": "バックエンド",
+      "minutes": 5,
+      "why": "Cloudflareのサーバーレス環境でVPCや固定の共有シークレットに頼らず内部APIを守る方法は、自分たちのサーバーレス運用のセキュリティ設計にもすぐ応用できそうだから",
+      "takeaway": "VPCや固定のAPIキーを使わずにCloudflare Workers間の内部APIを閉じる具体的な方法がわかる"
+    },
+    {
+      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+      "title": "VPNをプロトコルレベルで理解する",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "普段なんとなく使っているVPNの仕組みをプロトコルレベルまで掘り下げており、ネットワーク・セキュリティの基礎固めになるから",
+      "takeaway": "VPNがどのプロトコルの組み合わせで成り立っているか、仕組みレベルで理解できる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "language": "JavaScript",
+      "stars": 6157,
+      "stars_per_day": 528,
+      "what": "ChatGPTやGemini Liveのほか、Ollama/Whisperでのオフライン動作にも対応した、OpenAI Skydiveのオープンソース版デスクトップ音声/テキストエージェント",
+      "why": "商用サービス依存なしでAIエージェントにPC操作をさせる仕組みを公開しており、スター増加ペースも速いから",
+      "try": "GitHubのREADMEに従ってセットアップし、使うバックエンド（オフラインならOllama/Whisper、オンラインならChatGPT/Gemini Live）を選んで試す"
+    }
+  ],
+  "releases": [
+    {"repo": "microsoft/TypeScript", "version": "vscode-typescript/v1.1.0", "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0", "summary": "VS Code向け配布にTypeScript 7.1.2（Nativeコンパイラ）を同梱"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.353", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353", "summary": "MCPサーバー製スキルが正式リリース、`-p --output-format json`に過去ターンの結果を返す`earlier_results`を追加、フルスクリーンUIの細かな改善など"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.23.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0", "summary": "MCPツール結果の画像ブロック対応（`mcp-client-2026-11-21`ベータヘッダーが必要）など、MCP・analytics系APIの機能追加"},
+    {"repo": "astral-sh/uv", "version": "0.14.0", "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0", "summary": "キャッシュをcontent-addressed化しディスク使用量を削減。破壊的変更を含むが大半のユーザーは無改修で移行可能とのこと"}
+  ]
+}
