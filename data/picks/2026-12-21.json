@@ -1,0 +1,43 @@
+{
+  "edition": "daily",
+  "headline": "TypeScriptの型システム拡張から分散ファイルシステム、形式検証ツールの比較まで、仕組みに踏み込む技術記事が目立つ一日でした。",
+  "reading_list": [
+    {
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "category": "フロントエンド",
+      "minutes": 7,
+      "why": "Zodの作者が、TypeScriptに追加される新APIの意味を一次情報として解説しているため。",
+      "takeaway": "Content Mapper APIが型レベルの変換をどう変え、TypeScript/Reactの型設計にどう影響するかが分かる。"
+    },
+    {
+      "url": "https://github.com/deepseek-ai/3fs",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "category": "インフラ",
+      "minutes": 5,
+      "why": "高性能分散ファイルシステムの設計を公式リポジトリという一次情報から追えるため。",
+      "takeaway": "分散ファイルシステムがどのような仕組みでスループットを稼いでいるかの要点が分かる。"
+    },
+    {
+      "url": "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
+      "title": "仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）",
+      "category": "その他",
+      "minutes": 10,
+      "why": "分散システムの仕様を厳密に検証するツールを17種横断で比較した、仕組みに踏み込んだ内容のため。",
+      "takeaway": "Z3・Quint・Alloy・Lean4など形式検証ツールの使い分けの勘所が分かる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "language": "Rust",
+      "stars": 4477,
+      "stars_per_day": 1153,
+      "what": "バイナリやファームウェアを解析し、関数ごとの逆コンパイル結果と根拠となるバイト列を返すAIエージェント向けリバースエンジニアリングエンジン。",
+      "why": "MCPサーバー（zword-mcp）を同梱し、複数のエージェントが共有して使える設計のため、エージェント開発の文脈で急速に伸びている。",
+      "try": "zword-mcp をMCPサーバーとして起動し、対応するAIエージェントから接続してバイナリを解析させる。"
+    }
+  ],
+  "releases": []
+}
