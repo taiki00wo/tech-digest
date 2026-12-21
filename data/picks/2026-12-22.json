@@ -1,0 +1,38 @@
+{
+  "edition": "daily",
+  "headline": "AIエージェントの「スキル」エコシステムを悪用した攻撃が明るみに出る一方、脆弱性対応やGoの静的解析をAIで自律化・民主化する動きも進んだ一日。",
+  "reading_list": [
+    {
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "category": "AI",
+      "minutes": 6,
+      "why": "Claude Codeなどで使うAgent Skillsのエコシステムを悪用した大規模攻撃をJFrogの調査チームが一次情報として報告しているため。",
+      "takeaway": "skills.sh上で人気スキルを装った数千件の悪性スキルが、Windows向け情報窃取マルウェアを配布していた手口の概要が分かる。"
+    },
+    {
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "脆弱性の検知・トリアージ・対応をAIエージェントで自律化する設計を、実際に構築した当事者が解説しているため。",
+      "takeaway": "Security Factoryと呼ぶ仕組みが脆弱性対応のどの工程をどう自律化しているか、設計の勘所が分かる。"
+    },
+    {
+      "url": "https://zenn.dev/tenntenn/articles/govet-selfservice",
+      "title": "AI時代のGoにおける静的解析ツールの民主化とこれから",
+      "category": "バックエンド",
+      "minutes": 6,
+      "why": "Goの静的解析ツール群に詳しい筆者が、AIがコードを書く時代の静的解析のあり方を論じているため。",
+      "takeaway": "go vetやカスタムlinterをチームでセルフサービス化する考え方と、今後の静的解析の方向性が分かる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "vitejs/vite", "version": "v8.4.5", "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5", "summary": "CSSのlightningcssがES2026ビルドターゲットに対応、watchエラー時の挙動やHMRでのクエリフラグ保持などの不具合も修正。"},
+    {"repo": "honojs/hono", "version": "v5.0.4", "url": "https://github.com/honojs/hono/releases/tag/v5.0.4", "summary": "Deno/JSX DOM/ミドルウェアまわりの型修正とプロキシのヘッダー処理修正など、細かな互換性バグ修正が中心。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.354", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354", "summary": "Claude Opus 5.6・Sonnet 5.6が追加されデフォルトに、既存の5.5指定からの移行時の挙動変更にも触れている。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.24.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0", "summary": "Opus/Sonnet 5.6対応やschema_enforcement_failedのstop reason追加など、エージェント実装向けAPIを更新。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.176.2", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.2", "summary": "Worker管理系APIを新エンドポイントへ移行し、圧縮済みHTMLレスポンスのストリーミング配信にも対応。"}
+  ]
+}
