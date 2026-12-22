@@ -1,0 +1,38 @@
+{
+  "edition": "daily",
+  "headline": "Claude Opus 5.6のデータ保持ポリシー変更が波紋を呼ぶ一方、Cloudflareの輻輳対策やDPoP認証の要否など、インフラ・バックエンドの地に足のついた技術解説も充実した一日。",
+  "reading_list": [
+    {
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "category": "AI",
+      "minutes": 3,
+      "why": "Claude Code・Claude APIを使う人に直接関わる、デフォルトのデータ保持ポリシー変更をAnthropic公式が発表しているため。",
+      "takeaway": "Claude Opus 5.6からデータ保持がデフォルトでどう変わるのか、公式changelogから概要が分かる。"
+    },
+    {
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "Cloudflareのエンジニアチームが、リアルタイム通信基盤をUDPフラッド攻撃から守る仕組みを一次情報として解説しているため。",
+      "takeaway": "STUN/TURNを使うリアルタイム通信基盤で、UDPフラッドをどう検知・防御する設計にしたかが分かる。"
+    },
+    {
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "category": "バックエンド",
+      "minutes": 7,
+      "why": "OAuthのトークン盗用対策として注目されるDPoPについて、本当に必要なケースかどうかを技術的に整理しているため。",
+      "takeaway": "DPoP認証方式が解決する脅威と、導入を検討すべきかどうかの判断軸が分かる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {"repo": "vitejs/vite", "version": "plugin-legacy@8.2.7", "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7", "summary": "plugin-legacyでDOM clobberingを回避するバグ修正。"},
+    {"repo": "honojs/hono", "version": "v5.0.5", "url": "https://github.com/honojs/hono/releases/tag/v5.0.5", "summary": "HEADリクエストでレスポンスbodyを打ち切らずストリームが残り続ける問題と、validator()がContent-Type次第で二次関数的に遅くなる問題を修正するセキュリティリリース。"},
+    {"repo": "anthropics/claude-code", "version": "v2.1.356", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356", "summary": "バグ修正と信頼性向上のみの小規模アップデート。"},
+    {"repo": "anthropics/anthropic-sdk-typescript", "version": "sdk-v1.25.0", "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0", "summary": "途中で止まった応答をトークンから再開するresumptionやserver_timeout_minutes、自動再開用のbetaAutoResumeMiddlewareなどエージェント向け機能を追加。"},
+    {"repo": "cloudflare/workers-sdk", "version": "wrangler@4.177.0", "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0", "summary": "Create Cloudflareの新規プロジェクト作成終了に伴い、wrangler initがscaffoldingではなくセットアップ手順を表示するよう変更。"}
+  ]
+}
