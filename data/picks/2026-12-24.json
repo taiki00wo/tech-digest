@@ -1,0 +1,51 @@
+{
+  "edition": "daily",
+  "headline": "Rustで最適化CUDAを超える性能チューニング事例、CloudflareのマルチモーダルLLM推論アーキテクチャ、ポスト量子暗号移行に向けた暗号資産棚卸しの3本を厳選。",
+  "reading_list": [
+    {
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "最適化済みCUDAコードを通常のRustで上回ったという具体的な性能チューニング事例だから。",
+      "takeaway": "GPU向け最適化に頼らずCPU/Rustでどこまで性能を引き出せるか、その考え方のヒントが得られる。"
+    },
+    {
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "category": "AI",
+      "minutes": 10,
+      "why": "マルチモーダルLLMの大規模推論基盤をどう設計しているか、Cloudflare自身による一次情報だから。",
+      "takeaway": "従来のprefill-decode分離がマルチモーダルLLMでは不十分な理由と、TEPD方式によるスケーリングの仕組みがわかる。"
+    },
+    {
+      "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+      "title": "It's 10 p.m. Do you know what your crypto is doing?",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "ポスト量子暗号への移行を始める前に、まず自社の暗号利用状況を把握する方法を解説しているから。",
+      "takeaway": "PQC移行の前段階として必要な暗号インベントリの考え方・進め方がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.5",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.5",
+      "summary": "HEADリクエストでのレスポンスボディ未キャンセル問題と、validator()がContent-Typeヘッダで二次時間がかかる問題を修正するセキュリティリリース。"
+    },
+    {
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "version": "sdk-v1.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "summary": "レスポンスのresumption（再開）、server_timeout_minutes、betaAutoResumeMiddlewareなど長時間処理向けの機能を追加。"
+    },
+    {
+      "repo": "cloudflare/workers-sdk",
+      "version": "wrangler@4.177.0",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0",
+      "summary": "Create Cloudflare終了に伴い`wrangler init`の挙動が変更。新規プロジェクトはセットアップ手順の表示に変わり、スキャフォールドは`cf init`に移行。"
+    }
+  ]
+}
