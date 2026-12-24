@@ -1,0 +1,56 @@
+{
+  "edition": "daily",
+  "headline": "エージェントSkillsのサプライチェーンリスクとLLM評価のリアリティ、Vercelの新WebGPUライブラリが今日の軸。",
+  "reading_list": [
+    {
+      "url": "https://qiita.com/shahin0809/items/42973bdf4a589a425672",
+      "title": "エージェント Skills の供給網攻撃：入れる前に確認する項目",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "Agent Skills（Claude Codeなどのエージェント拡張）を導入する前にサプライチェーン攻撃のリスクをどう確認すべきかをまとめた記事。",
+      "takeaway": "Skillsを導入する前にチェックすべき具体的な観点がわかる。"
+    },
+    {
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "category": "AI",
+      "minutes": 8,
+      "why": "ベンチマークスコアだけでは見えない実タスクでの挙動差を、Devinの開発元が自社計測で比較した記事。",
+      "takeaway": "ベンチマーク数値と実運用での体感差を評価する際の視点が得られる。"
+    },
+    {
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "category": "フロントエンド",
+      "minutes": 6,
+      "why": "VercelがAIエージェント向けに設計したWebGPUライブラリ vgpu の開発背景を解説する公式記事。",
+      "takeaway": "エージェントがGPU処理を扱う際に生じる設計上の制約と、それに対するAPI設計の工夫がわかる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "language": "C",
+      "stars": 9545,
+      "stars_per_day": 2472,
+      "what": "ネイティブコードとWebAssemblyの両方にコンパイルできるシステムプログラミング言語。",
+      "why": "増分チェック（1行の変更なら3.6百万行規模でも約0.2秒で検証できる設計）など、高速フィードバックを重視した仕組みの目新しさで急速に注目を集めている。",
+      "try": "pre-alpha段階のため、公式READMEのGet startedページの手順に従って試すのが無難（本番利用は非推奨）。"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "vitejs/vite",
+      "version": "v8.4.6",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "summary": "資産URLのキャッシュ挙動やCSSのrebaseUrls（Windows）、WASMのexport名処理など、周辺の不具合を中心に修正したリリース。"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "version": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "summary": "Windows のGit Bashで対象が書き出されていない`rm`（例: `cd out && rm -rf *`）の扱いを、確認・拒否ではなく内容チェックで判断するようauto modeを改善。"
+    }
+  ]
+}
