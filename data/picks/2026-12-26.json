@@ -1,0 +1,215 @@
+{
+  "edition": "weekly",
+  "headline": "AnthropicのOpus 5.6/Sonnet 5.6発表と、Linux・Webサンドボックスまわりの具体的なセキュリティ事例が目立った一週間。OSSでは複数エージェントを横断管理するハーネスや長時間稼働型エージェントフレームワークが急成長した。",
+  "trends": [
+    "Claude Opus 5.6/Sonnet 5.6など主要AIベンダーのモデル更新が相次ぎ、エージェント開発の前提が動き続けている。",
+    "DebianパッケージのバックドアやWebエディタのサンドボックス脱出など、サプライチェーン・セキュリティの具体的な実例が今週は多く報告された。",
+    "複数のコーディングエージェントを横断管理するハーネス（alma）や、長時間稼働・自己改善型のエージェントフレームワーク（omega）など、マルチエージェント系OSSの成長が目立った。"
+  ],
+  "reading_list": [
+    {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "category": "AI",
+      "minutes": 5,
+      "why": "Claude Code・Claude APIを日常的に使っているなら、新しいモデル世代の発表は一次情報で押さえておきたい。",
+      "takeaway": "Opus 5.6・Sonnet 5.6のリリースについて、公式発表から直接確認できる。"
+    },
+    {
+      "url": "https://lwn.net/Articles/1116500/",
+      "title": "Anacron backdoor discovered in Debian",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "Debianパッケージに仕込まれたバックドアの実例は、Linuxのパッケージ管理とサプライチェーン・セキュリティを考える上で具体的な学びになる。",
+      "takeaway": "anacronに混入したバックドアが発見された経緯と、Linux環境での注意点がわかる。"
+    },
+    {
+      "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+      "title": "Escaping the Lean web editor's sandbox",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "ブラウザ上で実行環境を提供するプロダクトに共通しがちなサンドボックス脱出のリスクを、実例から学べる。",
+      "takeaway": "Lean Webエディタのサンドボックスがどのように破られたか、脆弱性の仕組みがわかる。"
+    },
+    {
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "category": "AI",
+      "minutes": 6,
+      "why": "インシデント対応が急増しているという現場発の一次情報は、AIを使った攻撃の実態を知る手がかりになる。",
+      "takeaway": "Cloudflareの現場で見えているAI活用型サイバー攻撃の傾向と、対応の勘所がわかる。"
+    },
+    {
+      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+      "category": "バックエンド",
+      "minutes": 6,
+      "why": "Bearerトークンの弱点とDPoPによる対策を、著者自身の整理から学べる。",
+      "takeaway": "Authorization: BearerからDPoPへ移行する際の考え方がつかめる。"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "language": "Go",
+      "stars": 4744,
+      "stars_week": 16604,
+      "what": "Claude Code・Codex・piなど複数のコーディングエージェントを1つのチャットUIにまとめ、対応が必要なものを知らせて、デスクからでもスマホからでも返信できるAIエージェントハーネス兼GUIクライアント。",
+      "why": "複数のコーディングエージェントを横断管理したいニーズに応える形で、今週スター数が大きく伸びた。",
+      "try": "alma.now からmacOS/Windows/Linux/Android/iPhone向けのインストーラーをダウンロードして起動する。"
+    },
+    {
+      "repo": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "language": "TypeScript",
+      "stars": 5772,
+      "stars_week": 3291,
+      "what": "クラッシュをまたいで状態を維持し、チームで協調しながら自己改善できる、長時間稼働型の自律AIエージェント/エージェントチームを構築するためのTypeScriptフレームワーク。",
+      "why": "単発のリクエスト応答で終わらない、数時間〜数日単位で動き続けるエージェント構成へのニーズに応えるフレームワークとして注目を集めた。",
+      "try": "READMEのQuickstartの手順に従ってセットアップし、ゴールを渡してエージェントを動かしてみる。"
+    },
+    {
+      "repo": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 10529,
+      "stars_week": 6480,
+      "what": "モデムチップもSIMカードも使わず、1枚5ドルのESP32-S3のWi-Fi無線をソフトウェア定義無線として流用し、SoftSIMで実際のIP・UDP・TCP通信を行う4G LTE電話に変えるプロジェクト。",
+      "why": "汎用の安価なチップだけでLTEスタックをフルスクラッチ実装した珍しい成果として、今週大きく伸びた。",
+      "try": "対応するESP32-S3ボードにファームウェアを書き込み、SoftSIMプロファイルを設定して起動する。"
+    }
+  ],
+  "deep_dive": {
+    "repo": "jonathanmuller/NoModem",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "overview": "NoModemは、モデムチップもSIMカードも使わずに、1枚5ドルのESP32-S3を4G LTE電話に変えるプロジェクトである。ESP32-S3内蔵のWi-Fi無線をソフトウェア定義無線（SDR）として流用し、SoftSIMで実際のIP・UDP・TCP通信ができる状態を作り出す。受信専用のセルスキャナー機能も同梱する。",
+    "how_it_works": "ESP32-S3のWi-Fi無線をSDRとして使い、esp-sdrをベースに生のI/Q信号（電波そのものを数値化したデータ）を読み取り、本プロジェクトが計算したI/Q信号を送信側から出力する。LTEの信号処理・プロトコル部分はオープンソースのLTEソフトウェアであるsrsRANの一部を流用し、ESP32-S3向けに書かれている。物理的なSIMカードの代わりに、onomondo-uiccを使ったSoftSIM（プロファイルファイル）で認証を行う。これらを組み合わせることで、専用のモデムチップなしに実際のモバイル網へ接続し、実IP・UDP・TCPソケットを扱えるようにしている。",
+    "use_cases": [
+      "モデムチップを搭載できない省コスト・省スペースなIoT機器での実験的なセルラー接続",
+      "LTEプロトコルスタックの内部構造を学ぶための教材",
+      "受信専用セルスキャナーとしてのLTE電波観測"
+    ],
+    "try": [
+      "対応するESP32-S3ボード（市販の開発キットまたは自作基板）を用意する",
+      "リポジトリをビルドしてファームウェアを書き込む",
+      "onomondo-uiccなどでSoftSIMプロファイルを用意し設定する",
+      "起動してLTE網への接続を確認する"
+    ],
+    "compare": ""
+  },
+  "talks": [
+    {
+      "url": "https://speakerdeck.com/mishirakawa/2026-12-learning-local-llms-in-go-with-yzma",
+      "title": "Learning local LLMs in Go with yzma",
+      "event": "",
+      "why": "Goでローカルマシン上のLLMを動かす具体的な方法を扱っており、Go/バックエンド視点でのLLM活用を学べる。"
+    },
+    {
+      "url": "https://speakerdeck.com/yusukeshimizu/agentcore-memory-errors-that-persist",
+      "title": "AgentCore Memoryを8ヶ月運用してわかった、訂正しても残る誤りとの付き合い方",
+      "event": "",
+      "why": "8ヶ月の運用実績から、エージェントの長期記憶に残り続ける誤りという実践的な課題と向き合い方がわかる。"
+    },
+    {
+      "url": "https://speakerdeck.com/shichijoyuhi/20261219-ai-builders-day-2026-decision-upload",
+      "title": "「すべてをLLMで判断しない」エージェント設計 〜意思決定モデル導入の現在地と拡張性を持った設計パターン紹介〜",
+      "event": "AI Builders Day 2026",
+      "why": "LLMにすべてを任せない意思決定モデルを組み込んだエージェント設計パターンを紹介しており、エージェント設計の引き出しが増える。"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "vitejs/vite",
+      "version": "v8.4.6",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "summary": "アセットのインライン化判定やCSSのパス解決まわりのバグ修正を中心としたパッチリリース。"
+    },
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.5",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.5",
+      "summary": "HEADリクエストでレスポンスボディを解放しない問題と、validator()が二乗時間になる問題を修正するセキュリティリリース。"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "version": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "summary": "Windows版のauto modeで、出力先が残らない`rm`（例: `cd out && rm -rf *`）を確認・拒否せず安全に処理できるよう改善。"
+    },
+    {
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "version": "sdk-v1.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "summary": "beta機能として、応答の再開（resumption）やサーバー側タイムアウト設定、Claude Tag Bundle関連のサポートを追加。"
+    },
+    {
+      "repo": "cloudflare/workers-sdk",
+      "version": "wrangler@4.177.0",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0",
+      "summary": "Create Cloudflareの終了に伴い`wrangler init`の案内内容を変更。新規作成は`cf init`、既存Workerのインポートは`wrangler init --from-dash`を継続利用。"
+    }
+  ],
+  "headlines": [
+    {
+      "url": "https://lwn.net/Articles/1115143/",
+      "title": "The 7.4 kernel has been released",
+      "category": "インフラ",
+      "note": "Linuxカーネル7.4がリリース"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+      "category": "インフラ",
+      "note": "AWS主権クラウド向けIaC設計"
+    },
+    {
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "category": "インフラ",
+      "note": "CodeQLカスタムクエリの追加方法"
+    },
+    {
+      "url": "https://lwn.net/Articles/1115634/",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "category": "インフラ",
+      "note": "OpenWrtの重大脆弱性を修正"
+    },
+    {
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "category": "AI",
+      "note": "Anthropic新言語Rattleを調査"
+    },
+    {
+      "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
+      "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか",
+      "category": "AI",
+      "note": "SKILL.md共有が定着しない理由"
+    },
+    {
+      "url": "https://lwn.net/Articles/1116414/",
+      "title": "Rust version 1.101.0 released",
+      "category": "バックエンド",
+      "note": "Rust 1.101.0がリリース"
+    },
+    {
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "category": "AI",
+      "note": "分析エージェントの継続学習の試み"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+      "category": "インフラ",
+      "note": "セカストでクレカ情報流出"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "category": "AI",
+      "note": "LFM3をDFlash2で4.5倍高速化"
+    }
+  ]
+}
