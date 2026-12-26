@@ -1,0 +1,39 @@
+{
+  "edition": "daily",
+  "headline": "コンテナのコンソールから root を取れる権限昇格の実例、ノートPC級オープンモデルの実力差データ、RAGを補うナレッジグラフ活用法が今日の読みどころ。",
+  "reading_list": [
+    {
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "コンテナのWebコンソールから権限昇格でホストのrootを取れる具体的な脆弱性は、コンテナ基盤の内部構造を理解する上で実践的な学びになる。",
+      "takeaway": "ProxmoxのSPICE/コンソール実装にあった権限昇格の仕組みと、CVE-2026-157312の概要がわかる。"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "category": "AI",
+      "minutes": 5,
+      "why": "最先端モデルとノートPCで動くオープンモデルの性能差を定量的に追った一次データは、オープンモデル活用の見通しを立てる参考になる。",
+      "takeaway": "最先端モデルの性能がどれくらいの遅れでノートPCサイズのオープンモデルに波及しているか、データで把握できる。"
+    },
+    {
+      "url": "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
+      "title": "さくらのAI Engineで学ぶナレッジグラフとオントロジー",
+      "category": "AI",
+      "minutes": 7,
+      "why": "社内文書をLLMに答えさせる際、素朴なRAGだけでは答えられないケースがあるという課題はLLMアプリ開発者が実務でよく直面するテーマ。",
+      "takeaway": "RAGにナレッジグラフ・オントロジーを組み合わせる設計の考え方がわかる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.6",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.6",
+      "summary": "JSXの非同期子要素レンダリングやproxyでのボディ保持など、複数の不具合を修正したパッチリリース。"
+    }
+  ]
+}
