@@ -1,0 +1,50 @@
+{
+  "edition": "daily",
+  "headline": "Vercel AI GatewayのAuto Routing公開や、AIエージェントのDB接続を守る防御策など、AI実装まわりの実務記事が目立った一日。",
+  "reading_list": [
+    {
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "title": "Auto Routing is now available on AI Gateway",
+      "category": "AI",
+      "minutes": 3,
+      "why": "Vercel AI Gatewayに自動ルーティング機能が正式に加わった公式発表で、Next.js/Vercelでのモデル選択設計に関わるため",
+      "takeaway": "AI Gatewayの自動ルーティング機能で何ができるようになったかの概要がつかめる"
+    },
+    {
+      "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+      "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+      "category": "AI",
+      "minutes": 7,
+      "why": "AIエージェントにDBアクセスを持たせる機会が増える中、Read-Only権限だけでは防ぎきれないリスクを具体的に示しているため",
+      "takeaway": "AIツールをDBに接続する際に権限設計以外で必要になる防御策が具体的にわかる"
+    },
+    {
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
+      "title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "分散DBの選定プロセスを負荷試験の設計から追った記事で、分散システムの仕組み理解に直結するため",
+      "takeaway": "分散DBを選ぶ際の負荷試験の進め方と、そこで見えてくる性能・耐障害性のトレードオフがわかる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "language": "JavaScript",
+      "stars": 3204,
+      "stars_per_day": 1068,
+      "what": "Chromiumを使わずBloodで一から書かれたヘッドレスブラウザ。HTML取得・スクリーンショットに加えPlaywright/Puppeteer/Selenium互換APIとMCP対応を1ファイルで提供する",
+      "why": "Chromiumなしの軽量さと、エージェント連携向けのMCP対応が噛み合い、スクレイピング・自動化用途で急速に伸びている",
+      "try": "公式のシェルインストーラーでCLIを導入し、READMEのQuickstartに沿ってページのHTML取得やスクリーンショット取得を試す"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.6",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.6",
+      "summary": "クライアントのエラーレスポンス処理・JSXの非同期子要素・プロキシのボディ読み取りなど複数のバグ修正が入ったパッチリリース"
+    }
+  ]
+}
