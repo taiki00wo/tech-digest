@@ -1,0 +1,1645 @@
+{
+ "date": "2026-12-28",
+ "weekday": "月",
+ "edition": "daily",
+ "collected_at": "2026-12-28T07:02:57+09:00",
+ "errors": {},
+ "items": [
+  {
+   "source": "Hacker News",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "summary": "",
+   "score": 586,
+   "meta": {
+    "comments": 250,
+    "discussion": "https://news.ycombinator.com/item?id=51074546",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "summary": "",
+   "score": 354,
+   "meta": {
+    "comments": 66,
+    "discussion": "https://news.ycombinator.com/item?id=51075712",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "summary": "",
+   "score": 305,
+   "meta": {
+    "comments": 219,
+    "discussion": "https://news.ycombinator.com/item?id=51073598",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "summary": "",
+   "score": 491,
+   "meta": {
+    "comments": 157,
+    "discussion": "https://news.ycombinator.com/item?id=51072633",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "summary": "",
+   "score": 179,
+   "meta": {
+    "comments": 85,
+    "discussion": "https://news.ycombinator.com/item?id=51074580",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "summary": "",
+   "score": 270,
+   "meta": {
+    "comments": 51,
+    "discussion": "https://news.ycombinator.com/item?id=51073734",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "summary": "",
+   "score": 148,
+   "meta": {
+    "comments": 54,
+    "discussion": "https://news.ycombinator.com/item?id=51076855",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "summary": "",
+   "score": 409,
+   "meta": {
+    "comments": 168,
+    "discussion": "https://news.ycombinator.com/item?id=51072336",
+    "score_label": "points"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "I spent 4 days trying to fake a human mouse",
+   "url": "https://sylvestre.dev/blog/human-mouse-movement",
+   "summary": "",
+   "score": 307,
+   "meta": {
+    "comments": 82,
+    "discussion": "https://news.ycombinator.com/item?id=51035710",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "summary": "",
+   "score": 559,
+   "meta": {
+    "comments": 45,
+    "discussion": "https://news.ycombinator.com/item?id=51065904",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "summary": "",
+   "score": 257,
+   "meta": {
+    "comments": 126,
+    "discussion": "https://news.ycombinator.com/item?id=51072509",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "summary": "",
+   "score": 246,
+   "meta": {
+    "comments": 49,
+    "discussion": "https://news.ycombinator.com/item?id=51071146",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "summary": "",
+   "score": 302,
+   "meta": {
+    "comments": 323,
+    "discussion": "https://news.ycombinator.com/item?id=51073273",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Windows 3.1 source code leaked",
+   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "summary": "",
+   "score": 101,
+   "meta": {
+    "comments": 21,
+    "discussion": "https://news.ycombinator.com/item?id=51075782",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+   "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+   "summary": "",
+   "score": 125,
+   "meta": {
+    "comments": 13,
+    "discussion": "https://news.ycombinator.com/item?id=51023882",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "さよならローカルCLI、Claude Projectsへようこそ",
+   "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+   "summary": "",
+   "score": 114,
+   "meta": {
+    "author": "karamage",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+   "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+   "summary": "",
+   "score": 148,
+   "meta": {
+    "author": "tsuemura",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "ping はもう setuid されていないし、raw socket も使ってない",
+   "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+   "summary": "",
+   "score": 48,
+   "meta": {
+    "author": "kariya_mitsuru",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "暗黙知をAIで言語化する",
+   "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+   "summary": "",
+   "score": 114,
+   "meta": {
+    "author": "ukita",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "モンスト DB の Aurora 移行奮闘記",
+   "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+   "summary": "",
+   "score": 60,
+   "meta": {
+    "author": "kashy",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+   "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+   "summary": "",
+   "score": 66,
+   "meta": {
+    "author": "ka_hirao",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "さようならRails",
+   "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+   "summary": "",
+   "score": 123,
+   "meta": {
+    "author": "iototaku",
+    "score_label": "likes"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+   "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+   "summary": "",
+   "score": 49,
+   "meta": {
+    "author": "necocoa",
+    "score_label": "likes"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+   "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+   "summary": "",
+   "score": 100,
+   "meta": {
+    "author": "mpyw",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
+   "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
+   "summary": "",
+   "score": 21,
+   "meta": {
+    "author": "takatayasushi",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "2026年末、AI コーディング環境の現在地",
+   "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+   "summary": "",
+   "score": 78,
+   "meta": {
+    "author": "sasamuku",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+   "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+   "summary": "",
+   "score": 53,
+   "meta": {
+    "author": "sunagaku",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "投資界隈の「逆神」を数理モデルで考えてみた",
+   "url": "https://zenn.dev/ageonsen/articles/d1a97a62989d29",
+   "summary": "",
+   "score": 4,
+   "meta": {
+    "author": "ageonsen",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+   "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+   "summary": "",
+   "score": 12,
+   "meta": {
+    "author": "bun913",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "パスキーだから安全だとは思うなよ",
+   "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+   "summary": "",
+   "score": 10,
+   "meta": {
+    "author": "ibaraki",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+   "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+   "summary": "",
+   "score": 4,
+   "meta": {
+    "author": "kiakiraki",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+   "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+   "summary": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T10:25:29+09:00"
+   },
+   "categories": [
+    "AI",
+    "フロントエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "「人が書きました」っていいよね",
+   "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448",
+   "summary": "はじめに 昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。 「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結局3〜4時間かけてしまいました。 まあ、...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T09:18:53+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計",
+   "url": "https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2",
+   "summary": "配送ドライバーのスマホから送られるステータス更新は、電波が悪いと再送されたり、古い更新が後から届いたりします。この記事では、event_id と発生時刻を使って、二重送信と順序逆転で現在値が壊れないAPIを PostgreSQL と Express で作ります。 背景 私...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T09:00:14+09:00"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+   "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89",
+   "summary": "デジタル庁デザインシステムβ版の代替テキストのページがアップデートされ、その内容が注目されています。 Twiter（X）では「ほとんど全ての場合に代替テキストを書くような内容になっている」という考察から、「装飾画像のaltは空（alt=\"\"）にするべきではなかったのか」とい...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T17:25:45+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装",
+   "url": "https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961",
+   "summary": "複数のExcelを集計する自動化で一番壊れやすいのは、集計ロジックではなく「取り込み」です。列名の揺れ、金額の表記、同じファイルの二重投入で数字がずれます。この記事では、pandasとSQLiteでその3点を止める最小構成を、動くコードで示します。 背景 私は過去に、小売...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T09:00:17+09:00"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Ansibleを知ってみる。",
+   "url": "https://qiita.com/r-haraguchi/items/e6dd67609e97f5aeca0b",
+   "summary": "この記事を作成したきっかけ 仕事現場で初めてansibleを触ることになったけどさっぱり分からない…！という状況から一年が経ちました。 あの頃の初心の気持ちを忘れないように覚えたことをまとめようと思い本記事を作成しました。 最低限必要になる知識を整理した備忘録ですので、同...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T07:05:08+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "RHCSAの勉強を始める前に調べたら、不安がどんどん増えた話",
+   "url": "https://qiita.com/raptony/items/cbfbfc02b933fb7fc912",
+   "summary": "はじめに Red Hatの認定資格、RHCSA（EX200）が少し前から気になっていました。 とはいえ、まだ全然勉強を始めていませんし、当然、受験もしていません。 なのでこの記事は合格体験記ではなく、「始める前にいろいろ調べて、いろいろ不安になって、それでもこう進めようと...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T14:23:40+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす）",
+   "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
+   "summary": "「うちって、ルーターの先に何台くらい繋がってるの？」 「ネットワーク構成図と機器台帳、最新版ってどこにある？」 前任者から引き継いだ構成図はなく、Excel台帳は何年も前に更新が止まったまま。 社内にどんな機器がぶら下がっているのか、実は自分でも全体像を把握できていない——...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T05:32:43+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "社内FAQの更新基盤に「microCMS × Dify」という組み合わせがハマりそう",
+   "url": "https://qiita.com/raptony/items/d93f508c1f208178ba84",
+   "summary": "外部からDifyのRAGを更新する基盤として「microCMS」を試してみた Difyなどで社内FAQや規定のチャットボットを作るとき、構築そのものよりも悩ましいのが 「公開した後の更新運用」 です。 最初はPDFやMarkdownをアップロードする形でも動きますが、ある...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T11:48:45+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
+   "url": "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7",
+   "summary": "この記事は約11分で読めます。 「ありがとう」を言えば心理的安全性が高まる、という話ではありません。感謝すべきことと指摘すべきことを切り分けること、そして「受け止める」と「受け入れる」を混同しないこと。この2点を外すと、感謝も対話も形だけのものになってしまいます。 本記...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T14:34:38+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "新卒2年目・独学のCISA合格体験記（2026年12月）",
+   "url": "https://qiita.com/Bibirina_hiyoko/items/1cd9ad6e4d0ffc6aa703",
+   "summary": "はじめに 2026年12月上旬にCISA（公認情報システム監査人）の試験を受け、551点で合格しました。 トレーニングや講習は受けず、ISACAの公式問題集とUdemyの模擬試験で勉強しました。 CISAとは CISAは、ISACAが認定する情報システム監査の国際資格で...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T13:16:45+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "私の2026年振り返りと2027年の目標 ～JAWS-UGの活動・re:Invent～",
+   "url": "https://qiita.com/amarelo_n24/items/a9b025a281c3a01fc322",
+   "summary": "はじめに Advent Calendarの期限に間に合わず恐縮ですが、「AWSのあれこれ Advent Calendar 2026」25日目の記事を書いていきます。 今年も2026年の終わりが近づいてきました。今日は、私のAWSに関する2026年の振り返りを使用と思います...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T09:43:04+09:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "AI駆動でFreeBSD用ツールを作ってみた話",
+   "url": "https://qiita.com/yshdsnd/items/2af1af6b0430dceff300",
+   "summary": "1. はじめに ― せっかく Antigravity CLI が動くならコードを書かせたい 先日、FreeBSD の Linuxulator 上で Google の Antigravity CLI（agy）を動かした話を書きました。 https://qiita.com/y...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T00:34:12+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "2026年に買ってよかった技術書4選【ネットワークエンジニア編】",
+   "url": "https://qiita.com/Kimihusa_Abe/items/aeb18bad2b0bfb7ecfb3",
+   "summary": "はじめに ネットワークエンジニア経験3年(4年目)でオンプレのエンタープライズネットワークを中心に仕事をしています。 2026年に購入・読了した技術書の中から、特に「買ってよかった」と思えた4冊を紹介します。 前提 筆者の業務領域：DCネットワークの設計・構築、仮想...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T23:12:17+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について",
+   "url": "https://qiita.com/jnchito/items/360dd0a1e5158eacbf4c",
+   "summary": "はじめに 2026年12月25日に、Rubyの新しいバージョンであるRuby 4.1がリリースされました。 一方、2021年12月2日に出版した書籍「プロを目指す人のためのRuby入門 改訂2版」（通称・チェリー本。以下、本書）は執筆当時最新だったRuby 3.0を...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T21:34:32+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Udemyを185講座買って9割以上積んでる僕が、Geminiに相談して2027年こそはと仕組みで現状を変えようとした話",
+   "url": "https://qiita.com/raptony/items/167dc2307020e2cdb1cf",
+   "summary": "185講座買って、未消化率【94.6％】のまま年末を迎えました 最初に白状します。 Udemyで185講座を買っていますが、未消化率は【94.6％（175講座 / 185講座）】でした。 「オンライン講座は半分以上が開かれない」「完走率は1割程度」みたいな話をよく見かけま...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T13:38:26+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "新卒2年目、決められない私が「判断」について考えたこと",
+   "url": "https://qiita.com/futomaru/items/0c03e518537d512d8212",
+   "summary": "はじめに こんにちは！ 新卒2年目になり、仕事にも少しずつ慣れてきました。。と言いたいところですが、正直なところ、まだまだ未熟だなと感じております。 もちろん、知識や経験が足りないのは大きいです。ただ、最近になって、原因は別のところにもあるのでは、と思っています。 それは...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T07:09:23+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "すきやねん Azure !! を宣伝し隊 -2026 年振り返り-",
+   "url": "https://qiita.com/aktsmm/items/a7bf92660a0f17bb7874",
+   "summary": "この記事は Microsoft Azure Tech Advent Calendar 2026🎄 の 25 日目の記事 です。 2026 年版「すきやねん Azure !!」活動報告 こんにちは、駆け出しアーキテクトのやまぱん！です！ 補足コメントや質問、いいね、拡散、...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T07:09:01+09:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Google Workspace と Google Cloud で、雑務を年452時間減らせた！25日間のまとめ【Google Cloud で業務効率化】",
+   "url": "https://qiita.com/harunatotsuka/items/4c0d83679de91a0114dc",
+   "summary": "はじめに この記事は、KDDIアイレット株式会社 Advent Calendar 2026 の25日目、最終日の記事です🎄 このシリーズでは、12月1日から毎日1つずつ、自分の雑務を Google Workspace と Google Cloud で減らしてきました。 毎...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T19:04:39+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Gemini Helium の「出力トークン40%以上削減」を読み解く",
+   "url": "https://qiita.com/m-ieiri/items/8052a05b1f295d99d4b9",
+   "summary": "はじめに 2026年12月18日、Google が Gemini 4 Hydrogen の後継となる Gemini Helium を発表しました。 発表ブログで特に目を引くのが、次の記述です。 デフォルトの思考設定では、Hydrogen の最高レベルのインテリジェンスス...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T23:57:43+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周",
+   "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
+   "summary": "年の瀬ですね。 あらためて今年を振り返ってみると、2026年は、本当に「AIについて何か話をして欲しい」と頼まれる機会の多い一年でした。 なぜ、AIの専門家ではない僕に、これほどまでに声が掛かるのか、よくわかりませんが、素人として発言する以上、下手に専門家の意見をなぞるよりも、直感的に思っていることを、で...",
+   "score": 390,
+   "meta": {
+    "published": "2026-12-27T05:32:27Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
+   "url": "https://togetter.com/li/2790548",
+   "summary": "ケン @LBomOmzwA7p8hba みんなMuseやってる… ジェミニとかチャッピーとなんか違うの？ と言うか自分が徐々にIT乗り遅れ中年みたいになってる 2026-12-23 11:08:21 ケン @LBomOmzwA7p8hba 21年末に株を始めるも才能が無かった為漫画を描き始める。ケアマネ兼漫画家。投稿している漫画は過去の体験を基に創作したフィクシ...",
+   "score": 264,
+   "meta": {
+    "published": "2026-12-27T08:02:05Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "DFDガイドライン",
+   "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
+   "summary": "本ガイドラインは、データフローダイアグラム（DFD）を作成する際の記法をまとめる。 位置づけ・免責事項は Introduction を参照。 DFDの目的 ​システムは、データを受け取って加工し、データを出力するプロセスの集まりに分割できる。あるプロセスの出力が別のプロセスの入力になっていれば、2つのプロセスには依存があ...",
+   "score": 164,
+   "meta": {
+    "published": "2026-12-27T05:13:26Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？",
+   "url": "https://togetter.com/li/2790734",
+   "summary": "母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？",
+   "score": 17,
+   "meta": {
+    "published": "2026-12-27T15:10:45Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+   "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+   "summary": "AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリティ対策は同じです。 「Read-Only のDBユーザーを渡しておけば安心。SELECT しかできないから本番を壊すことはない。」 確かに Read-Only 権限は必須であり、DROP TABLE、DELETE...",
+   "score": 69,
+   "meta": {
+    "published": "2026-12-27T08:58:02Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39",
+   "url": "https://note.com/howdy39/n/n993b2da71f36",
+   "summary": "Anthropic の Boris Cherny 氏が「仕事の95%を Projects でやっている」と投稿していたのを見て、私も過去のやり取りを引っ越しつつ新しい Claude Projects を数日触ってみました。 1/ I do 95% of my work in Projects, and 5% in Tag In the past, I used a bunch of terminal tabs with many checkouts of the same r...",
+   "score": 79,
+   "meta": {
+    "published": "2026-12-26T13:57:38Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "デザイナーとエンジニアは筋トレをしなさい",
+   "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+   "summary": "はじめに デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事...",
+   "score": 156,
+   "meta": {
+    "published": "2026-12-26T11:30:48Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "2026年末のマシン・開発環境まとめ | ik-fib's page",
+   "url": "https://ik-fib.com/posts/dev-env-2026/",
+   "summary": "2026年末時点のマシンと開発環境を、備忘録がてらまとめておきます。 ここ最近、古い状態のままで固定されていたターミナル周りや移行先に悩んでいたブラウザを見直し始めました。正直なところ、そのきっかけのほとんどは カワリミ人形（kawarimidoll）さん の勉強会での紹介やブログ記事です。また、AGENTS.md の継続最...",
+   "score": 19,
+   "meta": {
+    "published": "2026-12-27T10:11:55Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+   "summary": "2026年12月24日、ベネッセは一部の会員サイトで不正なアクセスを検知したとして個人向けと学校向けの全てのデジタルサービスを停止すると公表しました。ここでは関連する情報をまとめます。 個人向けと学校向けの全デジタルサービス停止 ベネッセコーポレーションは12月24日、一部会員サイトで不正なアクセスを検知し、...",
+   "score": 9,
+   "meta": {
+    "published": "2026-12-26T23:33:58Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "約8年ぶりの新作「INFOBAR ZERO」開封レポート　「使い道は後から考えればいい」と割り切って衝動買い",
+   "url": "https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html",
+   "summary": "購入を迷っていたら「発売日以降」のお届けに しかし予想外の展開に？ 11月に発表されてから、この機種を購入しようかどうか筆者は迷っていた。メモリ価格の高騰によってハイエンド機種は20万円や30万円を超えるのが当たり前の中、デザインケータイが3万円台前半で手に入るというのは安くも思える。発表会では「3台買っ...",
+   "score": 4,
+   "meta": {
+    "published": "2026-12-27T10:02:57Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+   "url": "https://gigazine.net/news/20261227-sculta/",
+   "summary": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマ...",
+   "score": 59,
+   "meta": {
+    "published": "2026-12-27T06:16:22Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う",
+   "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
+   "summary": "立憲民主党の辻元清美参院議員は27日配信の自身のユーチューブチャンネルで、今年はつらいことが多く、人工知能（AI）に悩みを相談していたと振り返った。「皆さん、『強い辻元』とか期待されちゃってね。でも、私も人間やからね。もう半分ぐらい泣いてますよ、心の中で」と明かし、年末を機に「私はAIから自立する」と...",
+   "score": 62,
+   "meta": {
+    "published": "2026-12-27T08:46:58Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
+   "summary": "はじめに この記事は、CyberAgent 26th Fresh Engineer’s Advent Calendar 2026 25日目の記事です。 こんにちは。株式会社アプリボットでバックエンドエンジニアをしている kenty です。 新卒で入社してすぐ、DB選定のための負荷試験を任されました。書き込みの多いゲームサーバーでどのDBを選ぶべきかを考えるために、...",
+   "score": 12,
+   "meta": {
+    "published": "2026-12-27T15:58:36Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "バックエンド",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "GitHub - satoru-net/kome-tts: 音響モデル15.8KBから動く、日本語専用の軽量音声合成（TTS）エンジン（試作版）",
+   "url": "https://github.com/satoru-net/kome-tts/",
+   "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert",
+   "score": 9,
+   "meta": {
+    "published": "2026-12-27T07:26:59Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
+   "url": "https://kindou.info/27814.html",
+   "summary": "こんばんは、きんどうです。きんどう kindou.info はリニューアルに向けて準備を進めています。キッカケはいくつかあるんですが ・先週話題になりましたWebメディアのPVが全体的に落ちていってる件（Xトレンド） ・作家の氷堂リョージ先生のAI活用のポスト見ましてAI利用に興味を持った（ポスト） ・あとClaude codeの新...",
+   "score": 13,
+   "meta": {
+    "published": "2026-12-27T14:24:23Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
+   "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
+   "summary": "【読売新聞】 人間に代わって自律的に作業をこなす「ＡＩ（人工知能）エージェント」が、利用者の想定していない行動に出てトラブルとなる事例が報告され始めている。利用者の指示した意図が正確に伝わっていないことなどが原因だ。日常生活での活用",
+   "score": 77,
+   "meta": {
+    "published": "2026-12-27T07:24:24Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にカーネルレベルで任意のコードが実行される可能性。",
+   "url": "https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html",
+   "summary": "AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にはカー […] The post AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを...",
+   "score": 14,
+   "meta": {
+    "published": "2026-12-27T09:24:21Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "米銀行、AIの台頭で直面する「時間との戦い」　サイバー攻撃の高速化から預金守る",
+   "url": "https://www.cnn.co.jp/tech/35257074.html",
+   "summary": "長らくサイバー攻撃の標的にされてきた銀行業界は、それに対抗するためのリソースを備えている/Kilito Chan/Moment RF/Getty Images ニューヨーク（CNN） 米国の銀行口座を守る「デジタル上の鍵」が、ここへ来て二重の脅威にさらされている。一つは人工知能（AI）を駆使したサイバー攻撃、もう一つは銀行システムを保護...",
+   "score": 50,
+   "meta": {
+    "published": "2026-12-27T08:31:59Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Auto Routing is now available on AI Gateway",
+   "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T23:44:00.000Z"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Kimi K3.2 Flash now available on AI Gateway",
+   "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T00:00:00.000Z"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "LWN.net",
+   "title": "Ruby 4.1 released",
+   "url": "https://lwn.net/Articles/1116502/",
+   "summary": "As is customary, the Ruby project has made its annual Christmas release. Version 4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum cryptography (PQC) support, better parallel execution, and performance improvements for ZJIT, the just-in-time c",
+   "score": null,
+   "meta": {
+    "published": "Fri, 25 Dec 2026 17:25:31 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "LWN.net",
+   "title": "Anacron backdoor discovered in Debian",
+   "url": "https://lwn.net/Articles/1116500/",
+   "summary": "Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix . His announcement contains details on the backdoor and a Python script to check if anacron is vulnerable. There is an updated package for Ubun",
+   "score": null,
+   "meta": {
+    "published": "Fri, 25 Dec 2026 17:18:31 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Snowflake, and Where the Money Goes: Architecture, Warehouse Costs and FinOps",
+   "url": "https://speakerdeck.com/shiviyer007/snowflake-architecture-warehouse-costs-and-finops",
+   "summary": "A 22-slide introduction to how Snowflake works and where the money goes, from MinervaDB . It is written for engineering leaders, finance partners and data teams who share one Snowflake bill and need a common way to talk about it. Download the PDF (business email required) The first half explains the",
+   "score": null,
+   "meta": {
+    "published": "2026-12-27T06:13:30-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "2026年振り返り！学び・挑戦・失敗のあれこれ",
+   "url": "https://speakerdeck.com/ysuzuki/jawsug-ibaraki-20-year-end-lt",
+   "summary": "JAWS-UG 茨城 #20 超・大年末LT大会！(2026/12/27) の登壇資料です。 https://jawsug-ibaraki.connpass.com/event/415355/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T23:14:58-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "2026年の振り返りと2027年の目標 ～JAWS-UGの活動・re:Invent～",
+   "url": "https://speakerdeck.com/amarelo_n24/2026-toshi-no-furikaeri-to-2027-toshi-no-mokuhyou-jaws-ug-no-katsudou-re-invent",
+   "summary": "2026/12/28 JAWS-UG 茨城 #20 超・大年末LT大会！ 登壇資料",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T23:15:21-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "今年のJAWS-UG活動を振り返る ～そこから得たもの～",
+   "url": "https://speakerdeck.com/nagisa53/ibaraki-2026-01",
+   "summary": "JAWS-UG 茨城 #20 超・大年末LT大会！",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T23:04:02-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "来年はやりたい！LV500 の登壇を！",
+   "url": "https://speakerdeck.com/yama3133/jawsug-ibaraki20-level500-dark-editable",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T22:33:13-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "ChatGPT製：AzureでのWeb+DBの構成（デモ）",
+   "url": "https://speakerdeck.com/tsubakimoto_s/azure-web-db-shouchikubai",
+   "summary": "テスト用です",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T19:15:46-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "AWS に助けられた QA の1年",
+   "url": "https://speakerdeck.com/bun913/qa-with-aws-jawsug-ibaraki",
+   "summary": "JAWS-UG 茨城 の以下イベントで発表させていただきました！ https://jawsug-ibaraki.connpass.com/event/415355/ QAEやSETとして働くにあたって、AWSの知見があることでSREとの協働や信頼性を上げるためにテスト基盤はどうあるべきか。といったことが話せるため、とてもありがたかったです！2027年もがんばります！",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T18:22:57-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "2026: The Year I Stopped Optimizing for Individual Output",
+   "url": "https://speakerdeck.com/faz/2026-the-year-i-stopped-optimizing-for-individual-output",
+   "summary": "How AI changed the way I manage a customer engineering team in presales. A 10-minute talk at Engineering Leaders Saudi Arabia, hosted by Tabby in Riyadh on 26 December 2026. With AI, I can write the first draft of a customer proposal in 2 hours. Getting it reviewed, agreed and sent still takes 3 day",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T15:12:35-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "AWS Ambassadorになった1年、JAWS-UGで話して、聞いて、会いに行った2026年",
+   "url": "https://speakerdeck.com/yoshiki0705/20261226-jaws-ug-toyama-8-bounen-lt-taikai",
+   "summary": "JAWS-UG 富山#8 忘年LT大会（2026年12月26日）の登壇資料です。 https://jawsug-toyama.connpass.com/event/414051/ AWS Ambassadorに初めて選ばれた2026年を、「試す」「話す」「会いに行く」の3つでふり返ります。 ■ 主な内容 ・2026年のAWSコミュニティ活動と、海外のAWS Community Day ・Amazon FSx for NetApp ONTAPを中心としたファイルデータの保護と活用の検証 ・AWS BackupやFSx for ONTAPの新しいアップデート ・S3 Access Points、L",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T09:06:16-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "DynamoDBのキャッシュ　DAXの次はこれ？",
+   "url": "https://speakerdeck.com/yama3133/jawsug-yokohama109-dynamodb-cache-editable",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T06:19:14-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "自分の行動もフールプルーフが大事  / mild-web-sap#32",
+   "url": "https://speakerdeck.com/gishi_yama/20261224-yuru-web-kao-nashi",
+   "summary": "[年忘れLT会] ゆるWeb勉強会@札幌 #32 https://mild-web-sap.connpass.com/event/413787/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T04:56:36-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "好奇心旺盛な私の活動の続け方",
+   "url": "https://speakerdeck.com/yuuka51/bounen-lt-kai-2026-suraido-2",
+   "summary": "フタコ.devの忘年LT会2026のLT資料です https://futako-dev.connpass.com/event/405398/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T03:05:21-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "で、結局AIとうまく付き合えているのか",
+   "url": "https://speakerdeck.com/namiki64/20261226-nishinomiyadev",
+   "summary": "2026年12月26日にnishinomiya.dev「 年忘れ勉強会 〜2026年のLLMとウェブ技術を肴に 」で発表した資料です。 ストレスなくAIと付き合いたい！こんなときどうしてる？ のアンサーLTです。",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T02:35:58-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "アマコネはこの1年でどう変わった？ 〜Amazon Connect Customer 2026年ふりかえり〜",
+   "url": "https://speakerdeck.com/ysuzuki/amazon-connect-2026-recap",
+   "summary": "JAWS-UG 新潟 #36 re:Invent 2026 re:Cap & 2026年ふりかえり (2026/12/26) の登壇資料です。 https://jawsug-niigata.connpass.com/event/413208/ pre:Invent 2026 で発表された Amazon Connect Customer のアップデート9件と、この1年でできるようになったことを、実際の画面を中心にまとめました。アップデートの紹介ページには、左下に AWS What's New へのリンクがあります。",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T02:14:40-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Hermes Agent × Obsidian でつくる 「第2の脳」",
+   "url": "https://speakerdeck.com/makies/slides",
+   "summary": "#ゆるWeb札幌 #23 で発表しました",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T01:35:47-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "AWS re:Invent 2026 で推しが熱かった話",
+   "url": "https://speakerdeck.com/ryuki0947/my-favorite-tech-at-aws-reinvent-2026",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T01:20:01-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "re:Invent 2026 re:Cap  現地参加レポートと 2026 年の振り返り",
+   "url": "https://speakerdeck.com/yakumo/20261226-niigata",
+   "summary": "JAWS-UG 新潟 #36 re:Invent 2026 re:Cap & 2026年ふりかえり Event URL：https://jawsug-niigata.connpass.com/event/413208/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-26T00:32:31-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Claude・ChatGPTの毎月失効するAPIクレジットを自動処理で使い切る",
+   "url": "https://speakerdeck.com/knishioka/20261226-claude-chatgpt-no-maitsuki-shikkou-suru-api-kurejitto-o-jidou-shori-de-tsukaikiru-kyouyuuyou",
+   "summary": "2026/12/26開催のAI社会実装勉強会第66回 (https://machine-learning-workshop.connpass.com/event/417068/) の発表資料です。",
+   "score": null,
+   "meta": {
+    "published": "2026-12-25T21:02:57-05:00"
+   },
+   "categories": [
+    "AI",
+    "バックエンド"
+   ],
+   "seen_before": true
+  }
+ ],
+ "oss": [
+  {
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "stars": 8547,
+   "topics": [],
+   "created_at": "2026-12-24",
+   "pushed_at": "2026-12-26",
+   "found_in": "新着人気",
+   "stars_per_day": 2526,
+   "readme": "\nSmooth\nA shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.\nDownload · Discord · What is new\n\n![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)\n\nSmooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program\nwritten in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.\n\n> **State: 0.6, early.** It runs, and it is careful with your taskbar, but it is young, so expect\n> rough edges. `smooth --try` starts it next to the normal taskbar and changes nothing.\n\n## What it does\n\n**The bar** has one island per thing: apps, date and weather, memory, processor, disks, network, AI plan limits, GitHub\nactivity, screen time, wallpaper. Drag islands and apps to reorder them. Icons grow under the pointer, windows show live\npreviews that can be dragged to where the window should go, a program that wants you turns amber. It appears on every\nscreen, at the bottom or at the top, and always in the middle, whatever is on it. It can hide by itself, always or only\nwhile a window reaches it: touch the edge of the screen and it comes out from under the pointer, spreading to both\nsides.\n\nHover over a player on the bar to play, pause or skip tracks from its window preview. Smooth shows the controls the\nplayer offers to Windows when it can match the app to a single media session. Turn off *Settings → Home panel → Music*\nto hide these controls.\n\n**It answers to the touch.** Icons give way when pressed and hop when they open something, until its window is there. Buttons\nlight up from the point of the click, islands rise to meet the pointer. There is a calm style without the bounces, and\nthree speeds.\n\n**The pill** in the middle shows what matters now: the music with a live sound wave, a running timer, the next event, a\nnotification, a volume change, a microphone or camera in use, a login code to copy. Click it and it becomes the home panel:\n\n- player with seeking, timer and focus mode;\n- stash: the last things you copied, and files you dropped on the pill, ready to be dragged out again into any program;\n- to-do list, notifications, calendar. “Dentist at 3 pm tomorrow” is enough to add an event.\n\n**What you copied** opens with Win+V: texts, links, colours, files, and pictures you can actually see.\nType to search, arrows to choose, and Enter puts it right where you were typing. What you use often can be kept for good.\n\n**A screenshot** flies into the pill and waits there for a few seconds. Drag it straight into a chat or a folder, or point at it for a\ncloser look and draw on it. If you do nothing, it goes away by itself, and is in the list if you need it later.\n\n![The clipboard list and a screenshot in the pill](docs/images/clipboard.jpg)\n\n**Start and search** open with the Windows key: apps, Steam games, settings, files, sums, a few words with a meaning\nof their own (`timer 10`, `yt lo-fi`, `gh rust`), and the web. A right click on an app pins it, runs it as administrator, shows where\nits file is, or uninstalls it.\n\n**Alt+Tab** shows live windows. Type to filter, press a number to jump, Delete to close.\n\n**AI plan limits** of all your accounts are one small mark on the bar, a ring for each that empties as the plan is used,\nquiet until little is left. A click shows how much of every limit is left, when it starts over, and whether it will last at\nthis pace. The numbers come from what other programs keep on your computer: [T3 Code](https://github.com/pingdotgg/t3code)\n(every account you use in it), the Claude app, Claude Code, Codex, or [any file or address of your own](#limits-from-anywhere).\n\n**Agents.** If you let several of them work in T3 Code, the pill can tell you when one is done, has a question or needs your\npermission, and a click opens that thread. Off until you switch it on under *Notifications*.\n\n**Quick settings** hold Wi-Fi, Bluetooth, sound output, a volume for every app, brightness (external monitors too), power\nmode, colour picker, night light, and the icons other programs keep in the notification area.\n\n![Light theme: weather, home panel and Start](docs/images/light.jpg)\n\nColours follow the wallpaper. There is a dark and a light theme, keyboard control everywhere, names and values for screen readers,\nand no movement when Windows is told to show no animations.\n\n**Languages:** English, Čeština, Deutsch, Español, Français, Italiano, Magyar, Polski, Português, Tiếng Việt, Türkçe, Русский, 日本語,\n简体中文, 繁體中文 and 한국어. Smooth follows the display language of Windows, or the one you choose under *Settings → General*. A better word\nor another language is [a small change](CONTRIBUTING.md#languages).\n\n| Keys | |\n|---|---|\n| Win or Ctrl+Esc | Start and search |\n| Win+1…9 | that app on the bar; with Shift a new window |\n| Win+A | quick settings |\n| Win+N | notifications in the home panel |\n| Win+Ctrl+V | volume of each app, and where the sound goes |\n| Win+B | focus the first notification-area icon in quick settings. Use the arrows to choose one and Shift+F10 or the Menu key to open its menu |\n| Win+V | what you copied; Ctrl+Enter copies it without pasting, Ctrl+P keeps it, Ctrl+Tab shows only pictures, texts or files |\n| Alt+Tab | windows |\n| middle click on an app | new window by default. Turn on *Settings → Bar → Apps → Middle-click to close an app* to close all its windows instead |\n| drag a window's preview | move the window there, also to another screen; Esc puts it back |\n| right click | menu; Shift+right click on a notification-area icon to pin it, unpin it or end its program |\n\nEach of these can be handed back to Windows in the settings.\n\nTurn on *Settings → Bar → Floating panels* to open Start, search, quick settings and other panels above the bar without moving its icons.\nIf the bar is at the top, panels open below it. Turn the switch off to let the islands expand again.\n\nTo show the bar on the main monitor alone, ",
+   "featured_before": false
+  },
+  {
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "description": "A stupidly fast language for building anything.",
+   "language": "C",
+   "stars": 16048,
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "created_at": "2026-12-12",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 2511,
+   "readme": "\n\n**A stupidly fast language for building anything.**\n\n[Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md)\n\n  English |\n  简体中文 |\n  繁體中文\n\nhttps://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681\n\n> [!WARNING]\n> **Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0.**\n> The ownership checker has [known gaps](.github/SECURITY.md#what-blood-does-and-doesnt-protect). The cryptography and TLS are unaudited. **Do not use them in production.**\n\nBlood is a general-purpose programming language. It compiles to native code and WebAssembly.\n\n- **Incremental checks.** `blood check` reuses earlier results, and `blood test` skips tests whose results can't have changed. In Blood's own 3.6 million lines, checking a one-line change to a compiler function took about 0.2 seconds.\n- **Easy to test.** Functions list the services they use, such as the file system or the clock, so tests can replace them. The compiler resolves service calls at compile time.\n  - **Property-based testing** runs a test with generated input and shrinks failures to small examples.\n  - **Model checking** tests a condition in every reachable state of a finite model, using the [`verify`](pkg/verify/) library.\n- **Memory safety.** Blood checks ownership at compile time, with no garbage collector and no lifetime parameters.\n- **Structured concurrency.** Tasks can race, run in parallel or have a time limit. A scope waits for all of its tasks before it returns.\n- **Compile-time code generation.** `@derive` generates JSON, command-line and HTTP code.\n- **Batteries included.** The repository includes libraries for [native UI, SQL, HTTP and more](#batteries-included).\n- **Small WebAssembly.** Our benchmark module is [25% to 27% smaller than the Rust version](bench/wasm/README.md#size) after gzip compression.\n\n## Get started\n\nRun these commands in a terminal:\n\n```sh\ncurl -fsSL https://blood-lang.org/install.sh | sh\nexport PATH=\"$HOME/.blood/bin:$PATH\"\n\nblood new hello && cd hello\nblood test\nblood run\n```\n\nOr paste this prompt into your coding agent:\n\n```text\nSet up Blood from https://github.com/anomalyco/blood and read its skill.\n```\n\n| Platform | Needs |\n|---|---|\n| macOS 15+ on Apple Silicon | Xcode Command Line Tools |\n| Linux x86-64 | glibc 2.27+, Clang 16+, an Intel Haswell or AMD Zen CPU or newer |\n| Linux arm64 | glibc 2.27+, Clang 16+, an AWS Graviton2 or Raspberry Pi 5 CPU or newer |\n| Windows 10/11 x86-64 | Experimental, see the [Windows guide](docs/windows-bootstrap.md) |\n\nTo build for older CPUs, set `BLOOD_CPU=generic`. WebAssembly builds need `wasm-ld`. See [`docs/targets.md`](docs/targets.md) for all `--target` values.\n\nOn macOS and Linux, `blood update` installs the latest release, and Blood downloads the compiler version a project pins if you don't have it. On Windows, run the installer again. Blood sends no usage data and never checks for updates by itself.\n\nStarting in v0.0.23, Blood keeps its cache outside your projects, in `~/.cache/blood` (`%LOCALAPPDATA%\\blood\\cache` on Windows). See [how to move, limit or clear it](docs/compiler-workflow.md#the-cache).\n\n## Examples\n\nPaste an example at the end of `main.blood` in the `hello` project and run `blood test`.\n\n### Replace a service in a test\n\n`provide` gives `page_size` an in-memory file system for this test.\n\n```rust\nfn page_size() -> u64 needs { std.sys.Fs } {\n    let text = std.sys.Fs.read_text(\"page_size.txt\") ?? \"\"\n    std.num.parse_u64(text.trim()) ?? 25\n}\n\ntest \"read the page size from a file\" {\n    provide { std.sys.MemFs } {\n        std.sys.write_text(\"page_size.txt\", \"50\\n\")?\n        assert page_size() == 50\n    }\n}\n```\n\n### Find a pagination error\n\nThis property test fails because `page_count` rounds down when the last page is partly full.\n\n```rust\nfn page_count(rows: u64) -> u64 { rows / 25 }\n\ntest \"all rows fit on the pages\" (seed: u64, mut random: std.Tape) {\n    let rows = random.pick(1000)\n    assert page_count(rows) * 25 >= rows\n}\n```\n\nWith seed 0, `blood test` shrinks the input from 535 rows to 1 row. Running the printed `--replay` command shows `assertion_failed: 0 \n\nThis code draws the switches and the button, and handles their clicks. The [whole app](pkg/ui/examples/checklist.blood) is 59 lines.\n\n```rust\nv.col(\"card\", ui.Box { style: card }) { mut v =>\n    for i in 0..4u64 {\n        if i > 0 { ui.kit.divider_h(mut v, \"d${i}\", .Dark) }\n        ui.kit.switch(mut v, ITEMS[i], ITEMS[i], s.done[i], .Toggle(i), .Dark)\n    }\n}\nui.kit.button(mut v, \"publish\", label, btn, .Dark, .Publish)\n```\n\n```rust\nfn on(mut s: State, move msg: Msg, move cmds: ui.Cmds) -> ui.Cmds {\n    match msg {\n        .Toggle(i) => { s.done[i] = !s.done[i]; s.published = false }\n        .Publish => s.published = true\n    }\n    move cmds\n}\n```\n\nTo run the app:\n\n```sh\ngit clone https://github.com/anomalyco/blood && cd blood\nblood run ui.checklist.main\n```\n\nOn macOS, `ui` needs Xcode Command Line Tools 16.3 or newer. On Linux, it needs Clang 19 or newer, a Vulkan driver, `wgpu-native` v29 in `/usr/local`, and the development packages for Wayland, XCB, xkbcommon, FreeType, HarfBuzz and Fontconfig. Browser apps use the separate [`ui.web`](pkg/ui/web/) package.\n\n### SQL\n\n`sql` maps query results to structs. This example uses `bsqlite`, a SQLite implementation written in Blood. There is also a PostgreSQL client. To use it in a project, [add the packages](docs/guide/packages.md) `sql` and `sql.sqlite`.\n\n```rust\n@derive(sql.Row)\nstruct Order { customer: str, total: i64 }\n\ntest \"find orders over 100\" {\n    provide { std.sys.Clock.Live, sql.sqlite.Memory } {\n        sql.exec_script(\"CREATE TABLE orders(customer TEXT, total INTEGER)\")?\n        let _ = sql.exec(\n            \"INSERT INTO orders(customer, total) VALUES(?, ?), (?, ?)\",\n            [sql.text(\"Acme\"), sql.int(45), sql.text(\"Beacon\"), sql.int(180)],\n        )?\n        let query = \"SELECT customer, total FROM ",
+   "featured_before": true
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "language": "C",
+   "stars": 4436,
+   "topics": [],
+   "created_at": "2026-12-25",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 1700,
+   "readme": "\n  \n    \n    \n  \n\n**A code-first film studio written in [Blood](https://github.com/anomalyco/blood).**\n\n[Install](#install) · [Example films](docs/films.md) · [Make a film](skills/bloodshot/references/first-film.md) · [Docs](docs/)\n\n> [!WARNING]\n> **Bloodshot is early (`0.1.0`) and will change a lot, with no backward compatibility before `1.0`.**\n> It targets Blood `0.0.23`.\n\nWrite a film in code instead of clicking through five different apps. Bloodshot\ncombines 3D modeling, path tracing, simulation, 2D motion graphics, compositing,\nediting, and sound mixing in one codebase. Each film compiles to a single ~5 MB\nnative binary (system frameworks only on macOS, with optional OIDN; `wgpu-native`,\nFFmpeg, and system media/font libraries on Linux and Windows), and every frame renders\nindependently with deterministic output — so you can preview, verify, or split\nany frame across machines in any order and get the same pixels and audio.\n\n- **3D modeling & textures.** Build meshes in code with lathes, sweeps, lofts, splines,\n  subdivision, and parallel sparse SDF sculpting and booleans (up to `1024³`). Bake 16-bit\n  procedural PBR textures and HDR environments directly in Blood, or import and export glTF/GLB.\n- **Path tracing & shading.** Hardware-accelerated MetalRT on Apple Silicon (plus headless\n  Linux CPU/WGSL) with OpenPBR materials, dispersion, subsurface scattering, wetness, hair\n  fibers, physical cameras (depth of field and shutter motion blur), AgX/OCIO film-stock\n  grading, and optional Open Image Denoise.\n- **Simulation & FX.** Fluids, splashes, shallow water and wet films, fire and smoke plumes,\n  fracture, hair grooming, procedural trees and foliage, particles, electrical arcs, and\n  character rigging with lip-sync visemes.\n- **2D motion & compositing.** Kinetic typography, isolated layers, masks, mattes,\n  planar and point tracking, custom GPU shaders, and linear EXR plates.\n- **Editing & delivery.** Multi-track timeline and `project` CLI with cuts, speed ramps,\n  LUTs, and H.264, HEVC, ProRes, and EXR export.\n- **Sound & mastering.** Keep picture and sound on one beat grid. Synthesize foley and music,\n  trigger sample kits, duck music under dialogue, and master to a BS.1770-4 loudness target.\n- **Built for fast iteration and agents.** Check every frame on the CPU in milliseconds for\n  clipping, overlaps, and pops before rendering. Inspect any pixel with `--pick`, search the\n  API with `catalog`, measure renders with `measure` and `qa`, and adjust typed parameters\n  with `--set` without recompiling.\n\n## Install\n\nBloodshot ships standalone CLI builds for **macOS arm64** and **Linux x86_64** from\n[Anomaly Releases](https://anoma.ly/release/bloodshot/cli/stable.json). Pick whichever\ninstall method fits your machine.\n\n### Install script\n\nWorks on macOS arm64 and Linux x86_64:\n\n```sh\ncurl -fsSL https://anoma.ly/release/bloodshot/cli/stable/install | sh\n```\n\nThe installer verifies the macOS code signature or the Linux ed25519 signature, installs\n`bloodshot` to `~/.local/bin`, and writes an `install.json` receipt. Use\n`BLOODSHOT_INSTALL_CHANNEL=dev` for the dev channel or `BLOODSHOT_INSTALL_DIR` to change\nthe install directory. `bloodshot update` updates direct installs from the channel they\nwere installed from.\n\n### Homebrew\n\nmacOS (Apple Silicon) and Linux x86_64:\n\n```sh\nbrew install anomalyco/tap/bloodshot\n```\n\nUpgrade with `brew upgrade anomalyco/tap/bloodshot`.\n\n### Arch Linux (AUR)\n\n```sh\nyay -S bloodshot-bin\n```\n\nOr use any other AUR helper; the package is `bloodshot-bin`.\n\n### Build from source\n\nFor development, custom builds, or Windows x64 (experimental):\n\n- **macOS 15+ with Apple Silicon:** install the latest Xcode Command Line Tools.\n- **Linux x86_64:** install the packages listed in [Setup](docs/setup.md#linux-headless).\n- **Windows x64:** see the experimental [Windows setup](docs/setup.md#windows-x64-headless).\n\nThen run:\n\n```sh\n./scripts/bloodshot setup\n./scripts/bloodshot build celadon\n./target/celadon --still target/cup.png --at f57\n```\n\nThis builds [Celadon](src/examples/flagship/celadon.blood) — a 160-line 3D path-traced\nstudy of a turned ceramic cup with depth of field, live `--set` parameters, and GLB\nexport — and renders a single 1080p frame to `target/cup.png`. Run\n`./scripts/bloodshot render celadon` for the full 2-second 1080p60 film, or\n`./scripts/bloodshot render copper_relay` for a minimal 2.5-second 2D-and-audio starter\n([Copper Relay](src/examples/flagship/copper_relay.blood)). See the\n[first-film guide](skills/bloodshot/references/first-film.md) to write your own.\n\n[Setup](docs/setup.md) installs the pinned Blood toolchain ([scripts/BLOOD_SHA](scripts/BLOOD_SHA))\nlocally via [install-toolchain.sh](scripts/install-toolchain.sh) for `macos-arm64`,\n`linux-x86_64`, and `linux-arm64`. To build the standalone CLI locally, see the\n[standalone CLI section](docs/setup.md#standalone-cli-macos-arm64-and-linux-x86_64).\n\n## Model and light in 3D\n\nFrom [Celadon](src/examples/flagship/celadon.blood), assign an OpenPBR ceramic glaze\nto a revolved cup mesh and place it in the scene:\n\n```blood\nlet clay = bloodshot.Material3D {\n    albedo: v(0.219, 0.415, 0.36), roughness: 0.4, base_ior: 1.46\n    clearcoat: 0.36, coat_roughness: table.settings.glaze, coat_ior: 1.49\n}\ns.instance(table.bowl, bloodshot.Transform3D {}, clay)\n```\n\nChange a parameter and re-render a still without recompiling:\n\n```sh\n./target/celadon --still target/cup.png --at f57 --set glaze=0.4 --set key_width=4.8\n```\n\n## Picture and sound on one clock\n\nIn [Copper Relay](skills/bloodshot/examples/copper_relay.blood), the same beat triggers\na sound and fades the lamp on over 64 ms:\n\n```blood\nfn brightness(t_ns: u64) -> f32 {\n    let grid = bloodshot.BeatGrid.new(120.0)\n    let contact = grid.beat_ns(3)\n    bloodshot.ramp(t_ns, contact, bloodshot.ms(64))\n}\n```\n\n[Filmmaking guide](skills/bloodshot/SKILL.md) · [Architecture](ARCHITECTURE.md) · [Glossary](docs/GLOSSARY.md) · [Style](docs/style.md) · [Contributing](AGE",
+   "featured_before": false
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "language": "JavaScript",
+   "stars": 3204,
+   "topics": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp"
+   ],
+   "created_at": "2026-12-25",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 1068,
+   "estimated": true,
+   "readme": "# [![Blood Browser by Context.dev](docs/assets/banner.png)](https://link.context.dev/blood)\n\n  A whole browser in one 26 MB file.\n  Built for scraping and automation. Written from scratch in Blood. No Chromium inside.\n\n  \n  \n  \n\n  \n  \n  \n\n  Quickstart ·\n  What it's for ·\n  Benchmarks ·\n  Commands ·\n  Playwright &amp; friends ·\n  Docs\n\n## Quickstart\n\n**Windows x64** — Download and review [install.ps1](https://github.com/context-dot-dev/blood-browser/releases/latest/download/install.ps1) from the latest release, then run it from the download directory in x64 PowerShell.\n\n```powershell\n.\\install.ps1 -AddToPath\nblood-browser html example.com\n```\n\nThe [Windows CLI](docs/WINDOWS.md) requires AVX2. To update, run the installer again.\n\n**Linux and macOS**\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh\n```\n\nOpen a new terminal. Grab a page's HTML, after its JavaScript has run:\n\n```sh\nblood-browser html example.com\n```\n\nTake a screenshot:\n\n```sh\nblood-browser screenshot example.com -o page.png\n```\n\nThat's it. No Chrome to download, no drivers, nothing else to install. The shell installer works on Linux (x64 with AVX2, or Arm64 with Armv8.2 dot-product instructions; glibc 2.28 or newer: Ubuntu 20.04, Debian 10, RHEL 8, Amazon Linux 2023) and on Macs with Apple silicon. Armv8.0 and Armv8.1 Arm64 machines, including Raspberry Pi 4, are not supported by the released binary; source builds for those CPUs have not been verified.\n\nWith Node, there's nothing to install at all:\n\n```sh\nnpx -y @context-dot-dev/blood-browser html example.com\n```\n\nBtw, since you're here already, mind dropping a star? [![Star on GitHub](https://img.shields.io/github/stars/context-dot-dev/blood-browser?style=social)](https://github.com/context-dot-dev/blood-browser)\n\n## What it's for\n\n- **Scraping.** Runs the page's JavaScript and hands you the finished HTML, text, links or JSON.\n- **Browser automation.** Click, type, log in, check out. Keep your Playwright, Puppeteer or Selenium scripts.\n- **Crawling at scale.** A 933-page crawl in 29 MB of memory. Headless Chromium took a whole gigabyte.\n- **Screenshots and PDFs.** From launch to picture in 20 milliseconds on a small page.\n- **AI agents.** An MCP server is built in, so Claude Code, Codex and Cursor can browse with it.\n\n## Benchmarks\n\n| | Blood Browser | Headless Chromium | |\n| --- | ---: | ---: | --- |\n| Memory to crawl 933 pages | 29 MB | 1,011 MB | **34x less** |\n| Time to crawl 933 pages | 3.8 s | 14.5 s | **3.8x faster** |\n| CPU time for that crawl | 1.3 s | 21.2 s | **16x less** |\n| 100 runs of a Puppeteer script | 0.58 s | 4.4 s | **7.6x faster** |\n| Launch to picture, small page | 20 ms | 144 ms | **7x faster** |\n| HTML from 240 real pages | 8.6 pages/s | 4.7 pages/s | **1.8x faster** |\n| Size on disk | 26 MB | 273 MB | **10x less** |\n\nHeadless Chromium is `chrome-headless-shell` 151. The crawl and the Puppeteer script are public scripts, used unchanged. The gap is biggest on light pages. On heavy sites it shrinks, and Chrome wins some. Every number, and how to run them yourself.\n\n## Commands\n\n| Goal | Example |\n| --- | --- |\n| Get the HTML | `blood-browser html example.com` |\n| Get clean Markdown | `blood-browser markdown example.com` |\n| List the links | `blood-browser links example.com` |\n| Pull out just the data you want | `blood-browser extract example.com --spec '{\"about\":\"p\"}'` |\n| Run JavaScript on the page | `blood-browser eval example.com --script 'document.title'` |\n| Take a full-page screenshot | `blood-browser screenshot example.com --full-page -o page.png` |\n| Save a PDF | `blood-browser pdf example.com -o page.pdf` |\n| Start a server for your scripts | `blood-browser serve` |\n\n`blood-browser --help` lists everything.\n\n## Use it with your tools\n\n| Works with | Run |\n| --- | --- |\n| **Playwright** | `blood-browser serve --cdp` |\n| **Puppeteer** | `blood-browser serve --cdp` |\n| **Selenium** | `blood-browser serve --webdriver` |\n| **MCP** (Claude Code, Codex, Cursor) | `blood-browser mcp` |\n| **Command line** | `blood-browser html example.com` |\n| **HTTP**, from any language | `blood-browser serve` |\n\nStart it, then change one line in the script you already have.\n\n**Playwright**\n\n```js\nconst browser = await chromium.connectOverCDP('http://127.0.0.1:9222');\n```\n\n**Puppeteer**\n\n```js\nconst browser = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9222' });\n```\n\n**Selenium**\n\n```python\nbrowser = webdriver.Remote('http://127.0.0.1:9222', options=webdriver.ChromeOptions())\n```\n\n**MCP**, for Claude Code and Codex (they start it themselves)\n\n```sh\nclaude mcp add blood-browser -- \"$(command -v blood-browser)\" mcp\ncodex mcp add blood-browser -- \"$(command -v blood-browser)\" mcp\n```\n\nIn one click: [Cursor](https://cursor.com/en/install-mcp?name=blood-browser&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBjb250ZXh0LWRvdC1kZXYvYmxvb2QtYnJvd3NlciIsIm1jcCJdfQ%3D%3D) or [VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=blood-browser&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40context-dot-dev/blood-browser%22%2C%22mcp%22%5D%7D). In Claude Code: `/plugin install blood-browser --marketplace context-dot-dev/blood-browser`. These run it through npx, so there's nothing to install first.\n\n**HTTP**\n\n```sh\ncurl http://127.0.0.1:9222/v1/html -H 'Content-Type: application/json' -d '{\"url\":\"https://example.com\"}'\n```\n\nFull example scripts\n\n### Playwright\n\nSave it as `playwright.mjs`, then run `npm install playwright-core` and `node playwright.mjs`.\n\n```js\nimport { chromium } from 'playwright-core';\n\nconst browser = await chromium.connectOverCDP('http://127.0.0.1:9222');\nconst page = await browser.newPage();\nawait page.goto('https://example.com');\nconsole.log(await page.title());\nawait page.screenshot({ path: 'page.png' });\nawait browser.close();\n```\n\n### Puppeteer\n\nSave it as `puppeteer.mjs`, then run `npm install puppeteer-core` and `node puppeteer.mjs",
+   "featured_before": false
+  },
+  {
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "language": "Python",
+   "stars": 45345,
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "created_at": "2026-12-15",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 914,
+   "readme": "\n  \n    \n    \n    \n  \n\n  \n  \n  \n  \n  \n  \n  \n\nThe #1 open-source alternative to OpenAI Skydive. Talk, it clicks.\n\n  \n\nFreefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.\n\n> **Official links**\n> - Website: [freefall.run](https://freefall.run), the only Freefall website we own.\n> - Code: [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). Downloads: only from its [Releases page](https://github.com/walidboulanouar/freefall/releases).\n> - Not ours: freefall.site, freefall.sh, freefallcheck.com and look-alike repos such as github.com/hawerjamon/freefall. Do not download from them or trust them.\n\n## Quickstart (Mac)\n\n1. **Install.** In Terminal, run `curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh`. It checks the download, installs Freefall.app and opens it. Or use the DMG ([below](#install)).\n2. **Set it up.** The Freefall window walks you through it: pick a model and paste its key (or pick **Demo**, no key), agree to what is sent and to whom, then turn on the permissions it asks for.\n3. **Use it.** Freefall lives in the menu bar, at the top right of your screen. Click its icon and type a request, or hold the talk shortcut (Control+Space by default) in any app and say it. Try \"open Calculator\". Press Esc twice to stop it at any time. No icon in sight (a full menu bar or the camera notch can hide it)? Open Freefall again from Applications or Spotlight and the same box opens.\n\n## Install\n\n> **Security, official downloads:** the only official downloads are the release assets at [https://github.com/walidboulanouar/freefall/releases](https://github.com/walidboulanouar/freefall/releases), the one-line installer from [https://walidboulanouar.github.io/freefall](https://walidboulanouar.github.io/freefall/) (the `install.sh` command below) or [freefall.run](https://freefall.run), and the other install commands in this README. Other repos or sites that use the Freefall name are not maintained by us. Every release file is built in CI and comes with `SHA256SUMS` and an SBOM: check each download against the release's `SHA256SUMS` before you install it ([how](#check-a-download)). Copies of this README elsewhere may point to other files: report a look-alike repo or site in [an issue](https://github.com/walidboulanouar/freefall/issues).\n\nVersion 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported ([see below](#intel-mac)). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest).\n\n  \n\n  Special thanks to\n  \n    \n      \n      \n      \n    \n  \n  Star looot on GitHub\n\nOne line in Terminal (checks the SHA-256 before it installs anything, no sudo):\n\n```bash\ncurl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh\n```\n\nHomebrew is not published yet. Use the one-line installer or the DMG above.\n\nFrom source (needs the Command Line Tools, `xcode-select --install`, no Xcode, and Python 3.11+ or [uv](https://docs.astral.sh/uv/)):\n\n```bash\ngit clone https://github.com/walidboulanouar/freefall && cd freefall\nmake app                      # Python brain in .venv + Freefall.app, one command\nopen app/build/Freefall.app\n```\n\n**First open of the DMG.** Freefall is not signed with an Apple Developer ID yet, so macOS blocks the first open:\n\n1. Drag Freefall to Applications and open it once. macOS says it cannot check it.\n2. Open System Settings > Privacy & Security and click **Open Anyway** (on macOS 14 you can instead right-click the app and choose **Open**).\n\nOnce is enough. The one-line installer skips this step: it checks the download against the release's `SHA256SUMS` first and only then clears the quarantine flag on Freefall.app.\n\n### Check a download\n\nEvery file on the [releases page](https://github.com/walidboulanouar/freefall/releases) is built from the tagged source by the release workflow (`.github/workflows/release.yml`) on GitHub Actions. Each release also has `SHA256SUMS` (the SHA-256 of every file), `freefall-sbom.spdx.json` (an SPDX list of the dependencies) and a signed build provenance attestation for each file. The installers themselves are not code signed yet: the Mac app is ad-hoc signed (no Apple Developer ID, not notarized), and the Windows MSI and the Linux AppImage are unsigned.\n\nThe one-line installer checks `SHA256SUMS` for you. For a file you downloaded yourself, download `SHA256SUMS` from the same release on the releases page into the same folder, then run:\n\n```bash\nshasum -a 256 -c --ignore-missing SHA256SUMS     # macOS: prints \"Freefall-macOS.dmg: OK\"\nsha256sum -c --ignore-missing SHA256SUMS         # Linux: prints \"Freefall-linux-x86_64.AppImage: OK\"\n```\n\nOn Windows, in PowerShell, the hash from the first command must be the one on the line the second prints (upper or lower case does not matter):\n\n```powershell\n(Get-FileHash Freefall-windows-x64.msi -Algorithm SHA256).Hash\nSelect-String -Path SHA256SUMS -Pattern Freefall-windows-x64.msi -SimpleMatch\n```\n\n`FAILED`, a different hash or no line for the file means it is not the file we released: delete it. With the [GitHub CLI](https://cli.github.com/) you can also check where a file was built: `gh attestation verify Freefall-macOS.dmg --repo walidboulanouar/freefall` passes only for a file built by this repository's workflows.\n\nThe app starts its own brain. Before you pick anything, **See it work first** on the first page runs \"scroll down\" as a dry run: no model, no key, no permission; nothing is captured and nothing leaves your Mac. Onboarding then asks for three permissions, l",
+   "featured_before": true
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "language": "Rust",
+   "stars": 40313,
+   "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp"
+   ],
+   "created_at": "2026-12-02",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 839,
+   "readme": "# Sculta\n\n**A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server.**\n\n  \n\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n| Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement |\n|---|---:|---:|---:|\n| **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |\n| **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) |\n| **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** |\n| **Binary / Install Footprint** | 953 MB | **~5.7–7.2 MB** native (**2.96 MB** `wasm-opt -Oz` WASM) | **~130×–320× smaller** |\n| **Peak Memory RSS** | 223 MB | **~6–14 MB** (`6.1 MB` macOS / `13.5 MB` Linux) | **~16×–36× less RAM** |\n| **MCP Tool Schema Budget** | — | **4 tools / 3,842 B** (~1,265 `o200k` tokens, Native = WASM) | Fused 1-turn `eval+out[]` |\n\n---\n\n## Features\n\n- **Declarative `Sculta-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`), comparisons, conditionals, comprehension filters, `deform` shear, transform hints, and compiled macro/expression fast paths—zero fragile integer vertex indices.\n- **Fast, Watertight Pure-Rust Kernel:** Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH4-accelerated localized booleans with reusable split buffers, compact triangle welding, certified operand invariants, and automatic batch chunking & fallback for multi-hole patterns, **2D parametric sketch primitives & planar-arrangement 2D booleans** (`rect2d`, `circle2d`, `ellipse2d`, `slot2d`, `regpoly2d`, `fillet2d`, `chamfer2d`, `offset2d`, `union2d`, `cut2d`, `intersect2d` → `extrude2d`), **C¹ smooth SDF boolean blending** (`smooth_add`, `smooth_cut`, `smooth_intersect` — \"fillet any boolean\" with guaranteed `WT=ok NM=0 B=0` and material preservation), **topology-preserving mesh healing** (`| repair()` & `sculta convert --repair` welding, T-junction splitting, non-manifold pruning, winding fix & hole capping without destroying sharp CAD edges), Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, `pipe`, `loft` (`segs` 8..128), helical `thread`, `sweep`, `text3d`, and `pattern_linear`/`pattern_radial`.\n- **Declarative `assert` Spatial & Kinematic Contracts, Feature Queries & Deterministic Lint:** Relational placement (`| on(base)`, `| align(axis, min|center|max, val)`), inline **`assert  [, \"msg\"]`** contracts (`== !=  >=`, auto-rolling back with exact delta diagnostics and CLI exit code `3`), BVH-accelerated 3D `clearance(a, b)`, stateless articulation sweeps (**`swing_clear`**, **`slide_clear`**), **`grounded(part, z=0)`**, **`connected([part])`**, 2D `section(part, z)` / `section_loops` / `section_area`, `volume` / `size_x/y/z`, deterministic `features(part)` geometric fact extraction (planes, bores/bosses, symmetry, `min`/`p01`/`med` wall thickness — cached lazily per part and available via `sculta inspect ` or MCP `inspect(part=...)`), Euler genus (`g`) diagnostics, and `sculta lint` / `--critique` / MCP `inspect({ lint: true })` (zero-ML-weight craftsmanship checks + pairwise assembly contact graph: `INTERSECTING`, `CONTACT`, `NEAR_GAP`, `DISJOINT`; emits 0 extra tokens on clean builds).\n- **Zero-GPU Rendering & Blueprints:** Built-in 4-view (`quad`) or single-view (`front|back|right|left|top|iso`) studio PNG renderer with incremental scene/preview invalidation, cached per-part normals/topology/draw commands, fast 64-bit integer triangle rasterization (with exact 128-bit fallback), span-level shading & early depth rejection, branchless SSAO-lite + depth silhouettes, fast fixed-Huffman pure-Rust PNG compression (`1024px` quad preview in ~4.9 ms on Apple Silicon), optional native `fastlibjpeg` previews (`--features jpeg`), **diagnostic render modes** (`--mode shaded|section|wire|scale` — mid-plane hatched cutaway, matte clay wireframe overlay, and orthographic ruler ticks + scale bar), plus dimensioned 1200×900 vector SVG & PDF technical blueprints (`sculta draw`).\n- **Universal 3D & 2D↔3D Format Converter, Import & Export:** Pure-Rust, zero-new-dependency import and conversion across **20 formats**: `.glb`, `.gltf` (embedded data URIs & external `.bin`), `.obj` (multi-part `o`/`g`), `.stl` (binary & ASCII), `.3mf` (OPC ZIP with Store & DEFLATE, `model/@unit`, components, transforms & materials), `.ply` (ASCII, binary LE/BE & colors), `.off` (`OFF`/`COFF`/`NOFF`/`4OFF`), `.usda` (OpenUSD ASCII with Xform hierarchy & `metersPerUnit`), `.usdz` (Apple AR / Quick Look 64-byte-aligned uncompressed ZIP), `.dae` (Collada 1.4/1.5), `.amf` (plain XML & ZIP), `.x3d`, `.wrl` (VRML 2.0/97), `.fbx` (pure-Rust Binary v7100–v7700+ & ASCII importer; optional Blender bridge for `.fbx` export & `.blend` import), `.vox` (MagicaVoxel v150 import & voxelizer export via `--voxel-res`), `.dxf` & `.svg` (2D profile → watertight 3D extrusion with hole nesting via `--extrude`, 3D → 2D cross-section cut paths via `--section`, plus 3D `.dxf` `3DFACE` and orthographic `.svg` blueprints), `.sculta` scripts as converter inputs, `.step`/`.stp` (analytic B-Rep AP214 export in core + STEP import/convert via `sculta-cad convert`), `.png` studio previews, and `.blend` via local Blender bridge (see the [format matrix](docs/reference/language-and-formats.md#export-and-import-formats)). Includes automatic unit scaling (`--from-unit`/`--to-unit`), Y-up ↔ Z-up ",
+   "featured_before": true
+  },
+  {
+   "repo": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "language": "C",
+   "stars": 18346,
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy"
+   ],
+   "created_at": "2026-12-02",
+   "pushed_at": "2026-12-26",
+   "found_in": "新着人気",
+   "stars_per_day": 834,
+   "featured_before": true
+  },
+  {
+   "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+   "language": null,
+   "stars": 2918,
+   "topics": [
+    "ai-image-generator-free",
+    "ai-image-generator-online",
+    "ai-image-generator-pc",
+    "uncensored-ai-image-video-generator"
+   ],
+   "created_at": "2026-12-24",
+   "pushed_at": "2026-12-24",
+   "found_in": "新着人気",
+   "stars_per_day": 730,
+   "estimated": true,
+   "featured_before": false
+  },
+  {
+   "repo": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "stars": 6822,
+   "topics": [],
+   "created_at": "2026-12-24",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 702,
+   "featured_before": true
+  },
+  {
+   "repo": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "language": "TypeScript",
+   "stars": 6763,
+   "topics": [
+    "agent-framework",
+    "ai-agents",
+    "autonomous-agents",
+    "mcp",
+    "multi-agent",
+    "open-source"
+   ],
+   "created_at": "2026-12-10",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 478,
+   "featured_before": true
+  },
+  {
+   "repo": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "language": "C++",
+   "stars": 22030,
+   "topics": [
+    "android",
+    "homeview",
+    "ios",
+    "ios-on-android",
+    "ipados",
+    "macos"
+   ],
+   "created_at": "2026-12-09",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 475,
+   "featured_before": true
+  },
+  {
+   "repo": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "language": "Python",
+   "stars": 5430,
+   "topics": [],
+   "created_at": "2026-12-21",
+   "pushed_at": "2026-12-24",
+   "found_in": "新着人気",
+   "stars_per_day": 468,
+   "featured_before": false
+  },
+  {
+   "repo": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+   "language": "Python",
+   "stars": 4041,
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "code2video",
+    "codex",
+    "coding-agents",
+    "harness-engineering"
+   ],
+   "created_at": "2026-12-04",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 406,
+   "featured_before": false
+  },
+  {
+   "repo": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "language": "HTML",
+   "stars": 7095,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill"
+   ],
+   "created_at": "2026-12-06",
+   "pushed_at": "2026-12-26",
+   "found_in": "新着人気",
+   "stars_per_day": 361,
+   "featured_before": false
+  },
+  {
+   "repo": "saadkamal/opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "language": "JavaScript",
+   "stars": 9165,
+   "topics": [
+    "ai-agent",
+    "chatgpt",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation"
+   ],
+   "created_at": "2026-12-14",
+   "pushed_at": "2026-12-27",
+   "found_in": "新着人気",
+   "stars_per_day": 347,
+   "featured_before": true
+  }
+ ],
+ "releases": [
+  {
+   "repo": "honojs/hono",
+   "version": "v5.0.6",
+   "name": "v5.0.6",
+   "url": "https://github.com/honojs/hono/releases/tag/v5.0.6",
+   "published_at": "2026-12-26T04:12:44Z",
+   "prerelease": false,
+   "body": "## What's Changed\n* fix(client): keep the status when an error response has invalid JSON by @hono-kun[bot] in https://github.com/honojs/hono/pull/5809\n* fix(jsx): await async children rendered after use() resolves by @hono-kun[bot] in https://github.com/honojs/hono/pull/5790\n* fix(jsx/dom): update the next node of skipped components after a reorder by @hono-kun[bot] in https://github.com/honojs/hono/pull/5801\n* fix(proxy): keep the body readable after a garbage collection by @hono-kun[bot] in https://github.com/honojs/hono/pull/5804\n* fix(define-handler): type a callable Standard Schema by its output by @hono-kun[bot] in https://github.com/honojs/hono/pull/5807\n* revert: \"fix(proxy): keep the body readable after a garbage collection\" by @hono-kun[bot] in https://github.com/honojs/hono/pull/5811\n* fix(proxy): keep the upstream response alive while its body is in use by @hono-kun[bot] in https://github.com/honojs/hono/pull/5812\n* fix(accepts): do not return a rejected default for a global wildcard by @hono-kun[bot] in https://github.com/honojs/hono/pull/5817\n* fix(etag): do not wait for the end of server-sent events by @hono-kun[bot] in https://github.com/honojs/hono/pull/5816\n* fix(aws-lambda): combine repeated ALB request headers with a comma by @hono-kun[bot] in https://github.com/honojs/hono/pull/5819\n* fix(trailing-slash): remove all trailing slashes in one redirect by @hono-kun[bot] in https://github.com/honojs/hono/pull/5820\n* fix(stream): call onAbort() listeners added after an abort by @hono-kun[bot] in https://github.com/honojs/hono/pull/5821\n* fix(ssg): show a clear error when the output directory is the root by @hono-kun[bot] in https://github.com/honojs/hono/pull/5823\n* docs: explain `routeIndex` after `next()` in v5 by @hono-kun[bot] in https://github.com/honojs/hono/pull/5822\n* chore(deps): upgrade vite-plus to 1.12.0 by @hono-kun[bot] in https://github.com/honojs/hono/pull/5824\n* fix(ssg): generate files for routes with a regexp param by @hono-kun[bot] in https://github.com/honojs/hono/pull/5825\n\n\n**Full Changelog**: https://github.com/honojs/hono/compare/v5.0.5...v5.0.6"
+  }
+ ]
+}
