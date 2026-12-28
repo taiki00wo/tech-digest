@@ -1,0 +1,32 @@
+{
+  "edition": "daily",
+  "headline": "FastAPIのMCP公式サポートと、Ansible Galaxyのサプライチェーン侵害が今日の要点。言語の限界に挑むGoの実験記事も。",
+  "reading_list": [
+    {
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "category": "AI",
+      "minutes": 5,
+      "why": "FastAPIがFastMCP経由でMCPサーバーを公式にサポートし始めた一次情報で、PythonバックエンドでMCPを組み込む際の標準的な方法が示されているため",
+      "takeaway": "既存のFastAPIアプリにMCPサーバーを公式の方法でどう追加できるかが分かる"
+    },
+    {
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "title": "Major breach of Ansible's official registry",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "インフラ構成管理の配布基盤であるAnsible Galaxyが侵害された事例の一次報告で、依存レジストリを狙うサプライチェーン攻撃の実例として参考になるため",
+      "takeaway": "Ansible Galaxyの侵害がどのように起きたか、影響範囲を確認する際に見るべき点が分かる"
+    },
+    {
+      "url": "https://goccy54.hatenablog.com/entry/2026/12/28/153631",
+      "title": "あらゆるものを Go にする",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "一般にGoの限界とされる領域にあえて踏み込む個人の実験記事で、言語設計の境界を考える材料になるため",
+      "takeaway": "通常は他言語が使われる領域にGoで挑む際の工夫や制約の一端が分かる"
+    }
+  ],
+  "oss": [],
+  "releases": []
+}
