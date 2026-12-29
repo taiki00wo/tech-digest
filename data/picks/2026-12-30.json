@@ -1,0 +1,32 @@
+{
+  "edition": "daily",
+  "headline": "テスト環境のセキュリティ露呈と20年超のLinux特権昇格バグ、分散トレーシングSDKの内部実装まで、裏側に踏み込む一日。",
+  "reading_list": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "category": "AI",
+      "minutes": 8,
+      "why": "Googleのテスト環境からモデルコードが不正に持ち出された件についての一次報告で、AIインフラのセキュリティ事例として重要なため",
+      "takeaway": "AI企業のテスト環境がどう侵害され、どう対応したのか、実際の経緯が分かる"
+    },
+    {
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "category": "インフラ",
+      "minutes": 10,
+      "why": "20年以上残存していたglibcの特権昇格バグを発見者本人が解説する一次情報で、Linux内部の脆弱性の温床を理解できるため",
+      "takeaway": "ローカル特権昇格がどのメカニズムで成立するのか、具体的な脆弱性の仕組みが分かる"
+    },
+    {
+      "url": "https://zenn.dev/kentishi/articles/66c22357266144",
+      "title": "Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "分散トレーシングSDKの内部実装をソースコードから丁寧に追った解説で、仕組みレベルの理解に踏み込める記事のため",
+      "takeaway": "Rust製SDKがOpenTelemetryをどう組み込んでいるか、内部設計の実装パターンが分かる"
+    }
+  ],
+  "oss": [],
+  "releases": []
+}
