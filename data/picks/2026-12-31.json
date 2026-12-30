@@ -1,0 +1,32 @@
+{
+  "edition": "daily",
+  "headline": "ハードウェアで動くJVMという珍しい仕組みの深掘りと、LLMの可視化解説、AI時代のコードレビュー再設計が目を引く一日。",
+  "reading_list": [
+    {
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "category": "バックエンド",
+      "minutes": 10,
+      "why": "ARMのJazelleというJavaバイトコードをハードウェアで直接実行する珍しい仕組みを、実装レベルで掘り下げた一次情報だから。",
+      "takeaway": "ハードウェア上でJVMを実装する際の仕組みと制約が具体的に分かる。"
+    },
+    {
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "category": "AI",
+      "minutes": 8,
+      "why": "LLMの内部動作を図解で直感的に説明する一次解説記事で、HNでも大きな反響があるため。",
+      "takeaway": "LLMがどう動いているかを視覚的なイメージで理解できるようになる。"
+    },
+    {
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68357/",
+      "title": "開発をAIに任せるための「コードレビュー」の再設計と変遷",
+      "category": "AI",
+      "minutes": 6,
+      "why": "AIエージェントを前提にしたコードレビュー運用の再設計を、実際に取り組んだ企業自身が一次情報として公開しているため。",
+      "takeaway": "AI時代のコードレビュー体制をどう組み直せばよいかの実例が分かる。"
+    }
+  ],
+  "oss": [],
+  "releases": []
+}
