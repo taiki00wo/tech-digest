@@ -1,0 +1,39 @@
+{
+  "edition": "daily",
+  "headline": "Brendan Gregg氏の新記事やAWS Lambda MicroVMsの実測レポートなど、インフラの「仕組み」に踏み込む記事が目立った一日。",
+  "reading_list": [
+    {
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "title": "Performance Prompts",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "著名なパフォーマンスエンジニアBrendan Gregg氏が公開した新記事で、Hacker Newsでも269ptと注目度が高い。",
+      "takeaway": "タイトル『Performance Prompts』からAI/LLMを使った性能解析の進め方に関する内容と見られるが、詳細は本文で要確認。"
+    },
+    {
+      "url": "https://qiita.com/Haradasn/items/890fbdfaca196db9a73c",
+      "title": "Lambda MicroVMsの自動再開を使うときの注意点。止めたあと最初につなぐと、12台すべてでエラーになった",
+      "category": "インフラ",
+      "minutes": 6,
+      "why": "AWS Lambda MicroVMsの一時停止・再開機能を12台で実際に検証した一次情報で、AIエージェントの実行環境として使う場合の落とし穴を具体的に報告している。",
+      "takeaway": "停止後の最初の接続で全台エラーになったという実測結果と、その回避のヒントが分かる。"
+    },
+    {
+      "url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
+      "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
+      "category": "プロダクト",
+      "minutes": 7,
+      "why": "独自ドメインのメール送受信からAIによる自動仕分けまでをCloudflareのサービスだけで構築した一次体験記で、セキュリティ対策も具体的に書かれている。",
+      "takeaway": "Cloudflare単体でメールサーバーを自作する際の設計パターンと、セキュリティ上の注意点が分かる。"
+    }
+  ],
+  "oss": [],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.7",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.7",
+      "summary": "JSXのシグナル/DOM処理のパフォーマンス改善と、ContextVariableMap型・AWS Lambda cookie周りの修正。"
+    }
+  ]
+}
