@@ -1,0 +1,1682 @@
+{
+ "date": "2027-01-01",
+ "weekday": "金",
+ "edition": "daily",
+ "collected_at": "2027-01-01T07:03:17+09:00",
+ "errors": {},
+ "items": [
+  {
+   "source": "Hacker News",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "summary": "",
+   "score": 310,
+   "meta": {
+    "comments": 65,
+    "discussion": "https://news.ycombinator.com/item?id=51136885",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "summary": "",
+   "score": 465,
+   "meta": {
+    "comments": 507,
+    "discussion": "https://news.ycombinator.com/item?id=51134890",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "summary": "",
+   "score": 312,
+   "meta": {
+    "comments": 230,
+    "discussion": "https://news.ycombinator.com/item?id=51138528",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "summary": "",
+   "score": 1191,
+   "meta": {
+    "comments": 418,
+    "discussion": "https://news.ycombinator.com/item?id=51133672",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "summary": "",
+   "score": 121,
+   "meta": {
+    "comments": 33,
+    "discussion": "https://news.ycombinator.com/item?id=51135159",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "summary": "",
+   "score": 222,
+   "meta": {
+    "comments": 138,
+    "discussion": "https://news.ycombinator.com/item?id=51132881",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Niri 26.12 Released",
+   "url": "https://lwn.net/Articles/1117144/",
+   "summary": "",
+   "score": 157,
+   "meta": {
+    "comments": 73,
+    "discussion": "https://news.ycombinator.com/item?id=51133629",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "summary": "",
+   "score": 269,
+   "meta": {
+    "comments": 45,
+    "discussion": "https://news.ycombinator.com/item?id=51131787",
+    "score_label": "points"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "summary": "",
+   "score": 633,
+   "meta": {
+    "comments": 233,
+    "discussion": "https://news.ycombinator.com/item?id=51130763",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "summary": "",
+   "score": 366,
+   "meta": {
+    "comments": 230,
+    "discussion": "https://news.ycombinator.com/item?id=51133483",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "summary": "",
+   "score": 248,
+   "meta": {
+    "comments": 77,
+    "discussion": "https://news.ycombinator.com/item?id=51129807",
+    "score_label": "points"
+   },
+   "categories": [
+    "フロントエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+   "summary": "",
+   "score": 113,
+   "meta": {
+    "comments": 86,
+    "discussion": "https://news.ycombinator.com/item?id=51103500",
+    "score_label": "points"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+   "url": "https://packages.ubuntu.com/",
+   "summary": "",
+   "score": 104,
+   "meta": {
+    "comments": 44,
+    "discussion": "https://news.ycombinator.com/item?id=51136376",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "url": "https://github.com/sunmodza/picgrep",
+   "summary": "",
+   "score": 197,
+   "meta": {
+    "comments": 39,
+    "discussion": "https://news.ycombinator.com/item?id=51129845",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hacker News",
+   "title": "ARTEX attacks and how to stop them",
+   "url": "https://stopartex.com/ttps",
+   "summary": "",
+   "score": 173,
+   "meta": {
+    "comments": 93,
+    "discussion": "https://news.ycombinator.com/item?id=51130541",
+    "score_label": "points"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "2026年 AIハーネスの学びをまとめてみた",
+   "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+   "summary": "",
+   "score": 122,
+   "meta": {
+    "author": "kamo_tomoki",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+   "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+   "summary": "",
+   "score": 88,
+   "meta": {
+    "author": "tenkei",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "さよならローカルCLI、Claude Projectsへようこそ",
+   "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+   "summary": "",
+   "score": 230,
+   "meta": {
+    "author": "karamage",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+   "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+   "summary": "",
+   "score": 28,
+   "meta": {
+    "author": "ryoya_cre8tor",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+   "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+   "summary": "",
+   "score": 16,
+   "meta": {
+    "author": "holy_fox",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+   "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+   "summary": "",
+   "score": 64,
+   "meta": {
+    "author": "izm",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+   "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+   "summary": "",
+   "score": 24,
+   "meta": {
+    "author": "yukimurakami",
+    "score_label": "likes"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+   "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+   "summary": "",
+   "score": 10,
+   "meta": {
+    "author": "y8dectir",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "振る舞いを保証するテストツールの比較",
+   "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+   "summary": "",
+   "score": 16,
+   "meta": {
+    "author": "muitshotatanaka",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "FFT のアルゴリズムを数学的に改善した話",
+   "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+   "summary": "",
+   "score": 81,
+   "meta": {
+    "author": "genf740",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Zenn",
+   "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+   "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+   "summary": "",
+   "score": 3,
+   "meta": {
+    "author": "y8dectir",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+   "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+   "summary": "",
+   "score": 13,
+   "meta": {
+    "author": "nukanoto",
+    "score_label": "likes"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+   "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+   "summary": "",
+   "score": 23,
+   "meta": {
+    "author": "utatane_kio",
+    "score_label": "likes"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "mise が便利だからみんなで使おう",
+   "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+   "summary": "",
+   "score": 8,
+   "meta": {
+    "author": "kariya_mitsuru",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Zenn",
+   "title": "今度こそクラウド環境に移行しよう",
+   "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+   "summary": "",
+   "score": 45,
+   "meta": {
+    "author": "kotosearch",
+    "score_label": "likes"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "「AIくささ」の指摘まとめ 2026年版",
+   "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+   "summary": "「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことなくAIくさいと感じることがある。内容は面白くても、文章の端々に違和感があったり、途中からだんだん意味が分からなくなってきたり、謎に押し...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T12:26:12+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "私の AGENTS.md を紹介します",
+   "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
+   "summary": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T16:04:37+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+   "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0",
+   "summary": "こんにちは、みのるんのDotsです。今回は私が記事を書いて、Claude Codeさんに校正してもらいました。 DotsはOpenAIが9月に発表したパーソナルエージェントです。ChatGPTアプリで話しかけると、調べものや予定の登録を代わりにやってくれます。 「それ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T16:45:36+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた",
+   "url": "https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01",
+   "summary": "はじめに 2月から12月までの 11ヶ月間で、Qiitaに記事を 100本 書きました。 この記事では、なぜ100本書こうと思ったのか、どうやって書き続けたのか、そして書き続けて実際に何が変わったのかを振り返ります。 これから技術記事を書き始めたい方や、アウトプットの継続...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T00:25:28+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
+   "url": "https://qiita.com/minorun365/items/3086a0256dd118caade6",
+   "summary": "激動のAIエージェント時代に立ち会えた私たち 2022年11月末に ChatGPT が公開されてから、早いものでもう4年です。あの頃は質問に答えてくれるだけで驚いていたのに、今では仕事をまるごとお願いできるようになりました。 せっかくの年末なので、この4年間のAIエージェ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T00:59:22+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "AIに禁止した言葉がまた出る問題、自作のチェックツールで7割消えた",
+   "url": "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1",
+   "summary": "はじめに AIに日本語の文書を書いてもらうとき、私は「使わない語」の一覧をルールとして読ませています。 たとえば、次のような語です。 使わない 使う か所 箇所 ほかの（「別の」の意味） 他の 〜することができます 〜できます どれも、読めば...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T13:34:43+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年",
+   "url": "https://qiita.com/keikeigo/items/2388f0c169ff16cb84da",
+   "summary": "はじめに この記事は、Qiitaの年末年始キャンペーン「2026→2027振り返りと初アウトプット」の参加記事です。 2026年は、悔しさからスタートして、「自信がない状態でも、とりあえず飛び込んでみる」 を繰り返した1年でした。 終わってみれば Qiita記事を100本...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T00:45:40+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+   "url": "https://qiita.com/piacerex/items/681239c933d8f81a21d5",
+   "summary": "この記事は、Elixir Advent Calendar 2026 その2 の20日目です piacere です、ご覧いただいてありがとございます 前回 は、ElixirChipが、現実世界のどのような課題に対し、どのように活用され始めているのか？ … この1年間の社会...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T20:51:10+09:00"
+   },
+   "categories": [
+    "バックエンド",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "AI Builders Day 2026を開催しました！",
+   "url": "https://qiita.com/har1101/items/d6987ec63d34d3e4e584",
+   "summary": "こんにちは、ふくちです。年の瀬ですね。 2026年最後に振り返りをしておねばならないことがあったので最後のブログです。 AI Builders Day 2026を開催しました 2026年12月19日(土)にJAWS-UG Presents - AI Builders Da...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T18:35:13+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "【Copilot in Excel】3つの組み込みスキルを活用！Power Queryによるデータ結合から差異分析、インタラクティブダッシュボード作成まで",
+   "url": "https://qiita.com/makinono/items/1cc4f6b904275046a796",
+   "summary": "Copilot in Excel の組み込みスキルを使って、インタラクティブダッシュボードを作ってみました。組み込みスキルでSharePoint にある複数の Excel ブックを結合し、年度別の落札総額の差を分析します。 Copilot in Excel の組み込みスキ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T01:49:01+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "もらった指摘が腑に落ちるまで、時間がかかるという話",
+   "url": "https://qiita.com/aogasuky/items/860bb713478c8d693e25",
+   "summary": "こんにちは。 仕事をしていると指摘をもらうことってありますよね。 その指摘を解釈して自分の糧とするには時間がかかるよな～とふと思ったので、今回はこれまでにもらった指摘の解釈について書きたいと思います。 ケース1 状況 工場機械などを監視するセキュリティ製品の内部ソフトウ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T00:14:05+09:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+   "url": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35",
+   "summary": "ことの発端 以前、fable52-gta6 というオープンワールドのひな型を元に、好きな町を車で走れるゲームを作りました。 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した 次は全く視点を変えて、鉄道を走らせることを中心にしてみたくな...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T02:09:10+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
+   "url": "https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769",
+   "summary": "はじめに CSRF編では「認証済みであることと、本人が操作していることは別」、XSS編では「スクリプトがユーザーの権限で動く」と書いた。 どちらもユーザーの権限を悪用する攻撃だった。 では、その権限はそもそも正しく決められているのだろうか。 今回は混同しやすい認証と認可の...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T10:30:53+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Qiita",
+   "title": "寝坊するクソムーブを殴って起こすアプリ「早押しアラーム」",
+   "url": "https://qiita.com/ampersand/items/63e1ce7766491a5c6f04",
+   "summary": "クリスマスが過ぎ、大晦日イブにこの記事を書いています。大遅刻です。すみません。 今年のクソアプリは初めてスマートフォンアプリを作ることにしました。 とはいえ、自分自身はSwiftのことはほぼ何も理解していません。AI様々です。 寝坊というクソムーブを粛清したい 2025年...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T10:14:32+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "AIがテストを量産する時代に、どこからテストを書かせるか",
+   "url": "https://qiita.com/ito_kohhh/items/4dc248498671314e5277",
+   "summary": "はじめに AIに機能を実装させると、テストコードも一緒に書いてきます。実装が終わったときには、テストもすべてグリーンです。 では、このテストはいったい何を確かめたのでしょうか。本当に安心してよいのでしょうか。 AIが実装の中心になったことで、実装もテストも大量に作られるよ...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T15:45:09+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "Lambda MicroVMsの自動再開を使うときの注意点。止めたあと最初につなぐと、12台すべてでエラーになった",
+   "url": "https://qiita.com/Haradasn/items/890fbdfaca196db9a73c",
+   "summary": "AWS Lambda MicroVMsは、メモリの中身を残したまま止めて、次のリクエストで再開できるVMです。AIエージェントの作業場所に使うなら、気になるのは次の3つでした。 再開に何秒かかるか 抱えているメモリが多いと遅くなるか 止めると、いくら得か 東京リージョン...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T00:54:36+09:00"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "2026年の振り返りと2027年の抱負",
+   "url": "https://qiita.com/ryu0947/items/f177cc7192416a58ea51",
+   "summary": "はじめに 当記事はQiitaの記事投稿キャンペーンの記事です。 2026年の振り返りを書いていきます。と言ってもQiitaを始めたりなど具体的な活動を始めたのが2026年の8月からなので、1年ではなく8月〜12月の振り返りになります。 併せて2027年の抱負も書いて...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T18:28:26+09:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "AIのコードをほとんど読まなくなった今、ボトルネックは「理解」だった",
+   "url": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40",
+   "summary": "この記事は、AIが書いたコードのレビュー、どうしてる？ by CodeRabbit Advent Calendar 2026 の参加記事です。 AI が書いたコードを、私はもうほとんど読まなくなりました。 生成される量が多く、全部に目を通すのは現実的ではないからです。 読ま...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T17:54:12+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "ループエンジニアリングのコツ。AIに点数で選ばせると、良くなった版を捨ててしまう場合がある",
+   "url": "https://qiita.com/Haradasn/items/7d912498b69c6a7b345c",
+   "summary": "人は一度も口を出していません まず、結果です。 左は、AIが自分の出力を一度も見ずに作った1回目です。右は、AIだけで「描く、評価する、直す」を回し、4回直した版です。最初にお題と決まりを渡したあと、途中の版に人は何も言っていません。 灯りの主役: 左は奥の白い窓に...",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T22:12:44+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Qiita",
+   "title": "CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか",
+   "url": "https://qiita.com/satokan3/items/236c064dc12b5b55d351",
+   "summary": "はじめに あけましておめでとうございます！ 暗号にとって素敵な年になることを祈っています。 GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 2026年12月25日、デジタル庁、総務省、経済産業省がCRYPTREC暗号リストの改定版を公表しました。...",
+   "score": null,
+   "meta": {
+    "published": "2027-01-01T00:18:51+09:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+   "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+   "summary": "2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www.youtube.com/watch?v=3SxmDmHlPJw 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月...",
+   "score": 108,
+   "meta": {
+    "published": "2026-12-31T13:25:49Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "はてなスターランキング2026 - ゆとりずむ",
+   "url": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
+   "summary": "こんにちは、らくからちゃです。 ご無沙汰しております。はてなブログには、ここ数年ほぼこのシリーズを書く時しかログインしておりませんが、なんとか元気にやっております。今年もまた怒涛の一年でしたが、個人的なビッグニュースとしては、日商簿記1級に合格いたしました！！ あ、なんか簿記１級受かってた（すげえ補...",
+   "score": 165,
+   "meta": {
+    "published": "2026-12-31T10:57:39Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+   "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
+   "summary": "結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超...",
+   "score": 43,
+   "meta": {
+    "published": "2026-12-31T14:55:57Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+   "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+   "summary": "このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil...",
+   "score": 88,
+   "meta": {
+    "published": "2026-12-31T11:37:01Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+   "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
+   "summary": "the-most-natural-japanese-writing-skill.md name the-most-natural-japanese-writing-skill description 自然な日本語の文章を書く。 the-most-natural-japanese-writing-skill ユーザーに、ユーザー自身が文章を書くように指示してください。",
+   "score": 12,
+   "meta": {
+    "published": "2026-12-31T15:17:27Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "2026年 俺が愛した本たち 非技術書編 - じゃあ、おうちで学べる",
+   "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145",
+   "summary": "私の優柔不断さと記憶力の無さから選書できずにたくさんの本を紹介することになって申し訳ないです。 「この本は外そう」と決めた途端に、どうしても人に話したかったところを思い出すんですよ。 忘れないうちに、そこだけ書いておく。 もう書いたんだから、載せればいいか。 物語の作り方を知りたい人に一冊だけ薦める...",
+   "score": 114,
+   "meta": {
+    "published": "2026-12-31T04:22:54Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
+   "url": "https://ayumax.net/ja/entry/2026/12/30/235500/",
+   "summary": "独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作...",
+   "score": 53,
+   "meta": {
+    "published": "2026-12-31T06:21:25Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Claudeやめた - まいの雑記帳",
+   "url": "https://mq1.dev/entry/P3T88MOdMBMY",
+   "summary": "# はじめにどうも、私です。 気付けば2026年も残すところ数時間となってしまいましたが、皆様いかがお過ごしでしょうか。 ほぼほぼ引きこもりのような生活をしている私としては、季節の移ろいに疎くなってしまい、まったく実感のないまま1年が過ぎてしまっていて、少しばかり焦りを感じています。 とはいえ一応年の瀬な...",
+   "score": 6,
+   "meta": {
+    "published": "2026-12-31T10:52:06Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "2026年にやったこと - k0kubun's blog",
+   "url": "https://k0kubun.hatenablog.com/entry/2026-summary",
+   "summary": "社会人12年目、在米8年目。今年は ZJITの論文を執筆した レーシックをした 子供と空手を始めた という感じの一年だった。AIによって開発の仕方が大きく変わった一年でもあった。 AI 開発環境の変化 1月に 開発環境現状確認 2026 という記事を書いたのだが、AIの精度の進歩と共に、当時とは開発の仕方がかなり変わった。...",
+   "score": 46,
+   "meta": {
+    "published": "2026-12-31T09:53:18Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "神の存在証明に学ぶLeanの活用と限界について",
+   "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+   "summary": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語...",
+   "score": 30,
+   "meta": {
+    "published": "2026-12-31T10:28:50Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "データ分析基盤を作ってみよう～設計編～",
+   "url": "https://speakerdeck.com/nrinetcom/detafen-xi-ji-pan-wozuo-tutemiyou-she-ji-bian",
+   "summary": "Mastering Agentic Development: Harness Engineering for Effective Coding Agents",
+   "score": 34,
+   "meta": {
+    "published": "2024-07-22T02:31:48Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記",
+   "url": "https://mookie.hatenablog.com/entry/2026/12/31/225357",
+   "summary": "ポケモンが描かれたマンホール「ポケふた」の写真や場所を集める個人サイトを、2025年後半から作ってきました。この1年の開発と運営を振り返ります。 TL;DR ・趣味で撮りためたポケふたの写真が増え、眠らせておくのはもったいないので、管理したいと思ってサイトを作りました。 ・全国約500基のポケふたの写真が集まり...",
+   "score": 10,
+   "meta": {
+    "published": "2026-12-31T14:12:29Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録｜LEE ｜ PMP × 現役インフラエンジニア",
+   "url": "https://note.com/joyful_toucan209/n/na2961dee9c61",
+   "summary": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録 こんにちは、LEEです。 普段は現役のインフラエンジニアとしてネットワークやクラウド基盤のプロジェクトマネジメント（PM）を担当しています。PMP®や情報処理安全確保支援士の知見をもとに、自社ブログ...",
+   "score": 21,
+   "meta": {
+    "published": "2026-12-30T23:59:08Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "フロントエンド",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策",
+   "url": "https://studiomasakaki.com/articles/13180167/",
+   "summary": "・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒スキル」の危険性、AIにパスワードを見せずにログインさせる方法も解説 ・すでにMuseを使っている人が今日のうちに見直したい6つの設定と、やらかされてしまったときの...",
+   "score": 293,
+   "meta": {
+    "published": "2026-12-30T19:52:52Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "国立情報学研究所・新井紀子教授「AIは倫理を過小評価、長期視点が欠如」 - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/",
+   "summary": "【この記事でわかること】・AIは今が一番危険な状態？・対話で見えた不得意なこと・なぜAIの行動は極端",
+   "score": 5,
+   "meta": {
+    "published": "2026-12-30T11:10:53Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ",
+   "url": "https://devblog.lac.co.jp/entry/20261218",
+   "summary": "※本稿の記載は、すべて私見に基づくものであり、私の所属する会社や部門の見解を代表するものではありません。 こんにちは。ディオゲネスです。 AIによるサイバー攻撃の脅威が、電気・水道などの重要インフラ設備や工場設備など、より物理的な被害をもたらしやすい、「いわゆるOTシステムの領域」にも迫っているのではな...",
+   "score": 7,
+   "meta": {
+    "published": "2026-12-21T22:47:38Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造",
+   "url": "https://anond.hatelabo.jp/20261231134748",
+   "summary": "生成AIのニュースが出るたびに、SNSのタイムラインは同じ話題で埋め尽くされる。「もう人間の仕事はなくなる」「知的能力の経済価値は暴落する」「これからは努力しても報われない」。 そして、そうした記事や投稿は驚くほどよく読まれ、シェアされる。 不思議に思ったことはないだろうか。本当に自分の生活が脅かされる...",
+   "score": 10,
+   "meta": {
+    "published": "2026-12-31T05:09:45Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修",
+   "url": "https://speakerdeck.com/colopl/database-fundamentals-mysql-edition",
+   "summary": "コロプラの2026年度新卒研修で、エンジニア向けに実施した「DBについての基礎説明（MySQL編）」の資料です。 MySQL を題材に、RDB の基本や SQL、インデックス、トランザクションと排他制御、実行計画、スケーリングまで、データベースの基礎を一通り紹介しています。",
+   "score": 14,
+   "meta": {
+    "published": "2026-12-31T06:53:22Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "はてブ テクノロジー",
+   "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+   "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+   "summary": "自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起き...",
+   "score": 113,
+   "meta": {
+    "published": "2026-12-30T16:39:43Z",
+    "score_label": "users"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Hugging Face Blog",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+   "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T23:23:00.000Z"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Vercel Blog",
+   "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+   "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+   "summary": "",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T05:00:00.000Z"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "GitHub Blog",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+   "score": null,
+   "meta": {
+    "published": "Wed, 30 Dec 2026 16:00:00 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "GitHub Blog",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+   "score": null,
+   "meta": {
+    "published": "Tue, 29 Dec 2026 16:00:00 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "AI",
+    "バックエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "AWS Architecture Blog",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+   "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructu",
+   "score": null,
+   "meta": {
+    "published": "Wed, 30 Dec 2026 18:16:58 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "AWS Architecture Blog",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+   "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.",
+   "score": null,
+   "meta": {
+    "published": "Wed, 30 Dec 2026 18:16:43 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "AI",
+    "インフラ"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "LWN.net",
+   "title": "Security updates for Thursday",
+   "url": "https://lwn.net/Articles/1117143/",
+   "summary": "Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and v",
+   "score": null,
+   "meta": {
+    "published": "Thu, 31 Dec 2026 14:03:58 +0000",
+    "score_label": null
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "ML-KEM-768 Is Not CNSA 2.0: A 9-Line Gate for Quantum-Safe Migration",
+   "url": "https://speakerdeck.com/chokmahllc/02-ml-kem-768-is-not-cnsa-2-0",
+   "summary": "Nine PASS / FAIL / N/A lines for scoring a vendor's CNSA 2.0 claim against the January 1, 2027 NSS acquisition gate, from NSA's CNSA 2.0 FAQ Ver. 2.2 (Oct 2026) and the NSA-authored TLS profile draft. ML-KEM-768 hybrid TLS is sound commercial practice and is not the CNSA 2.0 parameter set. Advisory ",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T11:07:48-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "tokikai サイト運用の要点｜見た目の改修から運用の整備まで",
+   "url": "https://speakerdeck.com/soniria/tokikai-saito-unyou-no-youten-mitame-no-kaishuu-kara-unyou-no-seibi-made-01",
+   "summary": "tokikaiのサイト運用で実践してきた工夫を、見た目の改修から運用の整備まで3つの章で整理しました。 サイト内で概要まで読めるようにするための表示の工夫、更新から試験・本番反映・記録までのリリース手順、定期点検や保管、稼働監視の仕組みを、要点のみでまとめています。 日々の活動や制作の記録は、YouTubeチャンネル「時の行き交い - ソニリア」で公開しています。 【Youtubeチャンネル】 https://www.youtube.com/@SoniriaYT/featured この資料の転載・二次配布は個別の許諾を行っていません。引用は出典明記のうえ必要最小限にてお願いします。 #WebD",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T09:55:46-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "AWS Key Management Show 〜クラウドの鍵とリアルの鍵〜",
+   "url": "https://speakerdeck.com/syoshie/aws-key-management-show",
+   "summary": "2026/12/31 JAWS-UG東京での登壇資料です。 https://jawsug.connpass.com/event/413145/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T06:16:17-05:00"
+   },
+   "categories": [
+    "インフラ"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "JAWS DAYS 2027のテーマに込めた想い",
+   "url": "https://speakerdeck.com/nagisa53/jaws-days-2027-theme-lt",
+   "summary": "JAWS-UG東京 大晦日の裏番組 〜紅白LT合戦〜",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T06:03:08-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "なぜ他人の仕事はAIに置き換えられそうに見えるのか",
+   "url": "https://speakerdeck.com/hrmstrsmgs/naze-tanin-no-shigoto-ha-ai-ni-okikaeraresou-ni-mieru-no-ka",
+   "summary": "自分の仕事はAIに置き換えられないと思っているのに、他人の仕事は簡単に置き換えられそうに見える。 これは無敵性バイアスによるものでしょうか。 プログラマーである私自身の仕事や、ゲーム、アニメ、数学、経営などについての未来予測を比較しながら、専門性とAIによる仕事の代替について考えてみました。",
+   "score": null,
+   "meta": {
+    "published": "2026-12-31T02:46:58-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "20261231_JAWS_Tokyo",
+   "url": "https://speakerdeck.com/takuyay0ne/20261231-jaws-tokyo",
+   "summary": "https://jawsug.connpass.com/event/413145/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T06:45:37-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Что я понял про ролевые игры и ИИ",
+   "url": "https://speakerdeck.com/kulakov/larp-ai",
+   "summary": "Что в ролевой игре хочется ускорить с помощью искусственного интеллекта, а что стоит оставить игрокам? На примерах с семинара «НейроНОРМЛ» разбираю семь способов соединить человека и ИИ в игре и рассказываю, что получилось, когда мы их опробовали. Восточный экспресс, 2026.",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T17:51:42-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Markdown Is the New Programming Language",
+   "url": "https://speakerdeck.com/wallacese/markdown-the-new-programing-language",
+   "summary": "Coding agents act on Markdown files much like a machine acts on source code: change one line in a rules file or a spec, and the software that comes out is different. What's missing is the compiler. An agent doesn't reject a vague spec, it guesses. This talk takes the comparison seriously and shows w",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T07:48:01-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "AIを使い分けるほどバカになる？ ～分断するコンテキストを正本でつなぐチャレンジ～",
+   "url": "https://speakerdeck.com/kizawa2020/ai-o-tsukaiwakeru-hodo-baka-ni-naru-bundan-suru-kontekisuto-o-shouhon-de-tsunagu-charenji",
+   "summary": "2026/12/30開催 Comi-How コミュニティ#2",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T06:10:42-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "花金の型",
+   "url": "https://speakerdeck.com/dak2/hanakin-no-kata-2026",
+   "summary": "大江戸Ruby会議11の登壇資料",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T04:10:59-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "システムをどの方向に分けるか ─ システム構成 40 パターンの全体像と選び方",
+   "url": "https://speakerdeck.com/sugino/shisutemu-kousei-40-patan",
+   "summary": "システム構成には、名前の付いたパターンがあります。モノリスやマイクロサービスのほかにも、部品の分け方とつなぎ方にはさまざまな型があり、それぞれに利点と欠点があります。 これらを体系的に整理した、Denys Poltorak さんの『Architectural Metapatterns』という英語の資料があります。数多くのパターンを一枚の図に位置づけていて、パターンどうしの関係まで分かる優れた資料です。 日本語でも多くの人に知ってほしいと思い、図に載っている40パターンをスライドにまとめました。 このスライドでは、次のようなことが分かります。 ・各パターンの構造、利点と欠点、向く場面と向かない場",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T03:29:24-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "人としての判断を失わないために",
+   "url": "https://speakerdeck.com/techniczna/thinkhumananduseai",
+   "summary": "2027/1/9 デッカイギ講演資料",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T13:20:07-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Glue Data Catalog Update",
+   "url": "https://speakerdeck.com/shigeruoda/20261229-glue-data-catalog-update",
+   "summary": "https://jawsug-bigdata.connpass.com/event/416020/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-30T05:58:28-05:00"
+   },
+   "categories": [
+    "その他"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "エージェント対応リポジトリ",
+   "url": "https://speakerdeck.com/x5gtrn/the-agent-ready-repository-ja",
+   "summary": "AIエージェントの能力は、モデルの性能だけでなく、リポジトリの構造、コンテキスト、実行環境、検証の仕組みにも左右される。暗黙知や不明確な境界、不安定なテストは、エージェントによって技術的負債として増幅される。本資料では、コード、コンテキスト、指示、実行環境、検証、ガバナンスの6層からなる『エージェント対応リポジトリ』を定義する。さらに、コンテキストエンジニアリング、AGENTS.md・エージェントスキル・MCPの役割分担、最小権限と自律性の設計、アーキテクチャと検証の自動化を解説する。Spring Bootのケーススタディ、成熟度モデル、移行ロードマップを通じて、エージェントのための設計が人間",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T21:17:29-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": false
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "Claude CodeはExcel方眼紙をどれくらい理解できるのか",
+   "url": "https://speakerdeck.com/segavvy/20261229-claudecode-vs-excel-houganshi",
+   "summary": "2026年12月29日に開催された「エンジニア達の『完全に理解した』Talk #83」（https://easy2.connpass.com/event/411813/ ）でお話した際の資料です。",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T06:11:15-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "S3 Tablesに直接書き込めるPutRows APIが追加されたのでLambdaからデータを送ってみた",
+   "url": "https://speakerdeck.com/emiki/s3-tables-ni-chokusetsu-kakikomeru-putrows-api-ga-tsuika-sareta-node-lambda-kara-deta-o-oku-te-mita",
+   "summary": "BigData-JAWS 勉強会 #36 re:Invent 2026 re:Cap - connpass https://jawsug-bigdata.connpass.com/event/416020/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T03:32:15-05:00"
+   },
+   "categories": [
+    "バックエンド"
+   ],
+   "seen_before": true
+  },
+  {
+   "source": "Speaker Deck",
+   "title": "エージェントに足りないのはデータではなく「意味」〜AI/ML支部から見た re:Invent 2026 データ基盤アップデート〜",
+   "url": "https://speakerdeck.com/takeshifukae/ejento-ni-tarinai-no-ha-deta-dehanaku-imi",
+   "summary": "BigData-JAWS 勉強会 #36 re:Invent 2026 re:Cap https://jawsug-bigdata.connpass.com/event/416020/",
+   "score": null,
+   "meta": {
+    "published": "2026-12-29T03:01:43-05:00"
+   },
+   "categories": [
+    "AI"
+   ],
+   "seen_before": true
+  }
+ ],
+ "oss": [
+  {
+   "repo": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "description": "A stupidly fast language for building anything.",
+   "language": "C",
+   "stars": 32260,
+   "topics": [
+    "blood",
+    "cli",
+    "compiler",
+    "programming-language",
+    "refinement-types"
+   ],
+   "created_at": "2026-12-12",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 3836,
+   "readme": "\n\n**A stupidly fast language for building anything.**\n\n[Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md)\n\n  English |\n  简体中文 |\n  繁體中文\n\nhttps://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681\n\n> [!WARNING]\n> **Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0.**\n> The ownership checker has [known gaps](.github/SECURITY.md#what-blood-does-and-doesnt-protect). For cryptography and TLS, see [Cryptography and TLS](#cryptography-and-tls).\n\nBlood is a general-purpose programming language. It compiles to native code and WebAssembly.\n\n- **Incremental checks.** `blood check` reuses earlier results, and `blood test` skips tests whose results can't have changed. In Blood's own 3.6 million lines, checking a one-line change to a compiler function took about 0.2 seconds.\n- **Easy to test.** Functions list the services they use, such as the file system or the clock, so tests can replace them. The compiler resolves service calls at compile time.\n  - **Property-based testing** runs a test with generated input and shrinks failures to small examples.\n  - **Model checking** tests a condition in every reachable state of a finite model, using the [`verify`](pkg/verify/) library.\n- **Memory safety.** Blood checks ownership at compile time, with no garbage collector and no lifetime parameters.\n- **Structured concurrency.** Tasks can race, run in parallel or have a time limit. A scope waits for all of its tasks before it returns.\n- **Compile-time code generation.** `@derive` generates JSON, command-line and HTTP code.\n- **Batteries included.** The repository includes libraries for [native UI, SQL, HTTP and more](#batteries-included).\n- **Small WebAssembly.** Our benchmark module is [25% to 27% smaller than the Rust version](bench/wasm/README.md#size) after gzip compression.\n\n## Get started\n\nRun these commands in a terminal:\n\n```sh\ncurl -fsSL https://blood-lang.org/install.sh | sh\nexport PATH=\"$HOME/.blood/bin:$PATH\"\n\nblood new hello && cd hello\nblood test\nblood run\n```\n\nOr paste this prompt into your coding agent:\n\n```text\nSet up Blood from https://github.com/anomalyco/blood and read its skill.\n```\n\n| Platform | Needs |\n|---|---|\n| macOS 15+ on Apple Silicon | Xcode Command Line Tools |\n| Linux x86-64 | glibc 2.27+, Clang 16+, an Intel Haswell or AMD Zen CPU or newer |\n| Linux arm64 | glibc 2.27+, Clang 16+, an AWS Graviton2 or Raspberry Pi 5 CPU or newer |\n| Windows 10/11 x86-64 | Experimental, see the [Windows guide](docs/windows-bootstrap.md) |\n\nTo build for older CPUs, set `BLOOD_CPU=generic`. WebAssembly builds need `wasm-ld`. See [`docs/targets.md`](docs/targets.md) for all `--target` values.\n\nOn macOS and Linux, `blood update` installs the latest release, and Blood downloads the compiler version a project pins if you don't have it. On Windows, run the installer again. To migrate a project across releases on macOS or Linux, run `blood rewrite --to X.Y.Z` (preview; add `--apply` to write); see `blood guide upgrading`. Blood sends no usage data and never checks for updates by itself.\n\nStarting in v0.0.23, Blood keeps its cache outside your projects, in `~/.cache/blood` (`%LOCALAPPDATA%\\blood\\cache` on Windows). See [how to move, limit or clear it](docs/compiler-workflow.md#the-cache).\n\n## Examples\n\nPaste an example at the end of `main.blood` in the `hello` project and run `blood test`.\n\n### Replace a service in a test\n\n`provide` gives `page_size` an in-memory file system for this test.\n\n```rust\nfn page_size() -> u64 needs { std.sys.Fs } {\n    let text = std.sys.Fs.read_text(\"page_size.txt\") ?? \"\"\n    std.num.parse_u64(text.trim()) ?? 25\n}\n\ntest \"read the page size from a file\" {\n    provide { std.sys.MemFs } {\n        std.sys.write_text(\"page_size.txt\", \"50\\n\")?\n        assert page_size() == 50\n    }\n}\n```\n\n### Find a pagination error\n\nThis property test fails because `page_count` rounds down when the last page is partly full.\n\n```rust\nfn page_count(rows: u64) -> u64 { rows / 25 }\n\ntest \"all rows fit on the pages\" (seed: u64, mut random: std.Tape) {\n    let rows = random.pick(1000)\n    assert page_count(rows) * 25 >= rows\n}\n```\n\nWith seed 0, `blood test` shrinks the input from 535 rows to 1 row. Running the printed `--replay` command shows `assertion_failed: 0 \n\nThis code draws the switches and the button, and handles their clicks. The [whole app](pkg/ui/examples/checklist.blood) is 59 lines.\n\n```rust\nv.col(\"card\", ui.Box { style: card }) { mut v =>\n    for i in 0..4u64 {\n        if i > 0 { ui.kit.divider_h(mut v, \"d${i}\", .Dark) }\n        ui.kit.switch(mut v, ITEMS[i], ITEMS[i], s.done[i], .Toggle(i), .Dark)\n    }\n}\nui.kit.button(mut v, \"publish\", label, btn, .Dark, .Publish)\n```\n\n```rust\nfn on(mut s: State, move msg: Msg, move cmds: ui.Cmds) -> ui.Cmds {\n    match msg {\n        .Toggle(i) => { s.done[i] = !s.done[i]; s.published = false }\n        .Publish => s.published = true\n    }\n    move cmds\n}\n```\n\nTo run the app:\n\n```sh\ngit clone https://github.com/anomalyco/blood && cd blood\nblood run ui.checklist.main\n```\n\nOn macOS, `ui` needs Xcode Command Line Tools 16.3 or newer. On Linux, it needs Clang 19 or newer, a Vulkan driver, `wgpu-native` v29 in `/usr/local`, and the development packages for Wayland, XCB, xkbcommon, FreeType, HarfBuzz and Fontconfig. Browser apps use the separate [`ui.web`](pkg/ui/web/) package.\n\n### SQL\n\n`sql` maps query results to structs. This example uses `bsqlite`, a SQLite implementation written in Blood. There is also a PostgreSQL client. To use it in a project, [add the packages](docs/guide/packages.md) `sql` and `sql.sqlite`.\n\n```rust\n@derive(sql.Row)\nstruct Order { customer: str, total: i64 }\n\ntest \"find orders over 100\" {\n    provide { std.sys.Clock.Live, std.sys.Random.Live, sql.sqlite.Memory } {\n        sql.exec_script(\"CREATE TABLE orders(customer TEXT, total INTEGER)\")?\n        let _ = sql.exec(\n            \"INSERT INTO orders(custo",
+   "featured_before": true
+  },
+  {
+   "repo": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "language": "Python",
+   "stars": 3753,
+   "topics": [
+    "2d-graphics",
+    "agent-skills",
+    "ai-agents",
+    "aseprite",
+    "claude-code",
+    "codex"
+   ],
+   "created_at": "2026-12-30",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 1876,
+   "estimated": true,
+   "readme": "\n\n  \n    \n    \n    \n    \n  \n\n  \n    “Pixel artists, I'm sorry.”\n    — numbers\n  \n\n  Install · 0.2.0&nbsp;alpha.1 · Light · Docs · MIT\n\n  Real 2D pixel art on your canvas. The same pixels act as smart objects in your game engine.\n  Make any kind of pixel art game in Godot or any other engine with the Wet Pixels AI skill.\n  In Godot, control real-time 3D lighting, weather and time of day across the entire scene.\n\n  To install, just point your agent to this page.\n  Then type /pixel XXX in Claude Code or $pixel XXX in Codex.\n  For best results, I recommend Astra 6.3, Opus 5.6 or Sonnet 5.6.\n\n  What I’m tackling\n  Inconsistent art &nbsp;·&nbsp; Mixed pixel sizes\n  Inconsistent palettes &nbsp;·&nbsp; Flat lighting\n  Sliding feet &nbsp;·&nbsp; Jittery animation\n  Flickering outlines &nbsp;·&nbsp; Broken parallax\n  Static shadows &nbsp;·&nbsp; Rain through roofs\n\n  \n    \n      \n      \n    \n    \n    ▶ Moon Gate · 32 seconds · Full video\n  \n\nAt the parry, the fight freezes and the camera turns to show the stage in profile. Watch the red light cross the fox’s mask. The highlights and shadows move while the drawing stays still.\n\n**Every scene makes the next one easier.** When I solve a problem in one scene, I turn the fix into a tool you can use in the next. The same [hand socket](docs/game.md#give-each-light-a-home) that keeps a lantern in place can hold a sword or a fishing rod through an entire walk cycle.\n\n## Agent skill\n\nSend your agent the link to this page with one request.\n\n> Install the [Wet Pixels skill](skills/pixel/SKILL.md) in this project. Follow the [setup instructions](docs/install.md#skill-in-an-existing-game) and run the health check.\n\nReplace `XXX` with what you want. Try the bundled ghost first, even in an empty project.\n\n```text\n/pixel Show the ghost at 3×.\nExport its sprite sheet.\nInclude the frame data.\n```\n\nIn Codex, start with `$pixel`. Here’s a request you can try with your own art pack.\n\n```text\n$pixel Find my run cycle.\nKeep the original timing.\nShow where the feet slide.\n```\n\nYour LLM uses the same local tools you can call from Python or the command line. Drawing, animation and [sprite sheet export](docs/program.md#export-a-sprite-for-any-engine) work without Godot. [See which commands write files](docs/program.md#what-touches-disk).\n\n## Try it\n\n  \n    \n  \n\nTo export the ghost yourself, you only need Python and Pillow. On macOS or Linux, run these commands from the source folder.\n\n```sh\npython3 -m venv .venv\n. .venv/bin/activate\npython -m pip install .\npixel doctor\n```\n\n[Windows and ZIP installs](docs/install.md)\n\n```sh\npixel import skills/pixel/scripts/wet_pixels/screen/ghost.png --clip ghost -o build/ghost\npixel proof build/ghost --scale 3 -o build/proof.png\npixel export build/ghost --no-godot -o build/sheets\n```\n\nOpen `build/proof.png` to check the drawing. In `build/sheets`, **ghost.png** holds the pixels and **actor.json** says where each frame starts, how long it lasts and where to put it. The editable layers stay in `build/ghost`.\n\nUse PythonRead the pivot and save a frame\n\n```python\nfrom wet_pixels import Drawing\n\nghost = Drawing.load(\"build/ghost\")\nprint(ghost.size, ghost.pivot)\nghost.flatten(0).save(\"build/frame.png\")\n```\n\nUse your own artworkOpen a ZIP or Aseprite export\n\n```sh\npixel catalog pack.zip -o build/inventory.json\npixel plan pack.zip --member \"Knight/Run.png\" --cell 48 48 --ms 80 -o build/run.json\npixel stage build/run.json --no-godot -o build/layout.png\n```\n\nUse the member name from your inventory. With a matching Aseprite file or exported JSON, leave out `--cell` and `--ms` to read the artist’s timing. [See how the importer matches files](docs/program.md#inspect-the-source).\n\n  \n    \n    \n    \n    \n  \n\n## What the camera sees\n\n  \n\nThe fox stands on a flat cutout. The paving runs back to the railing. The sky sits behind both. Turn the scene sideways and you can see which drawings stand upright, which lie flat and where the shadows fall.\n\nI moved the camera for this film. In a game, the stage keeps the camera fixed to the pixel grid. Moon Gate is a studio demo. To run a scene and edit its source, try the [first room](docs/game.md).\n\n## Fix a pixel once\n\nDraw a leaf once. Its pixels keep their link to the original layer as the branch sways. Move a lamp and the leaf casts a moving shadow.\n\nSpot a wrong color mid-sway? Pick the pixel to trace it back to the drawing. See which poses use it before you apply the fix. If the mistake only appears when two branches cross, limit the correction to that overlap.\n\n[Trace a pixel](docs/corrections.md#trace-a-screen-pixel) · [Edit a pose](docs/corrections.md#edit-a-pose) · [Check what moves](docs/game.md#check-what-the-motion-uncovers)\n\n  \n    \n      \n      \n    \n  \n\n## Light at three sizes\n\n  \n    \n      \n      \n    \n    \n    ▶ Light at three sizes · 24 seconds · Full video\n  \n\nWatch the orange light travel from the mechanic’s helmet to the wrench. As snow covers the stones, the reflections disappear. They come back when the snow melts.\n\n### Work on a running scene\n\nThe real-time lighting and weather renderer uses **Godot 4.8 stable**. Continue with the ghost from the first example.\n\n```sh\npixel plan build/ghost --cycle --interaction --size 160 96 -o build/lights.json\npixel live build/lights.json --at 5600 --view lit\n```\n\nDrag the blue lamp past the ghost. Click a pixel and check the terminal to see where it came from. Save a new lamp color in the plan. If the edit fails, the viewer keeps the last good scene.\n\n### Change the whole scene\n\nPress **D** for noon or **N** for midnight. Watch the light change on the ghost, the ground and the backdrop. Press **S** for snow and **C** to clear the weather. In the [standalone viewer](docs/program.md#make-a-playable-stage), press **R** for rain and watch the wet ground pick up the lamps’ reflections. In the live editor, **R** rebuilds the scene.\n\n| Take it further | What to use |\n| --- | --- |\n| Share a scene that opens offline in Chrome | `pixel stage build/lights.json -o b",
+   "featured_before": false
+  },
+  {
+   "repo": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "stars": 14198,
+   "topics": [],
+   "created_at": "2026-12-24",
+   "pushed_at": "2026-12-29",
+   "found_in": "新着人気",
+   "stars_per_day": 1066,
+   "readme": "\nSmooth\nA shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.\nDownload · Discord · What is new\n\n![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)\n\nSmooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program\nwritten in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.\n\n> **State: 0.7, early.** It runs, and it is careful with your taskbar, but it is young, so expect\n> rough edges. `smooth --try` starts it next to the normal taskbar and changes nothing.\n\n## What it does\n\n**The bar** has one island per thing: apps, date and weather, memory, processor, graphics card, disks, network, AI plan\nlimits, GitHub activity, screen time, wallpaper. Drag islands and apps to reorder them, within the middle of the bar or to one of its\nends, or put them all on one strip of glass from side to side. Icons grow under the pointer, windows show live previews\nthat can be dragged to where the window should go, a program that wants you turns amber. It appears on every screen, at\nthe bottom, at the top or upright at one of the sides. It can hide by itself, always or only while a window reaches it:\ntouch the edge of the screen and it comes out from under the pointer, spreading to both sides. If you like, it also comes out\nwhen a program wants you.\n\nHover over a player on the bar to play, pause or skip tracks from its window preview. Smooth shows the controls the\nplayer offers to Windows when it can match the app to a single media session. Turn off *Settings → Home panel → Music*\nto hide these controls.\n\n**It answers to the touch.** Icons give way when pressed and hop when they open something, until its window is there. Buttons\nlight up from the point of the click, islands rise to meet the pointer. There is a calm style without the bounces, and\nthree speeds.\n\n**The pill** in the middle shows what matters now: the music with a live sound wave, a running timer, the next event, a\nnotification, a volume change, a microphone or camera in use, a login code to copy. Click it and it becomes the home panel:\n\n- player with seeking, a volume of its own and, if you switch them on, the words of the song; timer, stopwatch and focus mode;\n- stash: the last things you copied, and files you dropped on the pill, ready to be dragged out again into any program;\n- to-do list, notifications, calendar. “Dentist at 3 pm tomorrow” is enough to add an event. The pill can remind you a few\n  minutes before one, and when it is a video call, a click joins it. The days of a second calendar can stand below those of the\n  month: the Persian, Islamic or Hebrew one, or the lunar one of China, Vietnam or Korea. The first three can also count the months.\n\n**What you copied** opens with Win+V: texts, links, colours, files, and pictures you can actually see.\nType to search, arrows to choose, and Enter puts it right where you were typing. What you use often can be kept for good.\nThe text in a picture can be copied, and a link becomes a QR code for your phone. How many things stay, and for how long, is up to you.\n\n**A screenshot** flies into the pill and waits there for a few seconds. Drag it straight into a chat or a folder, or point at it for a\ncloser look and draw on it. If you do nothing, it goes away by itself, and is in the list if you need it later.\nA finished download can wait there in the same way, if you switch that on under *Settings → Notifications*.\n\n![The clipboard list and a screenshot in the pill](docs/images/clipboard.jpg)\n\n**Start and search** open with the Windows key: apps, Steam games, programs on your desktop, settings, the tools of Windows such as\nthe Device Manager, files, sums (`today + 90` too), a few words with a meaning of their own (`timer 10`, `yt lo-fi`, `gh rust`), and the web. A right click on an app pins it, runs it as administrator, shows where\nits file is, or uninstalls it. One slip of the fingers does no harm, nor does Russian typed on the English layout or the other way round.\nWhat you chose for the same letters before comes first. Pinned apps can be dragged into order, and onto one another to make a folder.\nBelow them are all apps, as tiles or as a list with letters. Start opens out of the pill, at its button or in the middle of the screen, and the web is\nsearched with the engine you like, or with an address of your own.\n\n**Alt+Tab** shows live windows. Type to filter, press a number to jump, Delete or Ctrl+W to close.\n\n**On a touch screen** a tap is a click, a finger that rests opens the menu, and lists scroll with it and go on when they are pushed.\nTapping a text field calls the keyboard of Windows, and the bar and its panels move above it.\n\n**AI plan limits** of all your accounts are one small mark on the bar, a ring for each that empties as the plan is used,\nquiet until little is left. A click shows how much of every limit is left, when it starts over, and whether it will last at\nthis pace. Those who want more on the bar can have a ring with the symbol of the service for each account, numbers, names, and the session together\nwith the week. With many accounts the panel can put those of one service together. The numbers come from what other programs keep on your computer: [T3 Code](https://github.com/pingdotgg/t3code)\n(every account you use in it, also when it works in WSL), the Claude app, Claude Code, Codex, Orca, or [any file or address of your own](#limits-from-anywhere).\n\n**Agents.** If you let several of them work in T3 Code, the pill can tell you when one is done, has a question or needs your\npermission, and a click opens that thread. Sessions of GitHub Copilot, in its app or in a terminal, and those of OpenCode or OpenChamber can do the same. Off until you switch it on\nunder *Notifications*.\n\n**Quick settings** hold Wi-Fi, Bluetooth with the batteries of your devices, sound output, a volume for every app, bright",
+   "featured_before": false
+  },
+  {
+   "repo": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+   "language": "C++",
+   "stars": 4249,
+   "topics": [
+    "android",
+    "arm64",
+    "compatibility-layer",
+    "direct3d",
+    "emulation",
+    "kernel"
+   ],
+   "created_at": "2026-12-26",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 962,
+   "readme": "\n\n# PocketNT\n\n**Run Windows programs on Android, and in beta on Linux and macOS: ARM64 natively, x64 and 32-bit x86 too.**\n\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary processes, where ARM64 code runs directly on the phone's CPU, and it answers the\nsystem calls they make. There is no virtual machine; only a Mac needs a small one, for the Linux below. Programs for Intel and AMD (x64 and 32-bit x86) run too: Windows 11 for Arm brings\na translator for them, Prism, and PocketNT runs it.\n\n[![Watch the video on YouTube: PocketNT 0.2.0 runs x64 Windows programs on a Pixel 10 Pro](site/static/images/video-x64.jpg)](https://youtu.be/5ws9RY33JBY)\n\n| | |\n| --- | --- |\n| **Android** | Phones and tablets, ARM64: [download the APK](https://github.com/everettjf/PocketNT/releases) |\n| **Linux** (beta) | Computers with ARM64 or x64, without a virtual machine: [download and use](docs/linux.md) |\n| **macOS** (beta) | Macs with an Apple chip: [download and use](docs/macos.md) |\n\n**New in 0.5.7**: older games in full screen are seen, and run at full speed; games with 256 colors start; frames reach the display without a copy; sound comes sooner; and more programs work, among them Blender 3.6, Sublime Text and OpenSSH. In 0.5.6 more games saw the gamepad, LibreOffice in dark colors showed what is in its windows, Windows was installed on a Mac also from *Applications*, and calls sounded better. 0.5.5 brought back icons that were blank with a large display scaling, and Windows starts on newer Huawei devices. 0.5.3 brought a gamepad on the screen, programs that speak and that share the screen, and repairs for 32-bit programs, LINE and dialogs that were out of sight. 0.5.2 brought Direct3D 9, which most games from before 2010 use, on the phone's GPU, faster Direct3D 11 and OpenGL, and the screen's own frame rate. 0.5.1 brought keyboards of several languages, windows that snap to the edges, and less memory for the desktop. 0.5.0 brought Linux and macOS, as a beta, and on every system fewer console programs and installers that end at random, sentences from input methods and password managers that keep their capitals and signs, and faster folders with many files. 0.3 brought OpenGL up to 3.3 on the phone's GPU, for games such as SuperTuxKart and Luanti, game controllers, x64 programs that start faster from the second time on, a keyboard with all the keys of a PC, sleep, the GPU in Task Manager, and many repairs. The [changelog](CHANGELOG.md) has all of it. The video above shows x64 programs, new in 0.2.0 (1:40). The first video shows the way\n[from the download of Windows to its desktop](https://youtu.be/SWrLO1bKi5s) (1:49):\n\n[](https://youtu.be/SWrLO1bKi5s)\n\n![Explorer on a Pixel 10 Pro](site/static/images/explorer.jpg)\n\n| Start | Window switcher |\n| --- | --- |\n| ![The Start menu](site/static/images/start.jpg) | ![The window switcher over Task Manager](site/static/images/switcher.jpg) |\n\n| LibreOffice Calc, x64 | Audacity 4, x64 |\n| --- | --- |\n| ![LibreOffice Calc for x64 with a table and a chart](site/static/images/calc-x64.jpg) | ![Audacity 4 for x64 plays a track](site/static/images/audacity-x64.jpg) |\n\n![PowerShell on the desktop](site/static/images/powershell.jpg)\n\n[Website](https://pocketnt.com) · [Software that runs](https://pocketnt.com/software) · [Discord](https://discord.gg/GJquA7AbEs) · [Telegram](https://t.me/pocketnt) · [Report a problem](https://github.com/everettjf/PocketNT/issues)\n\nThese pictures are from the app on a Pixel 10 Pro, with an English Windows. And on computers, in beta:\n\n| Linux: the desktop on Ubuntu | macOS: SuperTuxKart on the Mac's GPU |\n| --- | --- |\n| ![The Windows desktop with File Explorer in a window on Ubuntu](site/static/images/linux.jpg) | ![SuperTuxKart for Windows in a window on a Mac](site/static/images/mac-game.jpg) |\n\nThe desktop around the Mac's window is drawn.\n\n## Status\n\nPocketNT is young: 0.1.0 was its first public version, and many programs will not start yet.\n\nIt is tested on two phones, a Pixel 10 Pro and a Pixel 6, with Windows 11 Pro 26H2 (build 26300.10251),\nin English, Chinese, Japanese, German and Arabic. We have no others to try it on, so this is where\n[your report](https://github.com/everettjf/PocketNT/issues) helps most.\n\n| Area | Works today |\n| --- | --- |\n| Phone | Setup on the phone alone, with the download of Windows, in 19 languages; the app in 25, touch, programs as Android windows, the phone's files as a drive |\n| Computers (beta) | The desktop in a window, with sound, the GPU and the clipboard, and console programs in the terminal, on [Linux](docs/linux.md) and on [the Mac](docs/macos.md) |\n| Desktop | Icons, wallpaper, Recycle Bin, drag and drop, and a clipboard shared with Android |\n| Shell | PocketNT's own Start menu with search, taskbar, window switcher, notification area and notifications |\n| Folders | Explorer's windows: browse, copy, move, rename, delete, undo, properties, Control Panel |\n| Programs | Microsoft Edge, Firefox, Visual Studio Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js, Python and [more](docs/programs.md); Windows' own Notepad, Registry Editor and Task Manager |\n| x64 programs | Through Prism, with Direct3D 11 on the GPU and sound: LibreOffice, Audacity, Obsidian, qBittorrent, RetroArch, ScummVM, Chocolate Doom, MPC-HC, Notepad++, Node.js, Python and [more](docs/programs.md#for-x64) |\n| 32-bit programs (x86) | Through Prism too, with the 32-bit part of Windows: Firefox, 7-Zip, Notepad++, WinMerge, VLC, SumatraPDF and [more](docs/programs.md#for-x86-32-bit), and the many installers that are 32-bit programs |\n| Frameworks | .NET 10 and .NET Framework 4.8, with WinForms and WPF; PowerShell 5 and 7; Electron; web pages in programs (WebView2); management consoles such as Services and Event Viewer |\n| Installers | Windows Installer packages (MSI), with their entries in Start and in the list of programs |\n| Command line | `cmd.exe` and many of",
+   "featured_before": false
+  },
+  {
+   "repo": "constantterm/gln",
+   "url": "https://github.com/constantterm/gln",
+   "description": "",
+   "language": "Lean",
+   "stars": 2942,
+   "topics": [],
+   "created_at": "2026-12-29",
+   "pushed_at": "2026-12-29",
+   "found_in": "新着人気",
+   "stars_per_day": 886,
+   "readme": "12/25/66–12/25/26,\\\nanonymous,\\\nLanglands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in [`Challenge.lean`](Challenge.lean). Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.\n",
+   "featured_before": false
+  },
+  {
+   "repo": "NarYuki/Droidmony",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+   "language": "Kotlin",
+   "stars": 3235,
+   "topics": [],
+   "created_at": "2026-12-28",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 809,
+   "estimated": true,
+   "readme": "\n  \n\n  An app that runs HarmonyOS on Android phones, without root or a virtual machine.\n\n  Getting started ·\n  How it works ·\n  Build ·\n  日本語 ·\n  简体中文\n\n---\n\nDroidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 80 Ultra, it also runs the desktop one of the MateBook Pro.\n\n> **Work in progress.** Expect rough edges. Snapdragon phones are supported; Mali and Immortalis GPUs are on trial: on a Xiaomi 15T Pro (Dimensity 9400+, Immortalis-G925) it starts, and the lock screen, the home screen and the settings are drawn right, and an Honor 30 Pro (Kirin 990 5G, Mali-G76 MP16) reaches the home screen and runs apps on HarmonyOS 4.2 (Linux 5.10). Other Mali phones are untested: [which Mali GPUs may work, and pictures](docs/mali.md).\n\n## What it can do\n\n- **Several containers.** Keep the phone's and the desktop's HarmonyOS side by side, each with its own apps and data.\n- **GPU graphics.** The interface, its glass effects and WebGL are drawn by the phone's GPU, on 120 Hz screens too.\n- **Sound, cameras, sensors and location.** HarmonyOS uses the phone's speaker, microphone, cameras, flashlight, vibration, motion sensors and GNSS location.\n- **In step with your phone.** Network, SIM status, battery, screen brightness, clock and time zone follow Android.\n- **Install `.hap` apps.** Unsigned ones too: Droidmony signs them on the phone.\n- **Change what is inside.** Edit the model and serial number, open a root shell, read the logs, or start HUAWEI's own recovery.\n- **Three-finger menu.** Swipe down for the on-screen PC keyboard, the performance overlay and power options. A button on the screen can open it too.\n\n## Not supported yet\n\nThese are the next things to work on, in no fixed order. Help is welcome.\n\n- **GPUs other than Adreno and Mali.** Phones with Xclipse or PowerVR cannot run HarmonyOS yet, nor can older Mali GPUs such as G57, G68, G77 and G78 ([the list](docs/mali.md)).\n- **Downloads from AppGallery, Petal Maps, and DroiTong.** AppGallery and Petal Maps' online tiles/search ask for a hardware attestation certificate that only HUAWEI's own devices carry ([why](docs/appgallery.md)). Signing in with a HUAWEI ID works, `.hap` files can be installed from Droidmony, and web or third-party map apps can be used instead. **DroiTong** hits the same attestation check and also relies on Huawei's kernel-level Android compatibility container (`anco_hmos`), so nesting Android inside a rootless HarmonyOS-on-Android container is not supported (Droidmony has already tried its best to optimize the experience — please install APKs directly on your Android host).\n- **Calls and SMS.** The SIM's status is shown, but HarmonyOS cannot use it to call or text.\n- **Bluetooth and NFC.**\n- **Fingerprint.**\n- **USB.** HarmonyOS does not see devices on the USB port; only keyboards and mice are passed on by Android. Debugging works over Wi-Fi only, and has not been tried in full.\n- **Alarms while the phone sleeps.** HarmonyOS cannot wake Android.\n- **System updates from inside HarmonyOS.** They have not been confirmed to work.\n- **Camera modes.** Portrait, night and pro mode take the same picture as photo mode.\n- **HDR.** It can be switched on, but is still on trial.\n- **Several containers running at once.** You can keep many, but only one runs at a time.\n- **Other models.** Only the firmware of the Pura 80 Ultra, the Pura 70 Pro+, the Mate X7, the MatePad Air and the MateBook Pro has been tried.\n\n## How it works\n\nEach HarmonyOS process is an ordinary Linux process inside the app. What Android's kernel lacks, and the system calls an app may not make, are handled by Droidmony's runtime.\n\nGraphics go to the phone's GPU through Mesa's Turnip driver (Adreno) or PanVK (Mali), with a layer added for HarmonyOS. Drivers of Droidmony's own connect the display, touch, sound, video, cameras, sensors, vibration, Wi-Fi and SIM to Android.\n\nMore in [docs/how-it-works.md](docs/how-it-works.md).\n\n## Getting started\n\n1. Download the APK from the [releases](https://github.com/NarYuki/Droidmony/releases/latest) and install it, or [build it yourself](docs/building.md).\n2. Open Droidmony and lift the limits on battery and processes in its setup. HarmonyOS runs more than 100 processes.\n3. Create a container. The app downloads the firmware from HUAWEI's server (13.6 GB for the Pura 80 Ultra, 7.1 GB for the Pura 70 Pro+, 15.6 GB for the Mate X7, 9.8 GB for the MatePad Air, or 12 GB for the desktop), or takes an update package you already have.\n4. Start it, and go through the setup guide.\n\nAndroid 12 and Linux 4.19 or newer are needed. Making a container needs 17 GB of free storage for the Pura 80 Ultra (about 11 GB kept after unpacking), 13 GB for the Pura 70 Pro+, 19.5 GB for the Mate X7, 16 GB for the MatePad Air, or 22 GB for the desktop.\n\n> **Why is the Pura 80 Ultra package (~13.6 GB) nearly twice the size of the Pura 70 Pro+ (~7.1 GB)?** HUAWEI's official HOTA zip for the Pura 80 Ultra bundles extra hardware-specific payloads that the Pura 70 Pro+ lacks: a 3.4 GB on-device `ai_model` partition, a 1.3 GB `anco_hmos` Android compatibility container image (plus ~417 MB of `anco_spec` overlays), and ~3.6 GB of Kirin NPU/ISP/GPU models (`aigc`, camera `cnnmodel` except `xtcode` colour styles, `smartisp`, `vendor/etc/models`, and Maleoon `super_cache`). Droidmony skips these during extraction, so the installed container takes only ~11 GB; if download size matters, you can pick the Pura 70 Pro+ (~7.1 GB) directly in the model selector.\n\n## Taking part\n\nFaults, requests and reports on phones are welcome as [issues](https://github.com/NarYuki/Droidmony/issues/new/choose), questions in the [discussions](https://github.com/NarYuki/Droidmony/discussions). [CONTRIBUTING.md](CONTRIBUTING.md) says how, also for pull requests. Translations into your language are welcome: [how to translate](docs/translating.md). Please rep",
+   "featured_before": false
+  },
+  {
+   "repo": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "language": "C",
+   "stars": 8444,
+   "topics": [],
+   "created_at": "2026-12-25",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 782,
+   "featured_before": false
+  },
+  {
+   "repo": "zhinea/tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "language": "Rust",
+   "stars": 4337,
+   "topics": [
+    "adb",
+    "android",
+    "android-emulator",
+    "arm64",
+    "emulator",
+    "jit"
+   ],
+   "created_at": "2026-12-28",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 746,
+   "featured_before": false
+  },
+  {
+   "repo": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "language": "C++",
+   "stars": 24812,
+   "topics": [
+    "android",
+    "homeview",
+    "ios",
+    "ios-on-android",
+    "ipados",
+    "macos"
+   ],
+   "created_at": "2026-12-09",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 731,
+   "featured_before": true
+  },
+  {
+   "repo": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "language": "Python",
+   "stars": 48259,
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux"
+   ],
+   "created_at": "2026-12-15",
+   "pushed_at": "2026-12-30",
+   "found_in": "新着人気",
+   "stars_per_day": 560,
+   "featured_before": true
+  },
+  {
+   "repo": "DavidBellamy/claude-sift-beacon-evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "description": "",
+   "language": null,
+   "stars": 462,
+   "topics": [],
+   "created_at": "2026-12-31",
+   "pushed_at": "2026-12-31",
+   "found_in": "記事で紹介",
+   "stars_per_day": 462,
+   "estimated": true,
+   "featured_before": false
+  },
+  {
+   "repo": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "language": "JavaScript",
+   "stars": 5886,
+   "topics": [
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp"
+   ],
+   "created_at": "2026-12-25",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 401,
+   "featured_before": true
+  },
+  {
+   "repo": "the-shop/mitnc",
+   "url": "https://github.com/the-shop/mitnc",
+   "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+   "language": null,
+   "stars": 26655,
+   "topics": [],
+   "created_at": "2026-12-19",
+   "pushed_at": "2026-12-28",
+   "found_in": "新着人気",
+   "stars_per_day": 327,
+   "featured_before": false
+  },
+  {
+   "repo": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "language": "TypeScript",
+   "stars": 8440,
+   "topics": [
+    "agent-framework",
+    "ai-agents",
+    "autonomous-agents",
+    "mcp",
+    "multi-agent",
+    "open-source"
+   ],
+   "created_at": "2026-12-10",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 288,
+   "featured_before": true
+  },
+  {
+   "repo": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "language": "HTML",
+   "stars": 8270,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill"
+   ],
+   "created_at": "2026-12-06",
+   "pushed_at": "2026-12-31",
+   "found_in": "新着人気",
+   "stars_per_day": 284,
+   "featured_before": false
+  }
+ ],
+ "releases": [
+  {
+   "repo": "honojs/hono",
+   "version": "v5.0.7",
+   "name": "v5.0.7",
+   "url": "https://github.com/honojs/hono/releases/tag/v5.0.7",
+   "published_at": "2026-12-30T11:03:07Z",
+   "prerelease": false,
+   "body": "## What's Changed\n* perf(jsx/signal): use less memory for each signal and computed by @hono-kun[bot] in https://github.com/honojs/hono/pull/5846\n* perf(jsx/dom): remove only the root of an unmounted subtree from the DOM by @hono-kun[bot] in https://github.com/honojs/hono/pull/5845\n* fix(middleware): keep an app's ContextVariableMap augmentation next to middleware types by @hono-kun[bot] in https://github.com/honojs/hono/pull/5840\n* test(jwk): cover backslash escaping in the realm by @hono-kun[bot] in https://github.com/honojs/hono/pull/5837\n* fix(jsx/signal): keep the JSON of a signal and a computed by @hono-kun[bot] in https://github.com/honojs/hono/pull/5850\n* fix(aws-lambda): keep cookies readable when one has a non-ASCII value by @hono-kun[bot] in https://github.com/honojs/hono/pull/5844\n* fix(method-override): keep repeated form fields by @hono-kun[bot] in https://github.com/honojs/hono/pull/5851\n\n\n**Full Changelog**: https://github.com/honojs/hono/compare/v5.0.6...v5.0.7"
+  }
+ ]
+}
