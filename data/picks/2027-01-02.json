@@ -1,0 +1,138 @@
+{
+  "edition": "weekly",
+  "headline": "GitHubのDNS再設計やSecurity Factory、DPoP認証など「仕組み」に踏み込んだインフラ・セキュリティ記事が充実する一方、ClaudeデスクトップアプリのAIの信頼性を巡る話題も続いた週。",
+  "trends": [
+    "GitHubのDNS再設計など、大規模システムを具体的な仕組みまで踏み込んで解説する記事が目立った一週間だった。",
+    "DPoP認証やSecurity Factoryなど、地道な認証・脆弱性対応の自動化を扱う記事が複数公開された。",
+    "Claudeデスクトップアプリの情報収集騒動やbcrypt開発者のコメントなど、AIエージェントの信頼性・セキュリティを巡る議論が続いた。"
+  ],
+  "reading_list": [
+    {
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "title": "Re-architecting GitHub's DNS: Building a simpler, more resilient stack",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "GitHubが実際のDNS障害の原因調査をきっかけに構成を作り直した話で、分散システムの設計判断を学べる",
+      "takeaway": "大規模サービスの内部DNSをどう単純化・堅牢化したか、具体的な構成変更の考え方がわかる"
+    },
+    {
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "category": "インフラ",
+      "minutes": 8,
+      "why": "脆弱性対応を自動化する仕組みを実装レベルで紹介しており、セキュリティ運用の自動化に関心がある読者に近い",
+      "takeaway": "脆弱性検知から対応までを自律化する「Security Factory」をどう設計・構築したかの具体像がつかめる"
+    },
+    {
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "category": "バックエンド",
+      "minutes": 8,
+      "why": "認証方式の選定は多くのバックエンド開発者が直面する判断で、DPoPの要否を具体的に検討している点が実務的",
+      "takeaway": "DPoPがどんな脅威に有効で、どんな場合は過剰な導入になるかの判断基準がわかる"
+    },
+    {
+      "url": "https://river.ai/river-1-base",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "category": "AI",
+      "minutes": 5,
+      "why": "2.66兆パラメータ級のオープンウェイトモデル公開は、LLM API選定に影響しうる規模のニュース",
+      "takeaway": "オープンウェイトモデルの最新の到達点と、公式発表で語られているスペック・特徴を把握できる"
+    },
+    {
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "category": "AI",
+      "minutes": 10,
+      "why": "bcryptの共同開発者が暗号実装・ハニーポット・AIエージェントのリスクをどう考えているかを語るインタビューで、セキュリティとAI双方の視点から学べる",
+      "takeaway": "長年セキュリティに携わってきた開発者が、AIエージェント時代に『何がどう壊れうるか』をどう想像しているかの視点が得られる"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "language": "C++",
+      "stars": 5169,
+      "stars_week": 1882,
+      "what": "Windowsプログラムを仮想マシンなしでAndroid（ベータでLinux・macOSも）上で動かすユーザーモードNTカーネル",
+      "why": "ARM64ネイティブ実行とPrismによるx64/x86変換を組み合わせ、仮想化なしでWindowsアプリ互換層を実現する技術的完成度の高さで伸びている",
+      "try": "READMEの案内に従いAndroid版はAPKをダウンロードして導入（Linux・macOSはベータ版あり）"
+    },
+    {
+      "repo": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "language": "Rust",
+      "stars": 15300,
+      "stars_week": 9279,
+      "what": "タスクバー・Start・Alt+Tab・クイック設定を置き換えるWindows 11向けのRust製シェル",
+      "why": "既存のタスクバーを壊さずに試せる `smooth --try` や、システム監視からAI利用状況まで見せる島型UIが話題になり急成長している",
+      "try": "`smooth --try` で既存のタスクバーの隣に起動して試す"
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "language": "HTML",
+      "stars": 6734,
+      "stars_week": 1815,
+      "what": "Vox・Kurzgesagt・3Blue1Brownなど人気解説動画の映像スタイルをThree.js・Canvasで再現するツール",
+      "why": "Claude Code・Codex・Antigravity・CursorのSkillとして配布され、追加コストなしで動画を作れる点が評価されている",
+      "try": "Claude CodeなどにSkillとして組み込み、リポジトリの手順に沿ってプロンプトから動画を生成する"
+    }
+  ],
+  "deep_dive": {
+    "repo": "zhinea/tinydroid",
+    "url": "https://github.com/zhinea/tinydroid",
+    "overview": "Tinydroidは仮想マシンを使わずAndroid 11アプリを1プロセス内で実行する互換レイヤーで、Windows・Linux・ブラウザ上で動作する。自らをエミュレータではなく、AndroidアプリのためのWineのような存在と位置づけている。",
+    "how_it_works": "仮想化されたコンピュータやカーネルの起動を行わず、起動後にAPKをウィンドウへドラッグするだけでアプリを使える設計になっている。READMEによれば、同じアプリをAndroid Studioのエミュレータで動かすとメモリ2,962MBを使うのに対し、Tinydroidでは6MBで済むという。ディスク使用量も3.2GBから120MBへ削減されるとしている。仮想化そのものを不要にすることで、起動の速さとリソース効率を重視した設計といえる。",
+    "use_cases": [
+      "低スペック端末やCI環境でAndroidアプリの動作確認をしたいとき",
+      "複数のAndroidアプリを同時に軽量な環境で動かしたいとき",
+      "仮想マシンを用意せずブラウザ上でAndroidアプリを試したいとき"
+    ],
+    "try": [
+      "READMEの手順に従ってAPKをTinydroidのウィンドウにドラッグして起動する"
+    ],
+    "compare": "READMEでは、同じアプリをAndroid Studioのエミュレータで動かす場合（メモリ2,962MB・ディスク3.2GB・仮想化必須）と比較し、メモリ6MB・ディスク120MB・仮想化不要という差を具体的な数字で示している。"
+  },
+  "talks": [
+    {
+      "url": "https://speakerdeck.com/shiviyer007/snowflake-architecture-warehouse-costs-and-finops",
+      "title": "Snowflake, and Where the Money Goes: Architecture, Warehouse Costs and FinOps",
+      "event": "",
+      "why": "Snowflakeのアーキテクチャとウェアハウスのコスト構造を22枚のスライドで解説しており、分散データ基盤のコスト最適化を学べる"
+    },
+    {
+      "url": "https://speakerdeck.com/yama3133/jawsug-yokohama109-dynamodb-cache-editable",
+      "title": "DynamoDBのキャッシュ　DAXの次はこれ？",
+      "event": "",
+      "why": "DynamoDBのキャッシュ戦略としてDAXの次の選択肢を扱っており、AWSサーバーレス構成の実務的な判断材料になる"
+    },
+    {
+      "url": "https://speakerdeck.com/makies/slides",
+      "title": "Hermes Agent × Obsidian でつくる 「第2の脳」",
+      "event": "ゆるWeb札幌 #23",
+      "why": "AIエージェントとメモツールを組み合わせた個人用ナレッジ基盤の作り方を具体的に紹介している"
+    }
+  ],
+  "releases": [
+    {
+      "repo": "honojs/hono",
+      "version": "v5.0.8",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.8",
+      "summary": "Bunでの WebSocket アップグレードやCloudflare Workersでのサブプロトコル返却、SSGのルート生成など複数のバグ修正"
+    }
+  ],
+  "headlines": [
+    {"url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/", "title": "Claude Codeと組み合わせるおすすめツール6選", "category": "AI", "note": "Claude Code向け便利ツール6選"},
+    {"url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/", "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明", "category": "AI", "note": "Claude端末情報収集問題を説明"},
+    {"url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/", "title": "localhost has automatic subdomains", "category": "バックエンド", "note": "localhostの自動サブドメイン機能"},
+    {"url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography", "title": "Vercel's response to the NSA guidance on post-quantum cryptography", "category": "インフラ", "note": "ポスト量子暗号への対応方針"},
+    {"url": "https://qiita.com/tamura__246/items/b92c85e282d87f4a1392", "title": "2026年脆弱性報告の大幅増をデータで分析する", "category": "インフラ", "note": "脆弱性報告急増をデータ分析"},
+    {"url": "https://lwn.net/Articles/1116736/", "title": "OpenSSH 10.7 released", "category": "インフラ", "note": "OpenSSH 10.7、大量のバグ修正"},
+    {"url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a", "title": "さようならRails", "category": "バックエンド", "note": "Railsからの離脱を語る記事"},
+    {"url": "https://huggingface.co/blog/agentic-resource-discovery", "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data", "category": "AI", "note": "エージェント向けデータ発見基盤"},
+    {"url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents", "title": "Building vgpu, a WebGPU library designed by and for agents", "category": "AI", "note": "エージェント向けWebGPUライブラリ"},
+    {"url": "https://zenn.dev/route06/articles/ada3490bde22a4", "title": "2026年末、AI コーディング環境の現在地", "category": "AI", "note": "AIコーディング環境の総括"}
+  ]
+}
